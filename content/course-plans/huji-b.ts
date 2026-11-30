@@ -34,11 +34,11 @@ export const hujiCellAdvPlan = hujiPlan("huji-cell-adv", "72373", [
 export const hujiBiochemAdvPlan = hujiPlan("huji-biochem-adv", "72339", [
   { titleHe: "מבנה חלבונים מקופלים; הקשר בין מבנה לתפקוד", items: [L("protein-structure")(), L("protein-folding")("anfinsen"), L("protein-folding")("cooperative")] },
   { titleHe: "המערכת הפרוטאוסטטית בבריאות ובמחלה", items: [L("protein-folding")("chaperones"), L("cell-quality-control")(), L("ub-proteasome")()] },
-  { titleHe: "חלבונים חסרי מבנה", items: [soon("יחידה מלאה: חלבונים חסרי מבנה (IDPs)")] },
-  { titleHe: "מדידת דינמיקה מבנית ואגרגציה של חלבונים במבחנה ובתאים", items: [L("protein-methods")("structure"), L("bp-single-molecule")(), soon("סעיף: מדידת אגרגציה ודינמיקה של חלבונים — FRET, ThT ו-NMR")] },
-  { titleHe: "התקבצות חלבונים: מומס ושוקע; הפרדת פאזות", items: [L("protein-folding")("misfolding"), soon("יחידה מלאה: הפרדת פאזות והתקבצות חלבונים")] },
-  { titleHe: "אלפא-סינוקלאין כדוגמה למחלת חלבונים", items: [L("nb-neurodegeneration")("parkinsons"), L("ub-neurons")("inclusions")] },
-  { titleHe: "עקה חמצונית ובקרת קיפול חלבונים", items: [soon("יחידה מלאה: עקה חמצונית וקיפול חלבונים")] },
+  { titleHe: "חלבונים חסרי מבנה", items: [L("sh-idps-condensates")("idps"), L("sh-idps-condensates")("sequence"), L("sh-idps-condensates")("function")] },
+  { titleHe: "מדידת דינמיקה מבנית ואגרגציה של חלבונים במבחנה ובתאים", items: [L("protein-methods")("structure"), L("bp-single-molecule")(), L("sh-protein-methods-dynamics")()] },
+  { titleHe: "התקבצות חלבונים: מומס ושוקע; הפרדת פאזות", items: [L("protein-folding")("misfolding"), L("sh-idps-condensates")("self-association"), L("sh-idps-condensates")("llps"), L("sh-idps-condensates")("condensates")] },
+  { titleHe: "אלפא-סינוקלאין כדוגמה למחלת חלבונים", items: [L("sh-idps-condensates")("alpha-synuclein"), L("nb-neurodegeneration")("parkinsons"), L("ub-neurons")("inclusions")] },
+  { titleHe: "עקה חמצונית ובקרת קיפול חלבונים", items: [L("sh-oxidative-folding")()] },
 ], "חומר הקריאה הוא מאמרים שניתנים במהלך הקורס. ");
 
 // 72345 גנטיקה מורחב (Tzfati, Goldberg) — lectures + lab
@@ -60,8 +60,8 @@ export const hujiGeneticsAdvPlan = hujiPlan("huji-genetics-adv", "72345", [
 // 72320 ביולוגיה התפתחותית (Wolpert / Gilbert) — 25 topics listed in order
 export const hujiDevelopmentalPlan = hujiPlan("huji-developmental", "72320", [
   { titleHe: "מבוא לביולוגיה התפתחותית", items: [L("dv-principles")()] },
-  { titleHe: "התפתחות תאי זרע", items: [L("en-reproduction")("testis"), GAP.gametogenesis] },
-  { titleHe: "ההפריה", items: [L("z-embryology")("fertilization"), GAP.gametogenesis] },
+  { titleHe: "התפתחות תאי זרע", items: [L("en-reproduction")("testis"), L("sh-gametogenesis-fertilization")("germline"), L("sh-gametogenesis-fertilization")("spermatogenesis")] },
+  { titleHe: "ההפריה", items: [L("z-embryology")("fertilization"), L("sh-gametogenesis-fertilization")("oogenesis"), L("sh-gametogenesis-fertilization")("sperm-egg"), L("sh-gametogenesis-fertilization")("polyspermy"), L("sh-gametogenesis-fertilization")("activation")] },
   { titleHe: "מבוא לגנטיקה התפתחותית: הדרוזופילה", items: [L("dv-genes")(), L("dv-fly-axes")("syncytium")] },
   { titleHe: "בקרה גנטית על צירי העובר בזבוב — א'", items: [L("dv-fly-axes")("maternal"), L("dv-fly-axes")("dorsal")] },
   { titleHe: "בקרה גנטית על צירי העובר בזבוב — ב'", items: [L("dv-fly-axes")("zygotic"), L("dv-hox")()] },
@@ -70,26 +70,26 @@ export const hujiDevelopmentalPlan = hujiPlan("huji-developmental", "72320", [
   { titleHe: "התפתחות חולייתנים ג': השלמת צירי הגוף", items: [L("dv-vertebrate-axes")("chick-axis"), L("dv-vertebrate-axes")("mouse-axis"), L("dv-vertebrate-axes")("left-right")] },
   { titleHe: "גדילה, התפתחות שלאחר הלידה ורגנרציה", items: [L("dv-regeneration")(), L("en-growth")()] },
   { titleHe: "הזדקנות ומודלים גנטיים", items: [GAP.aging] },
-  { titleHe: "אמבריולוגיה וגנטיקה של תאומים", items: [L("hg-behavior")("twins-adoption"), soon("סעיף: אמבריולוגיה של תאומים")] },
+  { titleHe: "אמבריולוגיה וגנטיקה של תאומים", items: [L("hg-behavior")("twins-adoption"), L("sh-twins")()] },
   { titleHe: "מבנה והתפתחות מערכת העצבים המרכזית", items: [L("nb-development")("neural-tube"), L("nb-development")("neurogenesis"), L("z-embryology")("neurulation")] },
-  { titleHe: "בקרה על התפתחות חוט השדרה", items: [L("nb-development")("neural-tube"), soon("סעיף: התמיינות לאורך הציר הגבי-גחוני של חוט השדרה (Shh ו-BMP)")] },
-  { titleHe: "מבנה והתפתחות מערכת העצבים ההיקפית", items: [L("nb-development")("axon-guidance"), L("nb-development")("survival"), soon("סעיף: תכס העצבי ומערכת העצבים ההיקפית")] },
+  { titleHe: "בקרה על התפתחות חוט השדרה", items: [L("nb-development")("neural-tube"), L("sh-neural-patterning")("spinal-dv"), L("sh-neural-patterning")("code")] },
+  { titleHe: "מבנה והתפתחות מערכת העצבים ההיקפית", items: [L("nb-development")("axon-guidance"), L("nb-development")("survival"), L("sh-neural-patterning")("crest"), L("sh-neural-patterning")("crest-derivatives")] },
   { titleHe: "בקרה גנטית על נוירוגנזה בזבוב: Notch", items: [L("dv-signaling")("notch")] },
-  { titleHe: "בקרה גנטית על נוירוגנזה בזבוב: Numb", items: [soon("סעיף: Numb וחלוקה אסימטרית בנוירוגנזה")] },
-  { titleHe: "התפתחות השלד: בעובר, בילד, בבוגר ובפצוע", items: [L("dv-limb")(), L("en-growth")("growth-plate"), soon("יחידה מלאה: התפתחות השלד — התגרמות, לוחית הגדילה ושיקום")] },
+  { titleHe: "בקרה גנטית על נוירוגנזה בזבוב: Numb", items: [L("sh-neural-patterning")("numb-sop"), L("sh-neural-patterning")("neuroblasts")] },
+  { titleHe: "התפתחות השלד: בעובר, בילד, בבוגר ובפצוע", items: [L("dv-limb")(), L("en-growth")("growth-plate"), L("sh-skeleton")()] },
 ]);
 
 // 72604 אקולוגיה מורחב (year-long: lectures + field lab)
 export const hujiEcologyAdvPlan = hujiPlan("huji-ecology-adv", "72604", [
   { titleHe: "נישה אקולוגית ותפוצה גיאוגרפית", items: [L("ec-environment")("niche"), L("ec-environment")("dispersal")] },
   { titleHe: "דמוגרפיה, בקרה תלוית צפיפות ותנודות אקראיות", items: [L("ec-population-growth")(), L("ec-population-regulation")()] },
-  { titleHe: "ארבעת הכוחות הבסיסיים בחברות אקולוגיות", items: [soon("סעיף: ארבעת התהליכים בחברות — ברירה, סחף, פיזור והתפצלות")] },
+  { titleHe: "ארבעת הכוחות הבסיסיים בחברות אקולוגיות", items: [L("sh-community-theory")("vellend")] },
   { titleHe: "השפעת שטח, פרודוקטיביות, הטרוגניות והפרעה על מגוון", items: [L("ec-diversity")("species-area"), L("ec-diversity")("local"), L("ec-succession")("mechanisms")] },
   { titleHe: "תאוריית הקיום יחדיו", items: [L("ec-competition")(), L("sh-coexistence")()] },
-  { titleHe: "השפעת ההיסטוריה על חברות; מצבי שיווי משקל חלופיים", items: [L("ec-succession")(), soon("סעיף: מצבי שיווי משקל חלופיים וקטסטרופות")] },
+  { titleHe: "השפעת ההיסטוריה על חברות; מצבי שיווי משקל חלופיים", items: [L("ec-succession")(), L("sh-community-theory")("history"), L("sh-community-theory")("alternative-states")] },
   { titleHe: "השפעת המגוון על תפקוד אקוסיסטמות", items: [L("ec-diversity")("function")] },
-  { titleHe: "מודלי אפס", items: [soon("סעיף: מודלי אפס באקולוגיה")] },
-  { titleHe: "מעבדת השדה: תכנון מחקר, דיגום וניתוח נתונים", items: [L("b1-science")("experiment-design"), L("bs-describing-data")(), soon("יחידה מלאה: תכנון מחקר שדה ודיגום אקולוגי")] },
+  { titleHe: "מודלי אפס", items: [L("sh-community-theory")("null-models")] },
+  { titleHe: "מעבדת השדה: תכנון מחקר, דיגום וניתוח נתונים", items: [L("b1-science")("experiment-design"), L("bs-describing-data")(), L("sh-field-research")()] },
 ], "הציון: מבחן 40%, עבודה מסכמת 40%, תרגילים 20%. ");
 
 // 72369 נוירוביולוגיה ומדעי המח
