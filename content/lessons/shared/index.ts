@@ -29,6 +29,11 @@ import { shProteinMethodsDynamics } from "./sh-protein-methods-dynamics";
 import { shOxidativeFolding } from "./sh-oxidative-folding";
 import { shCommunityTheory } from "./sh-community-theory";
 import { shFieldResearch } from "./sh-field-research";
+import { shTransgenicMice } from "./sh-transgenic-mice";
+import { shFungi } from "./sh-fungi";
+import { shRetroviruses } from "./sh-retroviruses";
+import { shViralDisease } from "./sh-viral-disease";
+import { shParasitology } from "./sh-parasitology";
 
 /* Units written for the other universities' tracks (phase 2, 2026-11-25): each fills a gap named by the official
    syllabi of several courses, so the course a unit "belongs" to is only the first one that needed it. */
@@ -38,6 +43,8 @@ export const SHARED_LESSONS: Lesson[] = [
   // phase 2b (2026-11-28)
   shBehavioralEcology, shDigestion, shSpecialSenses, shPhylogenetics, shMolMethods, shBacterialGeneticsMethods,
   shPlantReproduction,
+  // phase 2c (2026-11-30): the virology / pathogen gaps, written in an Opus 5 session
+  shTransgenicMice, shFungi, shRetroviruses, shViralDisease, shParasitology,
   // phase 2c (2026-11-30): HUJI developmental, advanced biochemistry and advanced ecology (Claude)
   shGametogenesisFertilization, shAging, shTwins, shNeuralPatterning, shSkeleton, shIdpsCondensates,
   shProteinMethodsDynamics, shOxidativeFolding, shCommunityTheory, shFieldResearch,

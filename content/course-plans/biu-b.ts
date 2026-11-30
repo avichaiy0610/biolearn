@@ -89,7 +89,7 @@ const MOLA: CoursePlan["lectures"] = [
   { n: 10, titleHe: "קישור בין חלבונים: GST, שמרים דו-היברידיים, FRET, IP-WB", items: [L("sh-mol-methods")("pulldown-ip"), L("sh-mol-methods")("y2h"), L("sh-mol-methods")("fret"), L("sh-mol-methods")("comparison")] },
   { n: 11, titleHe: "עבודה עם תאים: תרבית, FACS, ביטוי זמני ויציב, גנים מדווחים", items: [L("cell-methods")("flow"), L("mol-transcription-methods")("reporter"), L("sc-culture")("conditions")] },
   { n: 12, titleHe: "קישור חלבון-DNA; מוטגנזה מכוונת", items: [L("mol-transcription-methods")("emsa"), L("mol-transcription-methods")("footprint"), L("mol-transcription-methods")("chip"), L("gx-genomic-tracks")("chip-seq"), L("sh-mol-methods")("mutagenesis")] },
-  { n: 13, titleHe: "חיות טרנסגניות; השתקת גנים; עכברי knockout; CRISPR", items: [L("gx-crispr-tools")(), L("gx-ncrna")("sirna"), L("pp-research-tools")("silencing-editing"), soon("סעיף: עכברים טרנסגניים ועכברי knockout")] },
+  { n: 13, titleHe: "חיות טרנסגניות; השתקת גנים; עכברי knockout; CRISPR", items: [L("gx-crispr-tools")(), L("gx-ncrna")("sirna"), L("pp-research-tools")("silencing-editing"), L("sh-transgenic-mice")()] },
 ];
 export const biuMolecularAPlan = base("biu-molecular-a", MOLA, biuOrder("https://life-sciences.biu.ac.il/sites/life-sciences/files/shared/Med%20Mechina/Sylabi25/%D7%A1%D7%99%D7%9C%D7%91%D7%95%D7%A1-%D7%92%D7%A8%D7%A1%D7%94-%D7%97%D7%93%D7%A9%D7%94-2025-%D7%9E%D7%95%D7%9C%D7%A7%D7%95%D7%9C%D7%A8%D7%99%D7%AA-242-30.pdf", "תשפ\"ה"), "תשפ\"ה");
 
@@ -139,8 +139,8 @@ const VIR: CoursePlan["lectures"] = [
   { n: 2, titleHe: "שלבי ההדבקה; דרכי העברה; קולטנים תאיים", items: [L("vr-attachment-entry")(), L("mv-viruses")("cycle")] },
   { n: 3, titleHe: "התרבות נגיפי DNA דו-גדילי וחד-גדילי", items: [L("vr-dna-expression")(), L("vr-genome-replication")()] },
   { n: 4, titleHe: "נגיפי RNA חיובי (פוליו) ושלילי (שפעת)", items: [L("vr-rna-expression")(), L("vr-genome-replication")("rna-replication")] },
-  { n: 5, titleHe: "רטרו-וירוסים; HIV ותרופות נגדו", items: [L("im-immunodeficiency")("hiv"), L("mv-viruses")("antivirals"), soon("יחידה מלאה: רטרו-וירוסים — שעתוק לאחור, אינטגרציה ותרופות נגד HIV")] },
+  { n: 5, titleHe: "רטרו-וירוסים; HIV ותרופות נגדו", items: [L("im-immunodeficiency")("hiv"), L("mv-viruses")("antivirals"), L("sh-retroviruses")()] },
   { n: 6, titleHe: "הרכבה והבשלה; סוגי הדבקה; מערכות גידול; כימות נגיפים, PFU ו-MOI", items: [L("vr-assembly-packaging")(), L("vr-exit")(), L("mv-viruses")("infection-types"), L("vr-latency")(), L("vr-methods")()] },
-  { n: 7, titleHe: "נגיפים וסרטן; נגיפים וריפוי גני; יחסי נגיף-תא", items: [L("ca-viruses")(), L("vr-animal-defenses")(), soon("סעיף: נגיפים כווקטורים לריפוי גני")] },
+  { n: 7, titleHe: "נגיפים וסרטן; נגיפים וריפוי גני; יחסי נגיף-תא", items: [L("ca-viruses")(), L("vr-animal-defenses")(), L("sh-retroviruses")("gene-therapy")] },
 ];
 export const biuVirologyPlan = base("biu-virology", VIR, biuOrder("https://life-sciences.biu.ac.il/sites/life-sciences/files/shared/Med%20Mechina/Sylabi23/80204-%D7%9E%D7%91%D7%95%D7%90-%D7%9C%D7%95%D7%99%D7%A8%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94.pdf", "תשפ\"ג"), "תשפ\"ג");
