@@ -3,7 +3,7 @@ import type { Lesson } from "../types";
 // Shared unit (phase 2c, 2026-11-30). Fills the gap "סעיף: עכברים טרנסגניים ועכברי knockout" named by BIU
 // "ביולוגיה מולקולרית א'" and HUJI "ביולוגיה מולקולרית". The local course-book index lists Molecular Biology of
 // the Cell for these courses; the mouse-genetics material itself is laid out best in Lodish 9e ch. 6.6 ("Altering the Function of
-// Specific Genes by Design", pp. 1131–1160), which is where both syllabi place the topic: how a gene is added,
+// Specific Genes by Design", pp. 1131–1160 of the local ebook PDF, not verified print pages), which is where both syllabi place the topic: how a gene is added,
 // removed or switched off in a mouse, and how to read the phenotype that comes out. Gene editing chemistry itself
 // (Cas9, base editing) belongs to gx-crispr-tools; this unit uses it only as a way to make the mouse.
 export const shTransgenicMice: Lesson = {
