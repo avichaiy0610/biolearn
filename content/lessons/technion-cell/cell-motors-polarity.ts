@@ -210,7 +210,7 @@ export const cellMotorsPolarity: Lesson = {
       options: [
         { text: "דסמוזומים", why: "הם בעיקר לחוזק." },
         { text: "קשרים הדוקים", why: "נכון." },
-        { text: "צמתי פער", why: "הם לתקשורת." },
+        { text: "gap junctions", why: "הם לתקשורת." },
         { text: "מיקרווילי", why: "הם בצד האפיקלי." },
       ],
       correct: 1,

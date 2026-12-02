@@ -208,7 +208,7 @@ export const technionMetabolicDiseaseScope: CourseScope = {
       ubiquitin: outside("היוביקוויטין"),
       cascade: refresher(UPS, "E1–E2–E3"),
       "e3-types": outside("משפחות ה-E3"),
-      degrons: outside("דגרונים"),
+      degrons: outside("degrons"),
       "quality-control": outside("בקרת איכות"),
       measuring: outside("מדידת פירוק"),
     },

@@ -159,7 +159,7 @@ export const nbSynapse: Lesson = {
     "לחשוב שדה-פולריזציה בעקבות GABA מוכיחה עירור — בנוירונים צעירים רבים GABA גורם לדה-פולריזציה, אך עדיין עשוי לעכב ירי באמצעות עיכוב דרך קצר.",
   ],
   terms: [
-    { he: "סינפסה חשמלית / צומת פער / קונקסין", en: "Electrical synapse / gap junction / connexin" },
+    { he: "סינפסה חשמלית / gap junction / קונקסין", en: "Electrical synapse / gap junction / connexin" },
     { he: "אזור פעיל", en: "Active zone" },
     { he: "SNARE / סינפטוברווין / סינטקסין / SNAP-25", en: "SNARE proteins" },
     { he: "סינפטוטגמין", en: "Synaptotagmin" },

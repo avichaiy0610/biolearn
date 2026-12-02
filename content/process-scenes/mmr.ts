@@ -97,7 +97,7 @@ export const mmrScene: ProcessScene = {
     },
     {
       titleHe: "MutH מסמן את הגדיל החדש", titleEn: "MutH Marks the New Strand",
-      descHe: "MutL מפעיל את MutH, שיושב על אתר GATC חצי-ממותל — לפעמים במרחק של מאות או אלף זוגות בסיסים. MutH חותך (nick) את הגדיל הלא-ממותל — החדש. כך המערכת יודעת לתקן בגדיל הנכון.",
+      descHe: "MutL מפעיל את MutH, שיושב על אתר GATC המי-ממותל — לפעמים במרחק של מאות או אלף זוגות בסיסים. MutH חותך (nick) את הגדיל הלא-ממותל — החדש. כך המערכת יודעת לתקן בגדיל הנכון.",
       descEn: "MutL activates MutH, which sits on a hemimethylated GATC — sometimes hundreds or a thousand base pairs away. MutH nicks the unmethylated strand — the new one. That is how the system knows which strand to fix.",
       elements: s3,
     },

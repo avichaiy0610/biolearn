@@ -27,7 +27,7 @@ export const GLOSSARY: Record<string, GlossaryTerm[]> = {
   "molecular-biology": [
     { he: "סליל כפול", en: "Double helix", defHe: "מבנה ה-DNA: שני גדילים אנטי-מקבילים המלופפים זה סביב זה." },
     { he: "אנטי-מקבילי", en: "Antiparallel", defHe: "שני גדילי ה-DNA מכוונים בכיוונים הפוכים (5'→3' מול 3'→5')." },
-    { he: "שכפול חצי-שמרני", en: "Semiconservative replication", defHe: "כל מולקולת DNA חדשה מכילה גדיל ישן אחד וגדיל חדש אחד." },
+    { he: "שכפול סמי-קונסרבטיבי", en: "Semiconservative replication", defHe: "כל מולקולת DNA חדשה מכילה גדיל ישן אחד וגדיל חדש אחד." },
     { he: "הליקאז", en: "Helicase", defHe: "אנזים שפותח את הסליל הכפול במזלג השכפול." },
     { he: "פריימאז", en: "Primase", defHe: "RNA פולימראז שמסנתז פריימר קצר שממנו DNA פולימראז מתחיל." },
     { he: "גדיל מוביל", en: "Leading strand", defHe: "הגדיל החדש שמסונתז ברציפות לכיוון התקדמות המזלג." },

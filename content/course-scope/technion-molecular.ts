@@ -43,7 +43,7 @@ export const technionMolecularScope: CourseScope = {
       "forms": heading(NA, "צורות A ו-Z של הסליל"),
       "melting": heading(NA, "דנטורציה והכלאה"),
       "blotting": syl24("מבנה נוקלאוטידים, מבנה דנ\"א ורנ\"א, היברידיזציה southern blot"),
-      "supercoiling": heading(NA, "פיתול-על וטופואיזומראזות"),
+      "supercoiling": heading(NA, "supercoiling וטופואיזומראזות"),
       "rna": named(NA),
     },
     "mol-chromatin": {

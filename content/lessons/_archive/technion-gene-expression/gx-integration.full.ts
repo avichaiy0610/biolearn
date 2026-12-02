@@ -54,7 +54,7 @@ export const gxIntegrationFull: Lesson = {
 ציר הראש-זנב של עובר הזבוב נבנה במפל, שבו כל רמה מפעילה את הבאה:
 1. **גנים אימהיים** — mRNA של **bicoid** ממוקם **בקדמת** הביצית; mRNA של **nanos** — **באחור**. אחרי ההפריה נוצרים מפלי ריכוז. Bicoid הוא **גורם שעתוק** (ו**גם מדכא תרגום** של caudal); Nanos **מדכא תרגום** של hunchback באחור.
 2. **גני פער** — מופעלים בהתאם לריכוז Bicoid ו-Hunchback, ויוצרים אזורים רחבים.
-3. **גני זוג-כלל** — כמו **even-skipped**: שבעה פסים, שנוצרים ע"י **חמישה מגבירים** מוקדמים (לפסים 1, 2 ו-5, ולזוגות 3+7 ו-4+6), שכל אחד משלב מפעילים ומדכאים מרמת הפער (ביחידת האלמנטים בציס).
+3. **גני pair-rule** — כמו **even-skipped**: שבעה פסים, שנוצרים ע"י **חמישה מגבירים** מוקדמים (לפסים 1, 2 ו-5, ולזוגות 3+7 ו-4+6), שכל אחד משלב מפעילים ומדכאים מרמת הפער (ביחידת האלמנטים בציס).
 4. **גני קוטביות מקטע** — מגדירים קדמה ואחור בכל מקטע (כולל איתות בין תאים).
 5. **גני Hox** — נותנים לכל מקטע זהות. אחרי שהגורמים המוקדמים נעלמים, **Polycomb ו-Trithorax** שומרים על המצב.
 
@@ -108,12 +108,12 @@ export const gxIntegrationFull: Lesson = {
     { he: "תגובת SOS", en: "SOS response" },
     { he: "סוג זוויג", en: "Mating type" },
     { he: "החלפת זוויג", en: "Mating-type switching" },
-    { he: "גני פער / זוג-כלל", en: "Gap / pair-rule genes" },
+    { he: "גני פער / pair-rule", en: "Gap / pair-rule genes" },
     { he: "משוב חיובי / שלילי", en: "Positive / negative feedback" },
     { he: "לולאת הזנה קדימה", en: "Feed-forward loop" },
     { he: "השעון הצירקדי", en: "Circadian clock" },
     { he: "רעש בביטוי גנים", en: "Gene expression noise" },
-    { he: "דו-יציבות", en: "Bistability" },
+    { he: "bistability", en: "Bistability" },
   ],
   workedProblems: [
     {

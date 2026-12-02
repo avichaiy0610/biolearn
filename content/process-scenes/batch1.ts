@@ -84,14 +84,14 @@ export const enzymeKinetics: ProcessScene = {
   meta: {
     topic: "biochemistry", subtopic: "enzymes",
     nameHe: "קינטיקה אנזימטית ועיכוב", nameEn: "Enzyme Kinetics and Inhibition",
-    descHe: "מודל מיכאליס-מנטן: Vmax ו-Km, ומה משנים מעכב תחרותי ומעכב לא-תחרותי",
+    descHe: "מודל מיכאליס-מנטן: Vmax ו-Km, ומה משנים מעכב תחרותי ומעכב לא תחרותי",
     descEn: "The Michaelis–Menten model: Vmax and Km, and what competitive and noncompetitive inhibitors change",
     source: "Lehninger 8e ch. 6",
   },
   legend: [
     { color: "#4338ca", he: "אנזים / עקומה ללא מעכב", en: "Enzyme / curve without inhibitor", swatch: "line" },
     { color: "#dc2626", he: "מצע / מעכב תחרותי", en: "Substrate / competitive inhibitor", swatch: "line" },
-    { color: "#7c3aed", he: "מעכב לא-תחרותי", en: "Noncompetitive inhibitor", swatch: "line" },
+    { color: "#7c3aed", he: "מעכב לא תחרותי", en: "Noncompetitive inhibitor", swatch: "line" },
     { color: "#b45309", he: "תוצרים", en: "Products", swatch: "dot" },
   ],
   steps: [
@@ -114,7 +114,7 @@ export const enzymeKinetics: ProcessScene = {
       elements: k3,
     },
     {
-      titleHe: "עיכוב לא-תחרותי", titleEn: "Noncompetitive Inhibition",
+      titleHe: "עיכוב לא תחרותי", titleEn: "Noncompetitive Inhibition",
       descHe: "המעכב נקשר לאתר אחר באנזים (גם כשהמצע קשור) ומשנה את צורת האתר הפעיל, כך שחלק ממולקולות האנזים לא פעילות. הוספת מצע לא עוזרת: Vmax יורדת, ו-Km נשאר זהה (במקרה הכללי, עיכוב מעורב, גם Km משתנה).",
       descEn: "The inhibitor binds a different site (even with substrate bound) and alters the active site, so part of the enzyme is inactive. Adding substrate does not help: Vmax falls while Km stays the same (in the general case, mixed inhibition, Km changes too).",
       elements: k4,

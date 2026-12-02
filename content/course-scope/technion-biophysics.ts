@@ -124,7 +124,7 @@ export const technionBiophysicsScope: CourseScope = {
     },
     "bp-motor-principles": {
       cycle: named(MOTORS, "מחזור מכנו-כימי"),
-      mechanisms: named(MOTORS, "מכת כוח ומחגר בראוני"),
+      mechanisms: named(MOTORS, "מכת כוח ו-Brownian ratchet"),
       "force-velocity": named(MOTORS, "כוח ומהירות"),
       efficiency: named(MOTORS, "עבודה ויעילות"),
       randomness: heading(MOTORS, "פרמטר האקראיות"),

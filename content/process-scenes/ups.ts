@@ -34,7 +34,7 @@ const step1: El[] = [
   sub(S1), degron(S1),
   ...ub(1, 40, 70), ...ub(2, 70, 104), ...ub(3, 36, 140), ...ub(4, 64, 178),
   label("l_sub", 180, 64, "Target protein", "חלבון מטרה", [150, 116], { anchor: "start" }),
-  label("l_deg", 196, 250, "Degron (misfolded / signal)", "דגרון — אות לפירוק", [115, 111], { anchor: "start", shortHe: "דגרון", short: "Degron" }),
+  label("l_deg", 196, 250, "Degron (misfolded / signal)", "degron — אות לפירוק", [115, 111], { anchor: "start", shortHe: "degron", short: "Degron" }),
   label("l_ub", 8, 270, "Ubiquitin (76 aa)", "אוביקוויטין (76 ח\"א)", [60, 188], { anchor: "start", shortHe: "אוביקוויטין", short: "Ubiquitin" }),
 ];
 
@@ -119,6 +119,13 @@ const step7: El[] = [
 export const ups: ProcessScene = {
   slug: SLUG,
   source: "Alberts 7e ch. 6",
+  // names as already published (2026-12-02), so the scene can be republished with publish-scene
+  meta: {
+    topic: "cell-biology",
+    nameHe: "פירוק חלבונים ומערכת האוביקוויטין-פרוטאזום", nameEn: "Protein Degradation and the Ubiquitin-Proteasome System",
+    descHe: "אנימציה: פירוק חלבונים ומערכת האוביקוויטין-פרוטאזום", descEn: "Animation: Protein Degradation and the Ubiquitin-Proteasome System",
+    source: "Alberts 7e ch. 6",
+  },
   legend: [
     { color: C.protein, he: "חלבון המטרה", en: "Target protein", swatch: "line" },
     { color: "#a16207", he: "אוביקוויטין (Ub)", en: "Ubiquitin (Ub)", swatch: "ring" },
@@ -129,7 +136,7 @@ export const ups: ProcessScene = {
   steps: [
     {
       titleHe: "חלבון מטרה ואוביקוויטין", titleEn: "Target Protein and Ubiquitin",
-      descHe: "חלבונים פגומים, שגוי-קיפול או קצרי-חיים (למשל ציקלינים) נושאים אות פירוק — דגרון. אוביקוויטין הוא חלבון קטן (76 חומצות אמינו) ושמור מאוד, שמשמש כתג: חלבון שמסומן בשרשרת אוביקוויטין מיועד לפירוק בפרוטאזום.",
+      descHe: "חלבונים פגומים, שגוי-קיפול או קצרי-חיים (למשל ציקלינים) נושאים אות פירוק — degron. אוביקוויטין הוא חלבון קטן (76 חומצות אמינו) ושמור מאוד, שמשמש כתג: חלבון שמסומן בשרשרת אוביקוויטין מיועד לפירוק בפרוטאזום.",
       descEn: "Damaged, misfolded or short-lived proteins (for example cyclins) carry a degradation signal — a degron. Ubiquitin is a small (76 amino acids), highly conserved protein used as a tag: a protein marked with a ubiquitin chain is sent to the proteasome.",
       elements: step1,
     },
@@ -142,7 +149,7 @@ export const ups: ProcessScene = {
     },
     {
       titleHe: "E2 ו-E3 מסמנים את המצע", titleEn: "E2 and E3 Tag the Substrate",
-      descHe: "ה-Ub מועבר מ-E1 לאנזים המצמיד E2 (שוב בקשר תיואסטר). ליגאז E3 מזהה את הדגרון של המצע ומקרב אליו את E2~Ub, וה-Ub נקשר לליזין במצע בקשר איזופפטידי. בתא יש מאות סוגי E3 — הם שקובעים איזה חלבון יפורק ומתי.",
+      descHe: "ה-Ub מועבר מ-E1 לאנזים המצמיד E2 (שוב בקשר תיואסטר). ליגאז E3 מזהה את ה-degron של המצע ומקרב אליו את E2~Ub, וה-Ub נקשר לליזין במצע בקשר איזופפטידי. בתא יש מאות סוגי E3 — הם שקובעים איזה חלבון יפורק ומתי.",
       descEn: "Ub is passed from E1 to a conjugating enzyme E2 (again as a thioester). An E3 ligase recognises the substrate's degron and brings E2~Ub to it, and Ub is joined to a lysine on the substrate by an isopeptide bond. Cells have hundreds of E3s — they decide which protein is degraded and when.",
       elements: step3,
       highlight: ["e2", "e2_t", "e3", "e3_t", "ub1", "ub1_t", "b1", "sub", "lys"],

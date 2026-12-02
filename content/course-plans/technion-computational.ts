@@ -48,7 +48,7 @@ const LECTURES: { titleHe: string; items: PlanItem[]; practice: PlanItem[] }[] =
   { titleHe: "עיבוד תמונה: מטריצות, סף וסינון", items: sec(cbImages), practice: probs(cbImages) },
   { titleHe: "סגמנטציה, מדידה ומעקב", items: sec(cbSegmentationTracking), practice: probs(cbSegmentationTracking) },
   { titleHe: "מודלים דינמיים וסימולציה", items: sec(cbDynamics), practice: probs(cbDynamics) },
-  { titleHe: "משוב, יציבות ותיקוף מודלים", items: sec(cbFeedback), practice: probs(cbFeedback) },
+  { titleHe: "משוב, יציבות וולידציה של מודלים", items: sec(cbFeedback), practice: probs(cbFeedback) },
   { titleHe: "יישום משולב וסיכום", items: sec(cbReview), practice: probs(cbReview) },
   { titleHe: "הפרויקט המסכם (70% מהציון): תכנון, נתונים, שחזוריות ודוח", items: sec(cbProject), practice: probs(cbProject) },
 ];

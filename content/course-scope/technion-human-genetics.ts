@@ -45,7 +45,7 @@ export const technionHumanGeneticsScope: CourseScope = {
     "hg-variants": {
       variation: heading(MOLECULAR, "סוגי השונות בגנום"),
       mechanisms: named(MOLECULAR, "איך וריאנט פוגע בגן"),
-      function: named(MOLECULAR, "אובדן ורווח בתפקוד, מינון והשפעה שלילית-דומיננטית"),
+      function: named(MOLECULAR, "אובדן ורווח בתפקוד, מינון והשפעה דומיננטית-שלילית"),
       heterogeneity: heading(MOLECULAR, "הטרוגניות"),
       mosaicism: heading(MOLECULAR, "מוזאיקה"),
     },
@@ -170,7 +170,7 @@ export const technionHumanGeneticsScope: CourseScope = {
       gametes: outside("גמטות רקומביננטיות"),
       crossover: outside("שחלוף"),
       rf: outside("תדירות רקומבינציה"),
-      "three-point": outside("הצלבה תלת-נקודתית"),
+      "three-point": outside("הכלאה תלת-נקודתית"),
       interference: outside("אינטרפרנציה"),
       "map-vs-physical": outside("מפה גנטית ופיזית"),
       human: refresher(MAPPING, "מיפוי באדם וציון LOD"),

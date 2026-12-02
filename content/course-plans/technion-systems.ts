@@ -46,7 +46,7 @@ const LECTURES: { titleHe: string; items: PlanItem[]; practice: PlanItem[] }[] =
   { titleHe: "תגובה של צומת בודד ומשוב עצמי", items: [...sec(syResponseFeedback), ...sec(cbFeedback, "nar", "compare", "stability")], practice: probs(syResponseFeedback) },
   { titleHe: "לולאה קוהרנטית: השהיה תלוית סימן", items: [...sec(syFflCoherent), ...sec(cbNetworks, "motifs")], practice: probs(syFflCoherent) },
   { titleHe: "לולאה אי-קוהרנטית: ספייק והאצה", items: sec(syFflIncoherent), practice: probs(syFflIncoherent) },
-  { titleHe: "דו-יציבות, היסטרזיס ומפסק למבדה", items: [...sec(syBistability), ...sec(cbFeedback, "toggle")], practice: probs(syBistability) },
+  { titleHe: "bistability, היסטרזיס ומפסק למבדה", items: [...sec(syBistability), ...sec(cbFeedback, "toggle")], practice: probs(syBistability) },
   { titleHe: "מידע מיקומי והתמיינות בעובר", items: sec(syDevelopment), practice: probs(syDevelopment) },
   { titleHe: "מחזורי שינוי קוולנטי ורגישות סדר-אפס", items: sec(syCovalent), practice: probs(syCovalent) },
   { titleHe: "מעבר אותות ובקרת שעתוק בתאי יונקים", items: sec(sySignaling), practice: probs(sySignaling) },
@@ -60,7 +60,7 @@ export const technionSystemsPlan: CoursePlan = {
   courseSlug: "technion-systems",
   lectureOrder: {
     confidence: "syllabus",
-    noteHe: "אין לוח הרצאות ציבורי לקורס, אך תיאור הקורס בפורטל מפורט במיוחד וכולל תוצאות למידה ממוספרות שמונות את המוטיבים בשמם, את תפקידיהם ואת מערכות הדוגמה. הסדר כאן עוקב אחרי סדר הנושאים ותוצאות הלמידה: יסודות וכלים, מוטיבים לפי סדר מורכבות (משוב עצמי, לולאות הזנה קדימה, דו-יציבות), ואז היישומים הביולוגיים שנזכרים במפורש. חלוקת הנושאים ליחידות היא בחירה שלנו, לא לוח רשמי. לחלק מהיחידות מקושרים סעיפי רענון מקורס הביולוגיה החישובית (134141) — שאינו מקצוע קדם, ולכן כל יחידה כאן עומדת בפני עצמה ומעמיקה מעבר אליהם.",
+    noteHe: "אין לוח הרצאות ציבורי לקורס, אך תיאור הקורס בפורטל מפורט במיוחד וכולל תוצאות למידה ממוספרות שמונות את המוטיבים בשמם, את תפקידיהם ואת מערכות הדוגמה. הסדר כאן עוקב אחרי סדר הנושאים ותוצאות הלמידה: יסודות וכלים, מוטיבים לפי סדר מורכבות (משוב עצמי, לולאות הזנה קדימה, bistability), ואז היישומים הביולוגיים שנזכרים במפורש. חלוקת הנושאים ליחידות היא בחירה שלנו, לא לוח רשמי. לחלק מהיחידות מקושרים סעיפי רענון מקורס הביולוגיה החישובית (134141) — שאינו מקצוע קדם, ולכן כל יחידה כאן עומדת בפני עצמה ומעמיקה מעבר אליהם.",
     links: [PORTAL],
   },
   tutorialOrder: null,

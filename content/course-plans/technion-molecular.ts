@@ -37,10 +37,10 @@ const MED = { labelHe: "הקורס המקביל ברפואה (274243) — ראי
 
 const LECTURES: { titleHe: string; items: PlanItem[]; practice: PlanItem[] }[] = [
   { titleHe: "חומצות גרעין: אבני הבניין והסליל הכפול", items: sec(molNucleicAcids, "nucleotides", "polynucleotide", "double-helix", "forms"), practice: probs(molNucleicAcids, "chargaff", "complement") },
-  { titleHe: "דנטורציה והכלאה, Southern ו-FISH, פיתול-על ו-RNA", items: sec(molNucleicAcids, "melting", "blotting", "supercoiling", "rna"), practice: probs(molNucleicAcids, "southern-probe", "helix-geometry", "linking-number") },
+  { titleHe: "דנטורציה והכלאה, Southern ו-FISH, supercoiling ו-RNA", items: sec(molNucleicAcids, "melting", "blotting", "supercoiling", "rna"), practice: probs(molNucleicAcids, "southern-probe", "helix-geometry", "linking-number") },
   { titleHe: "אריזת ה-DNA: הנוקלאוזום ורמות הכרומטין", items: sec(molChromatin, "packaging", "nucleosome", "levels"), practice: probs(molChromatin) },
   { titleHe: "אאוכרומטין והטרוכרומטין, צנטרומר וטלומרים; ניסויי MNase ו-DNase", items: sec(molChromatin, "euchromatin", "centromere-telomere", "nuclease-assays", "assembly"), practice: [] },
-  { titleHe: "שכפול: חצי-שמרני, DNA פולימראז ומזלג השכפול", items: [...sec(molReplicationFork, "semiconservative", "polymerase", "fork", "enzymes"), proc("dna-replication")], practice: probs(molReplicationFork, "meselson-stahl", "mutant-fork") },
+  { titleHe: "שכפול: סמי-קונסרבטיבי, DNA פולימראז ומזלג השכפול", items: [...sec(molReplicationFork, "semiconservative", "polymerase", "fork", "enzymes"), proc("dna-replication")], practice: probs(molReplicationFork, "meselson-stahl", "mutant-fork") },
   { titleHe: "הרפליזום, דיוק השכפול, שכפול באאוקריוטים ו-PCR", items: [...sec(molReplicationFork, "replisome", "fidelity", "eukaryotes", "pcr"), proc("pcr")], practice: probs(molReplicationFork, "replication-time", "pcr-cycles") },
   { titleHe: "התחלה וסיום של שכפול; קצות הכרומוזום וטלומראז", items: sec(molReplicationOrigins), practice: probs(molReplicationOrigins) },
   { titleHe: "PCR, ריצוף סנגר ושיבוט", items: sec(molPcrSequencing), practice: probs(molPcrSequencing) },

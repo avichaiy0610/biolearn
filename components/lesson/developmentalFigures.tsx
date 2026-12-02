@@ -237,7 +237,7 @@ function BicoidGradient() {
 function SegmentationCascade() {
   const rows = [40, 108, 176, 244];
   return (
-    <Svg h={282} label="מפל קביעת המקטעים בזבוב, מלמעלה למטה: גנים אימהיים יוצרים מפלים; גני פער מתבטאים באזורים רחבים; גני זוג-כלל ב-7 פסים; גני קוטביות המקטע ב-14 פסים.">
+    <Svg h={282} label="מפל קביעת המקטעים בזבוב, מלמעלה למטה: גנים אימהיים יוצרים מפלים; גני פער מתבטאים באזורים רחבים; גני pair-rule ב-7 פסים; גני קוטביות המקטע ב-14 פסים.">
       <defs>
         <linearGradient id="dvBcdGrad2" x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stopColor={BLUE} stopOpacity={0.7} />
@@ -258,7 +258,7 @@ function SegmentationCascade() {
         </g>
       ))}
 
-      <He x={440} y={rows[2] - 8} size={10.5} anchor="end" bold>גני זוג-כלל — 7 פסים (eve, ftz)</He>
+      <He x={440} y={rows[2] - 8} size={10.5} anchor="end" bold>גני pair-rule — 7 פסים (eve, ftz)</He>
       <rect x={40} y={rows[2]} width={400} height={26} rx={13} fill="white" stroke={INK} strokeWidth={1.2} />
       {[0, 1, 2, 3, 4, 5, 6].map((i) => <rect key={i} x={86 + i * 48} y={rows[2] + 3} width={18} height={20} fill={FILL.red} />)}
 

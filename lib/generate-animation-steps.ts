@@ -106,7 +106,7 @@ const PROCESS_SCRIPTS: ProcessScript[] = [
     stepCount: "7",
     maxTokens: 8000,
     body: `UBIQUITIN–PROTEASOME SYSTEM — 7 steps. Colours: substrate protein #7c3aed (a folded 10-point path, strokeWidth 6), ubiquitin #fde047/#a16207 (circle r12 + text "Ub"), E1 #bae6fd, E2 #bbf7d0, E3 #fed7aa (use "enzyme" composites), ATP badge.
-STEP 1 "Target protein & ubiquitin": folded substrate with a red degron dot; four free Ub; labels "Target protein"/"חלבון מטרה", "Degron"/"דגרון", "Ubiquitin (76 aa)".
+STEP 1 "Target protein & ubiquitin": folded substrate with a red degron dot; four free Ub; labels "Target protein"/"חלבון מטרה", "Degron"/"degron", "Ubiquitin (76 aa)".
 STEP 2 "E1 activates Ub (ATP)": E1 enzyme; ub1 bonded to it (thioester); badge "ATP → AMP + PPᵢ".
 STEP 3 "E2 and E3 tag the substrate": E2 carries Ub; E3 binds the substrate's degron; ub1 now on a lysine ("K") of the substrate.
 STEP 4 "Poly-ubiquitin chain (K48)": chain of 4 Ub linked Lys48 → Gly76 on the substrate.

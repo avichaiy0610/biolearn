@@ -126,14 +126,14 @@ export const technionComputationalScope: CourseScope = {
       compare: heading(SIM, "השוואת זמני תגובה"),
       stability: heading(SIM, "יציבות של מצב יציב"),
       toggle: beyond("משוב חיובי ומתג גנטי"),
-      validation: heading(SIM, "תיקוף מודלים"),
+      validation: heading(SIM, "ולידציה של מודלים"),
     },
     "cb-project": {
       question: PROJECT("בחירת שאלה מתאימה"),
       data: PROJECT("מקורות נתונים ציבוריים"),
       plan: PROJECT("תכנון וחלוקת עבודה בזוג"),
       reproducible: PROJECT("קוד שאפשר לשחזר"),
-      validate: PROJECT("תיקוף בתוך הפרויקט"),
+      validate: PROJECT("ולידציה בתוך הפרויקט"),
       report: PROJECT("דוח והצגה"),
     },
     "cb-review": {

@@ -165,7 +165,7 @@ export const technionStemCellsScope: CourseScope = {
       phases: outside("שלבי מחזור התא"),
       cdk: outside("CDK"),
       ubiquitin: outside("יוביקוויטין"),
-      licensing: outside("רישוי שכפול"),
+      licensing: outside("licensing של מקורות השכפול"),
       mitosis: outside("מיטוזה"),
       g1: refresher(CULTURE, "נקודת הבקרה ב-G1", "ביולוגיה של התא"),
       p53: refresher(CULTURE, "p53 ותגובה לנזק", "ביולוגיה של התא"),
@@ -185,7 +185,7 @@ export const technionStemCellsScope: CourseScope = {
       adherens: refresher(HEAL, "חיבורי הידבקות", "ביולוגיה של התא"),
       desmosomes: refresher(HEAL, "דסמוזומים", "ביולוגיה של התא"),
       hemidesmosomes: outside("המי-דסמוזומים"),
-      gap: outside("צמתי פער"),
+      gap: outside("gap junctions"),
     },
     "gx-epigenetics": {
       definition: refresher(REPROG, "מהי אפיגנטיקה", "בקרת הביטוי הגנטי"),

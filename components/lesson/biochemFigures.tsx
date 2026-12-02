@@ -290,7 +290,7 @@ function LineweaverBurk() {
 const INH = {
   competitive: { f: (x: number) => 2 * x + 1, he: "תחרותי: הקווים נחתכים על ציר y", aria: "עיכוב תחרותי: Vmax לא משתנה, השיפוע עולה, הקווים נחתכים על ציר y" },
   uncompetitive: { f: (x: number) => x + 2, he: "Uncompetitive: קווים מקבילים", aria: "עיכוב שבו המעכב נקשר רק ל-ES: אותו שיפוע, קווים מקבילים" },
-  noncompetitive: { f: (x: number) => 2 * x + 2, he: "לא-תחרותי טהור: נחתכים על ציר x", aria: "עיכוב לא-תחרותי טהור: Km לא משתנה, Vmax יורד, הקווים נחתכים על ציר x" },
+  noncompetitive: { f: (x: number) => 2 * x + 2, he: "לא תחרותי טהור: נחתכים על ציר x", aria: "עיכוב לא תחרותי טהור: Km לא משתנה, Vmax יורד, הקווים נחתכים על ציר x" },
 } as const;
 function InhibitionLB({ kind }: { kind: keyof typeof INH }) {
   const s = scale(40, 460, 240, 46, -1.4, 2.2, 0, 6.6);
@@ -429,7 +429,7 @@ export const BIOCHEM_FIGURES: Record<string, { el: () => React.ReactElement; cap
   lineweaver: { el: LineweaverBurk, captionHe: "גרף ליינוויבר-ברק של אותו אנזים: 1/V₀ מול 1/[S] הוא קו ישר. החיתוך עם ציר y הוא 1/Vₘₐₓ, החיתוך עם ציר x הוא −1/Kₘ, והשיפוע הוא Kₘ/Vₘₐₓ. הנקודות נמדדות רק בצד החיובי; הקו המקווקו הוא המשכה." },
   "inh-competitive": { el: InhCompetitive, captionHe: "עיכוב תחרותי בגרף ליינוויבר-ברק (המעכב מכפיל את Kₘ הנראה פי 2). Vₘₐₓ לא משתנה, ולכן הקווים נחתכים על ציר y; השיפוע עולה." },
   "inh-uncompetitive": { el: InhUncompetitive, captionHe: "עיכוב שבו המעכב נקשר רק ל-ES (uncompetitive). Vₘₐₓ ו-Kₘ יורדים באותו יחס, ולכן השיפוע Kₘ/Vₘₐₓ לא משתנה — קווים מקבילים." },
-  "inh-noncompetitive": { el: InhNoncompetitive, captionHe: "עיכוב לא-תחרותי טהור. Kₘ לא משתנה ו-Vₘₐₓ יורד, ולכן הקווים נחתכים על ציר x (ב-−1/Kₘ). כך נראה גם אנזים שחלק ממנו הושבת על ידי מעכב בלתי הפיך." },
+  "inh-noncompetitive": { el: InhNoncompetitive, captionHe: "עיכוב לא תחרותי טהור. Kₘ לא משתנה ו-Vₘₐₓ יורד, ולכן הקווים נחתכים על ציר x (ב-−1/Kₘ). כך נראה גם אנזים שחלק ממנו הושבת על ידי מעכב בלתי הפיך." },
   "catalytic-triad": { el: CatalyticTriad, captionHe: "השלישייה הקטליטית של כימוטריפסין. Asp102 מכוון את His57; His57 מושך את הפרוטון מה-OH של Ser195, והסרין תוקף את פחמן הקרבוניל של הקשר שנחתך. המטען השלילי שנוצר על החמצן מיוצב בחור האוקסיאניון. סכמטי." },
   "allosteric-curves": { el: AllostericCurves, captionHe: "קינטיקה סיגמואידית של אנזים אלוסטרי, מחושבת במודל המתואם (MWC) עם 6 אתרים כמו ב-ATCase, ומקדמים אלוסטריים מ-Berg: L = 200 בלי אפקטורים, 1250 עם CTP, 70 עם ATP (יחס הזיקה בין T ל-R נבחר להמחשה). CTP מייצב את T ומזיז את העקומה ימינה; ATP מייצב את R ומזיז שמאלה." },
   "kinase-cycle": { el: KinaseCycle, captionHe: "מחזור זרחון. קינאז מעביר את הפוספט האחרון של ATP לשייר עם OH; פוספטאז מסיר אותו בהידרוליזה. אלה שתי תגובות נפרדות, וכל אחת בלתי הפיכה — לכן המחזור עולה ATP אחד, ומצב החלבון נקבע לפי היחס בין שני האנזימים." },

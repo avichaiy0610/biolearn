@@ -155,11 +155,11 @@ export const technionBiostatisticsScope: CourseScope = {
     },
     // Prerequisite unit (genetics 134020), linked as a refresher.
     "mendel-probability": {
-      probability: named(CONDITIONAL, "רענון — הסתברות בהצלבות"),
+      probability: named(CONDITIONAL, "רענון — הסתברות בהכלאות"),
       "chi-square": heading(RELATIONS, "רענון — מבחן χ² לטיב התאמה"),
       method: extension("שיטת העבודה של מנדל (חומר מקורס הגנטיקה)"),
       segregation: extension("חוק ההיפרדות (חומר מקורס הגנטיקה)"),
-      testcross: extension("הצלבת מבחן (חומר מקורס הגנטיקה)"),
+      testcross: extension("הכלאת מבחן (חומר מקורס הגנטיקה)"),
       assortment: extension("חוק המיון הבלתי תלוי (חומר מקורס הגנטיקה)"),
     },
   },

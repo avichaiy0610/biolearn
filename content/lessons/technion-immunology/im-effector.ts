@@ -52,7 +52,7 @@ export const imEffector: Lesson = {
 
 ## תאים ציטוטוקסיים {#ctl}
 
-תא **CD8** נאיבי שהופעל (בדרך כלל בידי תא דנדריטי שהציג את האנטיגן ב**הצגה צולבת**, ולעיתים קרובות **בעזרת תא CD4** שהפעיל את אותו תא דנדריטי — "רישוי") הופך ל**תא T ציטוטוקסי** (CTL). הוא יוצא לרקמה ומחפש תאים שמציגים את הפפטיד על **MHC I**.
+תא **CD8** נאיבי שהופעל (בדרך כלל בידי תא דנדריטי שהציג את האנטיגן ב**הצגה צולבת**, ולעיתים קרובות **בעזרת תא CD4** שהפעיל את אותו תא דנדריטי — "licensing") הופך ל**תא T ציטוטוקסי** (CTL). הוא יוצא לרקמה ומחפש תאים שמציגים את הפפטיד על **MHC I**.
 
 **ההריגה** — מגע ישיר, **ספציפי** ו**ממוקד**:
 1. **סינפסה** — התא נצמד למטרה, והגרגירים שלו נעים לנקודת המגע.
@@ -72,7 +72,7 @@ export const imEffector: Lesson = {
 | תא דנדריטי | תא T נאיבי | MHC + פפטיד, B7–CD28, ציטוקינים | הפעלה ובחירת כיוון |
 | Th1 | מקרופאג | MHC II + פפטיד, IFN-γ, CD40L | הפעלה — הריגת חיידקים תוך-תאיים |
 | Tfh | תא B | MHC II + פפטיד, CD40L, IL-21 | מרכז נבט, החלפת איזוטיפ |
-| CD4 | תא דנדריטי | CD40L–CD40 | "רישוי" — התא הדנדריטי מפעיל טוב יותר CD8 |
+| CD4 | תא דנדריטי | CD40L–CD40 | "licensing" — התא הדנדריטי מפעיל טוב יותר CD8 |
 | CTL | תא נגוע | MHC I + פפטיד | הריגה |
 | NK | תא נגוע / סרטני | חוסר MHC I, אותות עקה; ADCC עם IgG | הריגה, IFN-γ |
 | Treg | תאים דנדריטיים, תאי T | CTLA-4, IL-10, TGF-β, צריכת IL-2 | דיכוי |
@@ -123,7 +123,7 @@ export const imEffector: Lesson = {
     { he: "תא T ציטוטוקסי", en: "Cytotoxic T lymphocyte (CTL)" },
     { he: "פרפורין / גרנזים / Fas–FasL", en: "Perforin / granzyme / Fas–Fas ligand" },
     { he: "אפופטוזיס / קספאזות", en: "Apoptosis / caspases" },
-    { he: "רישוי של תא דנדריטי", en: "Dendritic cell licensing" },
+    { he: "licensing של תא דנדריטי", en: "Dendritic cell licensing" },
     { he: "התכווצות התגובה", en: "Contraction phase" },
     { he: "זיכרון מרכזי / מבצע / שוכן רקמה", en: "Central / effector / tissue-resident memory T cells" },
     { he: "ALPS", en: "Autoimmune lymphoproliferative syndrome" },

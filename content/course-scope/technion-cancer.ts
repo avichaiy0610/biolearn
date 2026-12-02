@@ -161,7 +161,7 @@ export const technionCancerScope: CourseScope = {
       phases: outside("שלבי מחזור התא"),
       cdk: refresher(SUPPRESSORS, "Cdks וציקלינים"),
       ubiquitin: outside("שתי מערכות פירוק"),
-      licensing: outside("רישוי שכפול"),
+      licensing: outside("licensing של מקורות השכפול"),
       mitosis: outside("מיטוזה"),
       g1: refresher(SUPPRESSORS, "Rb ו-E2F"),
       p53: refresher(APOPTOSIS, "p53 ונזק ל-DNA"),

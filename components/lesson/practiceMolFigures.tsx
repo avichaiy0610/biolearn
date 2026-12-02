@@ -98,10 +98,10 @@ function MnaseH1() {
   return <Responsive draw={m => {
     const w = m ? 420 : 840;
     const samples: Lane[] = [
-      { label: ["טיפוס בר", "עיכול קצר"], bands: [180, 360, 540].map(size => ({ size, thickness: 6 })), annotate: true },
+      { label: ["זן בר", "עיכול קצר"], bands: [180, 360, 540].map(size => ({ size, thickness: 6 })), annotate: true },
       { label: ["ללא H1", "עיכול קצר"], bands: [165, 330, 495].map(size => ({ size, thickness: 6 })), annotate: true },
     ];
-    return <Svg w={w} h={m ? 1300 : 710} title="עיכול קצר של כרומטין מטיפוס בר ומשמר ללא H1"><Heading w={w}>עיכול כרומטין ב-MNase</Heading>
+    return <Svg w={w} h={m ? 1300 : 710} title="עיכול קצר של כרומטין מזן בר ומשמר ללא H1"><Heading w={w}>עיכול כרומטין ב-MNase</Heading>
       {m ? samples.map((lane, i) => <Gel key={i} id={`pmf-h1-m-${i}`} x={76} y={145 + i * 625} w={320} h={510} lanes={[markerLane(BP_MARKERS), lane]} markers={BP_MARKERS} min={90} max={900} mobile />) :
         <Gel id="pmf-h1-d" x={140} y={148} w={550} h={520} lanes={[markerLane(BP_MARKERS), ...samples]} markers={BP_MARKERS} min={90} max={900} />}
     </Svg>;
@@ -113,7 +113,7 @@ function RepCurves() {
     const w = m ? 420 : 840, left = m ? 65 : 90, right = m ? 275 : 640, top = 112, bottom = 440;
     const x = (t: number) => left + t / 80 * (right - left), y = (v: number) => bottom - v / 100 * (bottom - top);
     const curve = (points: number[][]) => points.map(([t, v], i) => `${i ? "L" : "M"}${x(t)} ${y(v)}`).join(" ");
-    return <Svg w={w} h={m ? 565 : 540} title="סינתזת DNA אחרי מעבר ל-42°C בטיפוס בר ובשלושה מוטנטים">
+    return <Svg w={w} h={m ? 565 : 540} title="סינתזת DNA אחרי מעבר ל-42°C בזן בר ובשלושה מוטנטים">
       <Heading w={w}>סינתזת DNA לאחר המעבר</Heading><He x={m ? 190 : 220} y={77} size={m ? 18 : 20}>DNA שסונתז (יחסי)</He>
       {[20, 40, 60, 80, 100].map(v => <S key={v} d={`M${left} ${y(v)} H${right}`} c="#e3e8ef" w={1} />)}
       <S d={`M${left} ${top - 8} V${bottom} H${right + 8}`} />
@@ -123,7 +123,7 @@ function RepCurves() {
       <S d={curve([[0, 0], [20, 21], [40, 44], [60, 69], [80, 94]])} c={PURPLE} w={3} dash />
       <S d={curve([[0, 0], [20, 22], [40, 45], [60, 45], [80, 45]])} c={ORANGE} w={3.5} />
       <S d={curve([[0, 2], [80, 2]])} c={GREEN} w={3.5} />
-      <He x={m ? 350 : 740} y={y(100) - 4} color={BLUE} bold>טיפוס בר</He>
+      <He x={m ? 350 : 740} y={y(100) - 4} color={BLUE} bold>זן בר</He>
       <He x={m ? 350 : 740} y={y(94) + 19} color={PURPLE} bold>מוטנט 1</He>
       <He x={m ? 350 : 740} y={y(45) + 6} color={ORANGE} bold>מוטנט 2</He>
       <He x={m ? 350 : 740} y={y(2) + 6} color={GREEN} bold>מוטנט 3</He>
@@ -138,8 +138,8 @@ function RepFragments() {
     const marker = markerLane([...sizes, 25]);
     const fragments: Band[] = [{ size: 1.25, intensity: .5, thickness: 15, spread: 10 }, { size: 1.7, intensity: .35, thickness: 12, spread: 8 }];
     const lanes: Lane[] = [
-      { label: ["טיפוס בר", "פולס"], bands: [...fragments, { size: 25, thickness: 11 }], smear: [.9, 2.2, 1] },
-      { label: ["טיפוס בר", "אחרי צ'ייס"], bands: [{ size: 25, thickness: 13 }] },
+      { label: ["זן בר", "פולס"], bands: [...fragments, { size: 25, thickness: 11 }], smear: [.9, 2.2, 1] },
+      { label: ["זן בר", "אחרי צ'ייס"], bands: [{ size: 25, thickness: 13 }] },
       { label: ["מוטנט 1", "פולס"], bands: fragments, smear: [.9, 2.2, 1] },
       { label: ["מוטנט 1", "אחרי צ'ייס"], bands: fragments, smear: [.9, 2.2, 1] },
     ];
@@ -155,10 +155,10 @@ function RepFragments() {
 function RhoNorthern() {
   return <Responsive draw={m => {
     const w = m ? 420 : 840, sizes = [.5, 1, 1.5, 2, 3];
-    return <Svg w={w} h={m ? 1110 : 625} title="Northern בזן rho רגיש-טמפרטורה, עם גששים לגנים X ו-Y">
+    return <Svg w={w} h={m ? 1110 : 625} title="Northern בזן rho רגיש-טמפרטורה, עם גלאים לגנים X ו-Y">
       <Heading w={w}>זן rho רגיש-טמפרטורה</Heading>
       {["X", "Y"].map((gene, i) => <g key={gene} transform={`translate(${m ? 0 : i * 420} ${m ? i * 520 : 0})`}>
-        <He x={210} y={83} size={21} bold>{`גשש לגן ${gene}`}</He>
+        <He x={210} y={83} size={21} bold>{`גלאי לגן ${gene}`}</He>
         <Gel id={`pmf-rho-${m}-${gene}`} x={76} y={148} w={320} h={395} mobile={m} dark={false} unit="kb" min={.4} max={3.5} markers={sizes} lanes={[
           markerLane(sizes),
           { label: ["30°C"], bands: [{ size: i === 0 ? 1.2 : .9, thickness: 8 }] },
@@ -170,11 +170,11 @@ function RhoNorthern() {
 }
 
 const EMSA_ROWS = [
-  { label: ["גשש מסומן"], values: [1, 1, 1, 1, 1, 1] },
+  { label: ["גלאי מסומן"], values: [1, 1, 1, 1, 1, 1] },
   { label: ["תמצית מתאים מחוממים"], values: [0, 1, 1, 1, 1, 0] },
   { label: ["תמצית מתאים", "לא מחוממים"], values: [0, 0, 0, 0, 0, 1] },
-  { label: ["עודף גשש לא מסומן"], values: [0, 0, 1, 0, 0, 0] },
-  { label: ["עודף גשש מוטנטי", "לא מסומן"], values: [0, 0, 0, 1, 0, 0] },
+  { label: ["עודף גלאי לא מסומן"], values: [0, 0, 1, 0, 0, 0] },
+  { label: ["עודף גלאי מוטנטי", "לא מסומן"], values: [0, 0, 0, 1, 0, 0] },
   { label: ["נוגדן נגד HSF1"], values: [0, 0, 0, 0, 1, 0] },
 ];
 function EmsaPanel({ mobile, group = 0 }: { mobile: boolean; group?: number }) {
@@ -201,11 +201,11 @@ function EmsaPanel({ mobile, group = 0 }: { mobile: boolean; group?: number }) {
         {bands.map((b, k) => <g key={k}><rect x={cx - bw / 2 - 1} y={b.y - 5} width={bw + 2} height={10} rx={3} fill="#26303b" opacity={b.opacity * .5} filter={`url(#${id}-soft)`} /><rect x={cx - bw / 2} y={b.y - 3} width={bw} height={6} rx={3} fill="#26303b" opacity={b.opacity} /></g>)}
       </g>;
     })}
-    <He x={m ? 285 : 690} y={free + 6} size={18} color={MUTED}>גשש חופשי</He>
+    <He x={m ? 285 : 690} y={free + 6} size={18} color={MUTED}>גלאי חופשי</He>
   </g>;
 }
 function HsfEmsa() {
-  return <Responsive draw={m => <Svg w={m ? 420 : 840} h={m ? 1430 : 715} title="EMSA עם גשש מסומן, תמציות תאים ותוספות לפי מסלולים 1–6">
+  return <Responsive draw={m => <Svg w={m ? 420 : 840} h={m ? 1430 : 715} title="EMSA עם גלאי מסומן, תמציות תאים ותוספות לפי בארות 1–6">
     <Heading w={m ? 420 : 840}>EMSA</Heading>
     {m ? [0, 1].map(group => <g key={group} transform={`translate(0 ${group * 710})`}><EmsaPanel mobile group={group} /></g>) : <EmsaPanel mobile={false} />}
   </Svg>} />;
@@ -256,10 +256,10 @@ function SpliceRtpcr() {
 
 export const PRACTICE_MOL_FIGURES: Record<string, { el: () => React.ReactElement; captionHe: string }> = {
   "pr-mnase-gel": { el: MnaseGel, captionHe: "DNA שהופק מכרומטין לאחר עיכול קצר וארוך ב-MNase, לצד סמן גדלים. תוצאות סכמטיות להמחשה." },
-  "pr-mnase-h1": { el: MnaseH1, captionHe: "DNA לאחר עיכול קצר ב-MNase בטיפוס בר ובשמר ללא H1; גדלי הפסים מצוינים ב-bp. תוצאות סכמטיות להמחשה." },
-  "pr-rep-curves": { el: RepCurves, captionHe: "כמות DNA שסונתז לאורך זמן לאחר מעבר ל-42°C בטיפוס בר ובשלושה מוטנטים. תוצאות סכמטיות להמחשה." },
-  "pr-rep-fragments": { el: RepFragments, captionHe: "DNA חדש מסומן מטיפוס בר וממוטנט 1 לאחר פולס וצ'ייס, בג'ל מפרק בסיסי. תוצאות סכמטיות להמחשה." },
+  "pr-mnase-h1": { el: MnaseH1, captionHe: "DNA לאחר עיכול קצר ב-MNase בזן בר ובשמר ללא H1; גדלי הפסים מצוינים ב-bp. תוצאות סכמטיות להמחשה." },
+  "pr-rep-curves": { el: RepCurves, captionHe: "כמות DNA שסונתז לאורך זמן לאחר מעבר ל-42°C בזן בר ובשלושה מוטנטים. תוצאות סכמטיות להמחשה." },
+  "pr-rep-fragments": { el: RepFragments, captionHe: "DNA חדש מסומן מזן בר וממוטנט 1 לאחר פולס וצ'ייס, בג'ל מפרק בסיסי. תוצאות סכמטיות להמחשה." },
   "pr-rho-northern": { el: RhoNorthern, captionHe: "Northern של תעתיקי הגנים X ו-Y בזן rho רגיש-טמפרטורה, ב-30°C וב-42°C. תוצאות סכמטיות להמחשה." },
-  "pr-hsf-emsa": { el: HsfEmsa, captionHe: "EMSA בשישה מסלולים עם גשש מסומן, תמציות תאים והתוספות המפורטות בטבלה. תוצאות סכמטיות להמחשה." },
+  "pr-hsf-emsa": { el: HsfEmsa, captionHe: "EMSA בשש בארות עם גלאי מסומן, תמציות תאים והתוספות המפורטות בטבלה. תוצאות סכמטיות להמחשה." },
   "pr-splice-rtpcr": { el: SpliceRtpcr, captionHe: "אזור הגן ומיקום המוטציה לצד RT-PCR מתאי בריא ומהילד, ללא טיפול ולאחר cycloheximide. תוצאות סכמטיות להמחשה." },
 };

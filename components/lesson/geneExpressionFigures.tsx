@@ -228,7 +228,7 @@ function DnaMethylationMaintenance() {
     </g>
   );
   return (
-    <Svg h={280} label="מתילציית שימור: אתר CpG ממותל בשני הגדילים; אחרי שכפול כל מולקולת בת חצי-ממותלת — גדיל ישן ממותל וגדיל חדש לא ממותל; DNMT1 עם UHRF1 מזהה את האתר החצי-ממותל וממתל את הגדיל החדש, וכך הדפוס עובר בחלוקה">
+    <Svg h={280} label="מתילציית שימור: אתר CpG ממותל בשני הגדילים; אחרי שכפול כל מולקולת בת המי-ממותלת — גדיל ישן ממותל וגדיל חדש לא ממותל; DNMT1 עם UHRF1 מזהה את האתר ההמי-ממותל וממתל את הגדיל החדש, וכך הדפוס עובר בחלוקה">
       <He x={240} y={20} size={12} bold>ממותל בשני הגדילים</He>
       {duplex(240, 44, true, true)}
       <Arrow x1={210} y1={102} x2={140} y2={128} />
@@ -236,7 +236,7 @@ function DnaMethylationMaintenance() {
       <He x={240} y={124} size={11} color={MUTED}>שכפול</He>
       {duplex(110, 150, true, false, true)}
       {duplex(370, 150, true, false, true)}
-      <He x={240} y={172} size={11.5} bold color={ORANGE}>חצי-ממותל</He>
+      <He x={240} y={172} size={11.5} bold color={ORANGE}>המי-ממותל</He>
       <Arrow x1={110} y1={208} x2={110} y2={226} color={RED} />
       <Arrow x1={370} y1={208} x2={370} y2={226} color={RED} />
       <La x={170} y={222} size={11} bold color={RED}>DNMT1 + UHRF1</La>
@@ -576,7 +576,7 @@ function DrosophilaCascade() {
     </g>
   );
   return (
-    <Svg h={310} label="מפל הבקרה בעובר הזבוב: גנים אימהיים יוצרים מפלי ריכוז (Bicoid בקדמה, Nanos באחור); גני פער מתבטאים באזורים רחבים; גני זוג-כלל בשבעה פסים; גני קוטביות מקטע ב-14 פסים; וגני Hox נותנים זהות לכל אזור. הקדמה (ראש) משמאל">
+    <Svg h={310} label="מפל הבקרה בעובר הזבוב: גנים אימהיים יוצרים מפלי ריכוז (Bicoid בקדמה, Nanos באחור); גני פער מתבטאים באזורים רחבים; גני pair-rule בשבעה פסים; גני קוטביות מקטע ב-14 פסים; וגני Hox נותנים זהות לכל אזור. הקדמה (ראש) משמאל">
       <He x={30} y={18} size={10.5} color={MUTED} anchor="start">קדמה</He>
       <He x={310} y={18} size={10.5} color={MUTED} anchor="end">אחור</He>
       {em(46, (x0, w, y) => (<g>
@@ -588,7 +588,7 @@ function DrosophilaCascade() {
         <rect x={x0 + 110} y={y - 20} width={50} height={40} fill={PURPLE} opacity={0.5} />
         <rect x={x0 + 170} y={y - 20} width={60} height={40} fill={ORANGE} opacity={0.5} />
       </g>), "פער", "אזורים רחבים")}
-      {em(166, (x0, _w, y) => (<g>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={x0 + 50 + i * 30} y={y - 20} width={12} height={40} fill={PURPLE} opacity={0.75} />)}</g>), "זוג-כלל", "7 פסים — even-skipped")}
+      {em(166, (x0, _w, y) => (<g>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={x0 + 50 + i * 30} y={y - 20} width={12} height={40} fill={PURPLE} opacity={0.75} />)}</g>), "pair-rule", "7 פסים — even-skipped")}
       {em(226, (x0, _w, y) => (<g>{Array.from({ length: 14 }, (_, i) => <rect key={i} x={x0 + 50 + i * 15} y={y - 20} width={5} height={40} fill={RED} opacity={0.7} />)}</g>), "קוטביות מקטע", "14 פסים")}
       {em(286, (x0, _w, y) => (<g>
         {[[60, 40, BLUE], [100, 40, GREEN], [140, 50, ORANGE], [190, 70, PURPLE]].map(([dx, w, c], i) => <rect key={i} x={x0 + (dx as number)} y={y - 20} width={w as number} height={40} fill={c as string} opacity={0.5} />)}
@@ -601,11 +601,11 @@ function DrosophilaCascade() {
 export const GENE_EXPRESSION_FIGURES: Record<string, { el: () => React.ReactElement; captionHe: string }> = {
   "lac-merodiploid": { el: LacMerodiploid, captionHe: "דיפלואידים חלקיים של אופרון lac, בלי משרן. למעלה: המדכא מעותק תקין של lacI מתפזר וקושר את שני האופרטורים — lacI⁻ רצסיבית ופועלת ב-trans. למטה: אופרטור Oᶜ לא קושר מדכא, אבל משפיע רק על ה-lacZ שלידו — פעולה ב-cis. סכמטי." },
   "lac-states": { el: LacStates, captionHe: "שלושה מצבים של אופרון lac. בלי לקטוז — המדכא (R) קשור לאופרטור. עם לקטוז — המשרן משחרר את המדכא; אם יש גם גלוקוז, רמת ה-cAMP נמוכה ו-CAP לא קשור — שעתוק חלש. בלי גלוקוז — CAP-cAMP מגייס את RNA פולימראז — שעתוק חזק. סכמטי." },
-  "trp-attenuation": { el: TrpAttenuation, captionHe: "אטנואציה באופרון trp. אזורים 1–4 ב-RNA המוביל יכולים להתזווג כ-3:4 (טרמינטור) או כ-2:3 (אנטי-טרמינטור). מיקום הריבוזום שמתרגם את הפפטיד המוביל קובע מה ייווצר: כשיש טריפטופן הוא מכסה את אזור 2 → 3:4; כשחסר — הוא נתקע באזור 1 → 2:3. סכמטי." },
+  "trp-attenuation": { el: TrpAttenuation, captionHe: "אטנואציה באופרון trp. אזורים 1–4 ב-RNA המוביל יכולים להזדווג כ-3:4 (טרמינטור) או כ-2:3 (אנטי-טרמינטור). מיקום הריבוזום שמתרגם את הפפטיד המוביל קובע מה ייווצר: כשיש טריפטופן הוא מכסה את אזור 2 → 3:4; כשחסר — הוא נתקע באזור 1 → 2:3. סכמטי." },
   "dna-binding-motifs": { el: DnaBindingMotifs, captionHe: "ארבעה מוטיבים עיקריים לקישור DNA בגורמי שעתוק. ברובם סליל α (אדום) נכנס לחריץ הגדול של ה-DNA ומזהה את הבסיסים. ברוכסן לאוצין ובסליל-לולאה-סליל החלבון פועל כדימר, ולכן השותף קובע את האתר ואת התוצאה. סכמטי." },
   "gal-switch": { el: GalSwitch, captionHe: "המתג של גני GAL בשמרים. Gal4 קשור תמיד ל-UASᴳ. בלי גלקטוז Gal80 מכסה את אזור ההפעלה שלו; גלקטוז נקשר ל-Gal3, שקושר את Gal80 ומשחרר את אזור ההפעלה — ו-Gal4 מגייס את Mediator ואת RNA פולימראז II. סכמטי." },
   "histone-marks": { el: HistoneMarks, captionHe: "סימנים עיקריים על זנב ההיסטון H3. אצטילציה (כחול) ו-H3K4me3, H3K36me3 (ירוק) קשורים לגנים פעילים; H3K9me3 ו-H3K27me3 (אדום) — להשתקה. המשמעות של מתילציה תלויה במיקום, והיא פועלת דרך חלבונים שקוראים אותה. סכמטי." },
-  "dna-methylation-maintenance": { el: DnaMethylationMaintenance, captionHe: "מתילציית שימור. אחרי שכפול, כל אתר CpG חצי-ממותל: הגדיל הישן ממותל והחדש (כתום) לא. DNMT1, בעזרת UHRF1, מזהה אתרים חצי-ממותלים וממתל את הגדיל החדש — כך הדפוס עובר בחלוקה. סכמטי." },
+  "dna-methylation-maintenance": { el: DnaMethylationMaintenance, captionHe: "מתילציית שימור. אחרי שכפול, כל אתר CpG המי-ממותל: הגדיל הישן ממותל והחדש (כתום) לא. DNMT1, בעזרת UHRF1, מזהה אתרים המי-ממותלים וממתל את הגדיל החדש — כך הדפוס עובר בחלוקה. סכמטי." },
   "heterochromatin-spreading": { el: HeterochromatinSpreading, captionHe: "התפשטות הטרוכרומטין. מאתר הנבטה, אנזים שממתל H3K9 ו-HP1 שקורא את הסימן מעבירים את המצב מנוקלאוזום לנוקלאוזום. גבול עוצר את ההתפשטות; בלעדיו — גן שכן מושתק (כמו white באפקט המיקום המגוון). סכמטי." },
   "x-inactivation-steps": { el: XInactivationSteps, captionHe: "השבתת X בתא של נקבת יונק: ספירה ובחירה, ציפוי ה-X הנבחר ב-RNA של Xist, השתקה דרך PRC2 ו-H3K27me3, ושימור יציב בגופיף בר עם מתילציה של DNA. סכמטי." },
   "alt-splicing-types": { el: AltSplicingTypes, captionHe: "סוגי השחבור החלופי. מלבנים — אקסונים; קווים — אינטרונים; הקשתות הירוקות והאדומות — שתי דרכים לשחבר את אותו pre-mRNA. סכמטי." },
@@ -620,5 +620,5 @@ export const GENE_EXPRESSION_FIGURES: Record<string, { el: () => React.ReactElem
   "tad-loop-extrusion": { el: TadLoopExtrusion, captionHe: "תחומים טופולוגיים (TADs) ושליחת לולאה. קוהזין מושך את ה-DNA ויוצר לולאה שגדלה, עד שהוא נעצר בשני אתרי CTCF שפונים זה אל זה. מגביר ופרומוטור באותה לולאה באים במגע; בין תחומים — מעט מגעים. סכמטי." },
   "dosage-compensation": { el: DosageCompensation, captionHe: "שלושה פתרונות לפיצוי מינון של כרומוזום X. בכל המקרים התוצאה זהה: ביטוי דומה של גני X בשני המינים — אבל בשלושה מנגנונים שונים, וכל אחד פועל על כרומוזום שלם. סכמטי." },
   "lambda-switch": { el: LambdaSwitch, captionHe: "המתג של פאג' λ. CI ו-Cro מתחרים על שלושה אופרטורים. CI (בעיקר ב-Oᴿ1 ו-Oᴿ2) מדכא את Pᴿ ומפעיל את הפרומוטור של עצמו — מצב ליזוגני יציב. Cro (בעיקר ב-Oᴿ3) מדכא את Pᴿᴹ — ליזיס. סכמטי." },
-  "drosophila-cascade": { el: DrosophilaCascade, captionHe: "מפל הבקרה לאורך ציר הראש-זנב בעובר הזבוב: מפלי ריכוז אימהיים, גני פער, גני זוג-כלל, גני קוטביות מקטע וגני Hox. כל רמה מפרשת את הקודמת ויוצרת דפוס מפורט יותר. סכמטי — המיקומים לא מדויקים." },
+  "drosophila-cascade": { el: DrosophilaCascade, captionHe: "מפל הבקרה לאורך ציר הראש-זנב בעובר הזבוב: מפלי ריכוז אימהיים, גני פער, גני pair-rule, גני קוטביות מקטע וגני Hox. כל רמה מפרשת את הקודמת ויוצרת דפוס מפורט יותר. סכמטי — המיקומים לא מדויקים." },
 };

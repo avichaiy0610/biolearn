@@ -146,7 +146,7 @@ export const technionPathogensScope: CourseScope = {
     "pg-risk": {
       "four-steps": named(RISK, "ארבעת שלבי ההערכה"),
       exposure: named(RISK, "הערכת חשיפה"),
-      exponential: named(RISK, "מודל מנה-תגובה מעריכי"),
+      exponential: named(RISK, "מודל dose-response מעריכי"),
       "beta-poisson": heading(RISK, "הצורה המקורבת של בטא-פואסון"),
       endpoints: heading(RISK, "הדבקה לעומת מחלה"),
       "variability-uncertainty": heading(RISK, "שונות לעומת אי-ודאות"),

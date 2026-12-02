@@ -138,14 +138,14 @@ function CycleLigases() {
   const X0 = 64, X1 = 456;
   const at = (f: number) => X0 + (X1 - X0) * f;
   return (
-    <Svg h={290} label="ציר מחזור התא עם חלונות הפעילות של שתי הליגאזות. משפחת SCF פועלת לאורך המחזור; זיהוי פוספודגרון הוא מנגנון תזמון אחד, לצד בקרה על הליגאז וקולטן המצע. APC/C פעיל מפרו-מטאפאזה ועד סוף G1, עם Cdc20 ואחר כך Cdh1, והתזמון נקבע ע״י הפעלת הליגאז עצמו.">
+    <Svg h={290} label="ציר מחזור התא עם חלונות הפעילות של שתי הליגאזות. משפחת SCF פועלת לאורך המחזור; זיהוי phosphodegron הוא מנגנון תזמון אחד, לצד בקרה על הליגאז וקולטן המצע. APC/C פעיל מפרו-מטאפאזה ועד סוף G1, עם Cdc20 ואחר כך Cdh1, והתזמון נקבע ע״י הפעלת הליגאז עצמו.">
       <rect x={X0} y={54} width={X1 - X0} height={26} rx={6} fill={FILL.gray} stroke={MUTED} strokeWidth={1.2} />
       {[["G1", 0.12], ["S", 0.38], ["G2", 0.62], ["M", 0.85]].map(([t, f]) => <He key={t as string} x={at(f as number)} y={72} size={11} bold>{t as string}</He>)}
       {[0.26, 0.52, 0.74].map((f) => <line key={f} x1={at(f)} y1={54} x2={at(f)} y2={80} stroke={MUTED} strokeWidth={1} />)}
       {/* SCF band */}
       <rect x={X0} y={108} width={X1 - X0} height={22} rx={8} fill={FILL.blue} stroke={BLUE} strokeWidth={1.3} />
       <He x={X0 - 8} y={124} size={11} anchor="end" bold color={BLUE}>SCF</He>
-      <He x={240} y={148} size={9.5} color={BLUE}>זיהוי פוספודגרון — בדוגמאות כאן</He>
+      <He x={240} y={148} size={9.5} color={BLUE}>זיהוי phosphodegron — בדוגמאות כאן</He>
       {/* substrates of SCF */}
       <He x={at(0.2)} y={98} size={9} color={MUTED}>p27</He>
       <He x={at(0.42)} y={98} size={9} color={MUTED}>ציקלין E</He>
@@ -156,7 +156,7 @@ function CycleLigases() {
       <He x={X0 - 8} y={194} size={11} anchor="end" bold color={ORANGE}>APC/C</He>
       <He x={at(0.9)} y={168} size={9} color={MUTED}>Cdc20</He>
       <He x={at(0.12)} y={168} size={9} color={MUTED}>Cdh1</He>
-      <He x={240} y={222} size={9.5} color={ORANGE}>מופעל בזמן מסוים — הדגרון במצע קבוע</He>
+      <He x={240} y={222} size={9.5} color={ORANGE}>מופעל בזמן מסוים — ה-degron במצע קבוע</He>
       <rect x={40} y={238} width={400} height={38} rx={8} fill={FILL.sky} stroke={BLUE} strokeWidth={1.1} />
       <He x={428} y={262} size={10} anchor="end">פירוק הוא מעבר חד-כיווני: חלבון שפורק לא חוזר</He>
     </Svg>
@@ -197,7 +197,7 @@ function SacApc() {
 // ── ub-transcription ─────────────────────────────────────────────────────────
 function WntDestruction() {
   return (
-    <Svg h={310} label="בטא-קטנין: בלי Wnt, קומפלקס ההרס על הפיגומים Axin ו-APC מזרחן אותו ברצף, נוצר פוספודגרון, SCF עם בטא-TrCP מסמן אותו והוא מתפרק. עם Wnt, הקולטנים מגייסים את הקומפלקס לממברנה ומעכבים אותו, בטא-קטנין מצטבר ועובר לגרעין שם הוא נקשר ל-TCF ומפעיל שעתוק.">
+    <Svg h={310} label="בטא-קטנין: בלי Wnt, קומפלקס ההרס על הפיגומים Axin ו-APC מזרחן אותו ברצף, נוצר phosphodegron, SCF עם בטא-TrCP מסמן אותו והוא מתפרק. עם Wnt, הקולטנים מגייסים את הקומפלקס לממברנה ומעכבים אותו, בטא-קטנין מצטבר ועובר לגרעין שם הוא נקשר ל-TCF ומפעיל שעתוק.">
       {/* without Wnt */}
       <He x={118} y={26} size={11.5} bold>בלי Wnt</He>
       <rect x={34} y={40} width={168} height={74} rx={8} fill={FILL.gray} stroke={MUTED} strokeWidth={1.3} />
