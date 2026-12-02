@@ -9,6 +9,7 @@ import { getCourse, courseTopics } from "@/lib/courses-db";
 import { resolveCourseUnits } from "@/lib/course-data";
 import { prisma } from "@/lib/prisma";
 import { planForCourse } from "@/content/course-plans";
+import { practiceForCourse, totalPoints } from "@/content/practice";
 import { resolvePlan } from "@/lib/course-plan";
 import CoursePlanView, { type PlanView } from "@/components/CoursePlanView";
 import SyllabusPanel from "@/components/SyllabusPanel";
@@ -36,6 +37,7 @@ export default async function CoursePage({ params, searchParams }: PageProps<"/[
   const L = he ? "he" : "en";
   const uni = universityBySlug(course.university);
   const plan = planForCourse(course.slug);
+  const practice = practiceForCourse(course.slug);
   const view: PlanView = viewParam === "lectures" || (viewParam === "tutorials" && (plan?.tutorials.length ?? 0) > 0) ? viewParam : "topics";
   const email = plan ? (await auth().catch(() => null))?.user?.email : null;
   const [resolved, readRows] = await Promise.all([
@@ -114,6 +116,29 @@ export default async function CoursePage({ params, searchParams }: PageProps<"/[
           ))}
         </ol>
       </section>
+      )}
+
+      {practice && (
+        <section id="practice" className="mb-10 scroll-mt-24" aria-labelledby="practice-title">
+          <h2 id="practice-title" className="text-xl font-semibold text-zinc-800 dark:text-zinc-200 mb-2">✍️ {he ? "תרגול בפורמט ההערכה" : "Practice in the assessment format"}</h2>
+          {he && <p className="text-sm text-zinc-600 dark:text-zinc-400 mb-3 leading-7">{practice.assessmentHe.replace(/\*\*/g, "")}</p>}
+          <ul className="space-y-2">
+            {practice.items.map((it) => (
+              <li key={it.id}>
+                <Link
+                  href={`/${lang}/courses/${course.slug}/practice/${it.id}`}
+                  className="flex items-center gap-3 flex-wrap rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-800 px-4 py-3 hover:border-emerald-400 dark:hover:border-emerald-500"
+                >
+                  <span className="text-xs font-semibold rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-2 py-0.5">
+                    {it.kind === "paper" ? (he ? "מאמר" : "Paper") : he ? "תרחיש" : "Scenario"}
+                  </span>
+                  <span className="flex-1 text-zinc-900 dark:text-zinc-50">{it.titleHe}</span>
+                  <span className="text-xs text-zinc-400 shrink-0">{it.topicHe} · {totalPoints(it)} {he ? "נק'" : "pts"} · ~{it.minutes} {he ? "דק'" : "min"}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <section className="mb-10" aria-labelledby="exams-title">
