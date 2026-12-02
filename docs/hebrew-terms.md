@@ -34,6 +34,7 @@ Rules:
 | סליל-על (protein) | coiled coil | — |
 | רישוי (origins, DCs) | licensing | 34 vs 0 |
 | מסלול (lane in a gel) | באר | 796 vs 0 |
+| תזוזת תכונות | character displacement | 5 vs 0 |
 | אי-היפרדות | nondisjunction (masculine: "ה-nondisjunction התרחש") | 91 vs 0 |
 
 Correct Hebrew that looks similar — keep it:
@@ -43,3 +44,27 @@ Correct Hebrew that looks similar — keep it:
 - **פעימה** of the heart, pulsatile hormone release; **מושהית** (delayed hypersensitivity).
 
 Decided by Avichai (2026-12-02): **רצפטור / קולטן** — either is fine, no change; **nondisjunction** replaces אי-היפרדות.
+
+## Sentences, not only words (approved by Avichai, 2026-12-02)
+
+A sentence can read as translated even when every word is right. Pilot: 21 sentences in `cell-vesicle-transport`,
+`mol-replication-origins` and `ec-competition`, all approved. Rules drawn from them:
+
+1. **No translated idioms.** Write what is meant. "תקפו את השאלה" (attacked) → "חקרו את השאלה"; "מי זה מי" (who's who)
+   → say what is identified; "תיעדו את זה קורה" (documented it happening) → "תיעדו את התהליך בזמן אמת";
+   "כדי שזה יעבוד" (for this to work) → "התהליך מעלה…"; "החיבור בין העולמות" → "המפגש בין הגישות".
+2. **No English-style personification of molecules.** "המזלג יודע להתקדם — אבל מישהו צריך להחליט" → "המזלג מתקדם מעצמו,
+   אבל צריך לקבוע…"; "לא יכול לסיים את העבודה" → "לא מצליח לשכפל עד הסוף". Light, common images that Hebrew uses
+   too ("תעודת זהות", "משאיות של התא") are fine.
+3. **No literal metaphors from English terms.** "fire" is not "ירי / יורה / נורה" → "הפעלה (firing)", "מופעל";
+   "licensed" is not "מורשה" → "מוכן לשכפול (licensed)".
+4. **Every sentence has a verb.** "אחרי ההתמזגות, כל ה-SNAREs באותה ממברנה" → "…נמצאים באותה ממברנה".
+   Don't start a sentence with ו' the way English starts with "And".
+5. **Verbs over noun chains and passive.** "הפירוק של המעטפת מתוזמן" → "נקבע מתי המעטפת מתפרקת";
+   "לפי איך X מונחות" → "לפי המיקום של X".
+6. **"Never/ever" are not "לעולם / אי פעם"** in plain statements → "אף פעם לא", "לא בא במגע".
+7. **Headings say the content**, not a slogan: "לשמור כל דבר במקומו" → "החזרה ל-ER".
+8. **Spoken course Hebrew is the target, not formal Hebrew.** "שכפול לוקח 40 דקות" is natural ("לוקח" 927× in the
+   course material); "אפשר", "כדי" are fine — don't "upgrade" them to "ניתן", "על מנת".
+9. **Named real scientists: no gendered verbs.** "בלקבורן ידעה", "מקארתור צפה" → "המחקר של בלקבורן הראה…",
+   "במעבדה של שקמן חיפשו…", "תצפיות (מקארתור) גילו…".

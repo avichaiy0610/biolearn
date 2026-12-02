@@ -78,7 +78,7 @@ export const technionEcologyScope: CourseScope = {
       exclusion: named(INT, "הדרה תחרותית"),
       "lotka-volterra": heading(INT, "מודל לוטקה-וולטרה לתחרות"),
       partitioning: named(INT, "חלוקת משאבים ודו-קיום"),
-      displacement: heading(INT, "תזוזת תכונות"),
+      displacement: heading(INT, "character displacement"),
       "field-tests": heading(INT, "ניסויי הסרה בשדה"),
     },
     "ec-predation": {
