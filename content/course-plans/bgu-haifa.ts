@@ -1,5 +1,5 @@
 import type { CoursePlan } from "./types";
-import { L, soon, REUSE_NOTE_HE, sessionsFromTopics } from "./helpers";
+import { L, REUSE_NOTE_HE, sessionsFromTopics } from "./helpers";
 import { GAP } from "./huji-common";
 
 /* Ben-Gurion and Haifa, phase-1 mapping (2026-11-25), no insider input. Both publish topic lists only (BGU: the annual
@@ -75,7 +75,7 @@ export const bguEvolutionPlan = plan("bgu-evolution", [
   { titleHe: "חידושים אבולוציוניים והיווצרות מינים", items: [L("ev-speciation")(), L("ev-evo-devo")()] },
   { titleHe: "ניתוח תסריטים אבולוציוניים (פילוגנזה)", items: [L("ev-evidence")("trees"), L("ev-evidence")("reconstruction")] },
   { titleHe: "מוצא החיים והיסטוריה של קבוצות עיקריות", items: [L("ev-origins")(), L("ev-tree-of-life")(), L("ev-eukaryotes")(), L("ev-animals")()] },
-  { titleHe: "אקולוגיה מולקולרית", items: [L("ev-measuring-selection")("dnds"), soon("סעיף: אקולוגיה מולקולרית — סמנים גנטיים באוכלוסיות טבעיות")] },
+  { titleHe: "אקולוגיה מולקולרית", items: [L("ev-measuring-selection")("dnds"), L("sh-evo-methods")("markers")] },
   { titleHe: "אבולוציה של סקס ויחסי זוויגים", items: [L("ev-genetic-systems")("cost-of-sex"), L("ev-genetic-systems")("why-sex"), L("ev-selection")("other-forms"), GAP.sexualSelection] },
   { titleHe: "אבולוציה של האדם", items: [L("ev-human")()] },
 ], BGU, "הקורס כולל תרגילים שבועיים. ");
@@ -110,7 +110,7 @@ export const bguBioinformaticsPlan = plan("bgu-bioinformatics", [
   { titleHe: "ניתוח רצפים; השוואת רצפים וחיפוש במאגרים", items: [L("bi-pairwise")(), L("bi-blast")(), L("cb-alignment")()] },
   { titleHe: "עימוד מרובה; בלוקים ופרופילים של גנים", items: [L("bi-msa")("progressive"), L("bi-msa")("conservation"), L("bi-msa")("motifs"), L("bi-msa")("domains")] },
   { titleHe: "אנליזה פילוגנטית", items: [L("bi-msa")("trees"), L("ev-evidence")("reconstruction")] },
-  { titleHe: "ניתוח ניסויי שבבי DNA (ביטוי גנים)", items: [L("gx-expression-data")(), L("bi-stats-exploration")(), soon("סעיף: ניתוח מערכי DNA (microarrays)")] },
+  { titleHe: "ניתוח ניסויי שבבי DNA (ביטוי גנים)", items: [L("gx-expression-data")(), L("bi-stats-exploration")(), L("sh-genomics-data")("microarrays"), L("sh-genomics-data")("differential")] },
 ], BGU);
 
 export const bguOrganismsPlan = plan("bgu-organisms", [

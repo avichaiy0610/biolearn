@@ -1,5 +1,5 @@
 import type { CoursePlan } from "./types";
-import { L, soon, REUSE_NOTE_HE } from "./helpers";
+import { L, REUSE_NOTE_HE } from "./helpers";
 
 // TAU 0455-1809 "אקולוגיה" — phase-1 mapping (2026-11-25), no insider input.
 // Lectures: the course's detailed syllabus, 2026 sem. B (Sternberg, Belmaker, Abelson) — 13 lessons.
@@ -25,7 +25,7 @@ const LECTURES: CoursePlan["lectures"] = [
   { n: 9, titleHe: "חברות I", items: [div("measuring"), div("local"), pred("cascades")] },
   { n: 10, titleHe: "חברות II", items: [succ(), div("function")] },
   { n: 11, titleHe: "זרימת אנרגיה ומארגי מזון", items: [ef(), bgc()] },
-  { n: 12, titleHe: "אקולוגיה מרחבית ושמירת טבע", items: [div("species-area"), div("latitude"), div("islands"), hum("habitat"), hum("endangered"), hum("conservation"), soon("יחידה מלאה: אקולוגיית נוף")] },
+  { n: 12, titleHe: "אקולוגיה מרחבית ושמירת טבע", items: [div("species-area"), div("latitude"), div("islands"), hum("habitat"), hum("endangered"), hum("conservation"), L("sh-landscape-ecology")()] },
   { n: 13, titleHe: "אקולוגיה של שינויים גלובליים", items: [hum("crisis"), hum("footprint"), hum("climate"), hum("invasive"), hum("overharvest"), hum("pollution")] },
 ];
 

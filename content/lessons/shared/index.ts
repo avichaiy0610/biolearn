@@ -29,6 +29,18 @@ import { shProteinMethodsDynamics } from "./sh-protein-methods-dynamics";
 import { shOxidativeFolding } from "./sh-oxidative-folding";
 import { shCommunityTheory } from "./sh-community-theory";
 import { shFieldResearch } from "./sh-field-research";
+import { shHeme } from "./sh-heme";
+import { shBrainEnergy } from "./sh-brain-energy";
+import { shLaminaPeroxisome } from "./sh-lamina-peroxisome";
+import { shTwoWayAnova } from "./sh-two-way-anova";
+import { shPlantAnatomyMetabolites } from "./sh-plant-anatomy-metabolites";
+import { shPlantRespiration } from "./sh-plant-respiration";
+import { shHodgkinHuxley } from "./sh-hodgkin-huxley";
+import { shEchinoderms } from "./sh-echinoderms";
+import { shGenomicsData } from "./sh-genomics-data";
+import { shMachineLearning } from "./sh-machine-learning";
+import { shEvoMethods } from "./sh-evo-methods";
+import { shLandscapeEcology } from "./sh-landscape-ecology";
 import { shTransgenicMice } from "./sh-transgenic-mice";
 import { shFungi } from "./sh-fungi";
 import { shRetroviruses } from "./sh-retroviruses";
@@ -48,4 +60,7 @@ export const SHARED_LESSONS: Lesson[] = [
   // phase 2c (2026-11-30): HUJI developmental, advanced biochemistry and advanced ecology (Claude)
   shGametogenesisFertilization, shAging, shTwins, shNeuralPatterning, shSkeleton, shIdpsCondensates,
   shProteinMethodsDynamics, shOxidativeFolding, shCommunityTheory, shFieldResearch,
+  // phase 2d (2026-12-01): remaining single-course gaps (Claude)
+  shHeme, shBrainEnergy, shLaminaPeroxisome, shTwoWayAnova, shPlantAnatomyMetabolites, shPlantRespiration,
+  shHodgkinHuxley, shEchinoderms, shGenomicsData, shMachineLearning, shEvoMethods, shLandscapeEcology,
 ];

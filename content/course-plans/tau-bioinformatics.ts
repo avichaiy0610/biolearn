@@ -1,5 +1,5 @@
 import type { CoursePlan } from "./types";
-import { L, soon, REUSE_NOTE_HE } from "./helpers";
+import { L, REUSE_NOTE_HE } from "./helpers";
 
 // TAU 0455-3066 "מבוא לביואינפורמטיקה" — phase-1 mapping (2026-11-25), no insider input.
 // Lectures: the course's detailed syllabus, 2026 sem. B (Burstein, Pupko, Nachman) — 13 lessons, exam 90% + exercise 10%.
@@ -11,7 +11,7 @@ const sc = L("bi-singlecell"), stats = L("bi-stats-exploration"), cl = L("cb-clu
 
 const DETAILED = { labelHe: "הסילבוס המפורט (תשפ\"ו, סמסטר ב')", url: "https://www.ims.tau.ac.il/Tal/Scans/Syllabus_Download.aspx?kurs=04553066&syllabus=kr_syllabus_s20262_k00_v00.pdf" };
 const IMS = { labelHe: "הסילבוס ב-IMS", url: "https://www.ims.tau.ac.il/Tal/Syllabus/Syllabus_L.aspx?course=0455306601&year=2026" };
-const ML = soon("יחידה מלאה: למידה חישובית בביולוגיה — מסווגים, הערכת ביצועים וקיבוץ");
+const ML = L("sh-machine-learning")();
 
 const LECTURES: CoursePlan["lectures"] = [
   { n: 1, titleHe: "מבוא לתחום; למידה חישובית — מסווגים", items: [ML] },

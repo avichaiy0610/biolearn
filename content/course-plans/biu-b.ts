@@ -40,14 +40,14 @@ const CF: CoursePlan["lectures"] = [
   { n: 1, titleHe: "קיפול ופירוק חלבונים: צ'פרונים, יוביקוויטין, ליזוזום ופרוטאזום", items: [L("protein-folding")("chaperones"), L("cell-quality-control")("ups"), L("ub-proteasome")(), L("cell-golgi-endosomes")("autophagy")] },
   { n: 2, titleHe: "ה-ER: מבנה, כניסת חלבונים, טרנסלוקון וחלבונים טרנס-ממברנליים", items: [L("cell-er")()] },
   { n: 3, titleHe: "כשל בקיפול; מעבר מ-ER לגולג'י; ERAD, עקת ER ו-UPR", items: [L("cell-quality-control")("folding"), L("cell-quality-control")("calnexin"), L("cell-quality-control")("erad"), L("cell-quality-control")("upr"), L("cell-vesicle-transport")("coats")] },
-  { n: 4, titleHe: "בין התמודדות לאפופטוזיס; הפרוקסיזום", items: [L("cell-quality-control")("upr"), L("cell-death")("intrinsic"), soon("סעיף: הפרוקסיזום — מבנה ויבוא חלבונים")] },
+  { n: 4, titleHe: "בין התמודדות לאפופטוזיס; הפרוקסיזום", items: [L("cell-quality-control")("upr"), L("cell-death")("intrinsic"), L("sh-lamina-peroxisome")("peroxisome-functions"), L("sh-lamina-peroxisome")("import"), L("sh-lamina-peroxisome")("zellweger")] },
   { n: 5, titleHe: "סיסטיק פיברוזיס: מחלה של כשל בקיפול", items: [L("protein-folding")("misfolding"), L("ph-transport")("abc")] },
   { n: 6, titleHe: "איתות באמצעות יוני סידן", items: [L("cell-gpcr")("calcium"), L("md-calcium")("signal")] },
   { n: 7, titleHe: "מחלות נוירודגנרטיביות: אלצהיימר, פרקינסון ו-ALS", items: [L("nb-neurodegeneration")()] },
   { n: 8, titleHe: "מנגנוני הובלת וזיקולות", items: [L("cell-vesicle-transport")()] },
   { n: 9, titleHe: "שלד התא: אקטין, מיקרוטובולים וסיבי ביניים", items: [L("cell-cytoskeleton")()] },
   { n: 10, titleHe: "איתות תאי: RTKs ו-GPCRs", items: [L("cell-rtk")(), L("cell-gpcr")()] },
-  { n: 11, titleHe: "גרעין התא: ארגון, שוערי הגרעין ושלד הגרעין", items: [L("cell-nuclear-mito-import")("pore"), L("cell-nuclear-mito-import")("nls"), L("gx-genome-wide")("nucleus"), soon("סעיף: הלמינה ושלד הגרעין")] },
+  { n: 11, titleHe: "גרעין התא: ארגון, שוערי הגרעין ושלד הגרעין", items: [L("cell-nuclear-mito-import")("pore"), L("cell-nuclear-mito-import")("nls"), L("gx-genome-wide")("nucleus"), L("sh-lamina-peroxisome")("lamina"), L("sh-lamina-peroxisome")("linc"), L("sh-lamina-peroxisome")("mitosis"), L("sh-lamina-peroxisome")("laminopathy")] },
 ];
 export const biuCellFunctionPlan = base("biu-cell-function", CF, biuOrder("https://life-sciences.biu.ac.il/sites/life-sciences/files/shared/Med%20Mechina/Sylabi24/11.2023-80-548-30-%D7%A1%D7%99%D7%9C%D7%91%D7%95%D7%A1-%D7%A7%D7%95%D7%A8%D7%A1-%D7%94%D7%AA%D7%90-%D7%9E%D7%91%D7%A0%D7%94-%D7%95%D7%AA%D7%A4%D7%A7%D7%95%D7%93.pdf", "תשפ\"ד", "הציון — בחנים בחומר סגור לאורך הסמסטר. "), "תשפ\"ד");
 

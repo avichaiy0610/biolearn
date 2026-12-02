@@ -1,4 +1,4 @@
-import { L, soon } from "./helpers";
+import { L } from "./helpers";
 import { hujiPlan, GAP } from "./huji-common";
 
 /* HUJI year-1/2 core courses (see huji-common.ts for how the order is set). */
@@ -16,7 +16,7 @@ export const hujiOrganismPlan = hujiPlan("huji-organism", "72128", [
   { titleHe: "9. סגמנטציה; תולעים טבעתיות; שרירים ותנועה; פגיות ומחזורי חיים", items: [L("z-worms")("annelids"), L("z-histology")("muscle")] },
   { titleHe: "10. המעבר ליבשה; שלד חיצוני ופנימי; מתנשלים; פרוקי רגליים", items: [L("z-arthropods")(), L("z-worms")("nematodes")] },
   { titleHe: "11. חרקים; מערכות הפרשה", items: [L("z-arthropods")("groups"), L("z-arthropods")("systems"), L("z-urogenital")("kidney-series"), L("z-urogenital")("nitrogen")] },
-  { titleHe: "12. עקרונות התפתחות עוברית; התלמות; גסטרולציה; דאוטרוסטומים", items: [L("z-embryology")("fertilization"), L("z-embryology")("cleavage"), L("z-embryology")("gastrulation"), soon("סעיף: קווצי עור (Echinodermata)")] },
+  { titleHe: "12. עקרונות התפתחות עוברית; התלמות; גסטרולציה; דאוטרוסטומים", items: [L("z-embryology")("fertilization"), L("z-embryology")("cleavage"), L("z-embryology")("gastrulation"), L("sh-echinoderms")()] },
   { titleHe: "13. מבוא לאקולוגיה (הרצאת אורח)", items: [L("ec-environment")()] },
   { titleHe: "14. ארגון הגוף בחולייתנים; אמבריולוגיה של חולייתנים", items: [L("z-chordates")(), L("z-embryology")("axes"), L("z-embryology")("neurulation"), L("z-embryology")("amniote")] },
   { titleHe: "מעבדות: חד-תאיים, היסטולוגיה, צורבים, תולעים, פרוקי רגליים, קווצי עור וחולייתנים", items: [L("z-protists")("paramecium"), L("z-histology")(), L("z-sponges-cnidarians")("cnidocyte"), L("z-worms")(), L("z-arthropods")(), L("z-chordates")("vertebrates")] },
@@ -107,10 +107,10 @@ export const hujiEvolutionIntroPlan = hujiPlan("huji-evolution-intro", "72368", 
 export const hujiPlantIntroPlan = hujiPlan("huji-plant-intro", "72334", [
   { titleHe: "תכונות צמחי היבשה וסקירה של עולם הצמחים", items: [L("pp-plant-cell")("body-plan"), GAP.plantDiversity] },
   { titleHe: "התפתחות אברי הצמח ורקמותיו", items: [L("pp-development")(), L("pp-cell-growth")()] },
-  { titleHe: "מבנה אנטומי של הצמח", items: [L("pp-plant-cell")(), soon("סעיף: אנטומיה של השורש, הגבעול והעלה")] },
+  { titleHe: "מבנה אנטומי של הצמח", items: [L("pp-plant-cell")(), L("sh-plant-anatomy-metabolites")("overview"), L("sh-plant-anatomy-metabolites")("root"), L("sh-plant-anatomy-metabolites")("stem"), L("sh-plant-anatomy-metabolites")("leaf")] },
   { titleHe: "שלבים עיקריים בפוטוסינתזה ובנשימה", items: [L("pp-light-reactions")(), L("pp-calvin")(), L("b1-metabolism")("overview")] },
   { titleHe: "צמחי C3, C4 ו-CAM", items: [L("pp-calvin")("photorespiration"), L("pp-calvin")("c4-cam")] },
-  { titleHe: "קליטת מינרלים; מחזורי פחמן וחנקן; מטבוליטים", items: [GAP.mineral, L("ec-biogeochemical")("carbon"), L("ec-biogeochemical")("nitrogen"), soon("סעיף: מטבוליטים משניים בצמחים")] },
+  { titleHe: "קליטת מינרלים; מחזורי פחמן וחנקן; מטבוליטים", items: [GAP.mineral, L("ec-biogeochemical")("carbon"), L("ec-biogeochemical")("nitrogen"), L("sh-plant-anatomy-metabolites")("secondary"), L("sh-plant-anatomy-metabolites")("families"), L("sh-plant-anatomy-metabolites")("uses")] },
   { titleHe: "התמודדות עם אתגרי חיי היבשה", items: [L("pp-water-cells")(), L("pp-water-balance")(), L("pp-aba-ethylene")("aba")] },
   { titleHe: "תגובות לאותות סביבה (בדגש על אור) והבסיס המולקולרי", items: [L("pp-photoreceptors")(), L("pp-tropisms")("phototropism"), L("pp-circadian-photoperiod")()] },
   { titleHe: "מחקרים יישומיים ושיטות בביוטכנולוגיה של צמחים", items: [L("pp-research-tools")()] },

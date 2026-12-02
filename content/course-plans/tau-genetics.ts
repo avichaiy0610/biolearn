@@ -9,7 +9,6 @@ import type { CoursePlan, PlanItem } from "./types";
 const G = "genetics", M = "molecular-biology";
 const sub = (id: string, topic = G): PlanItem => ({ kind: "subtopic", topic, id });
 const proc = (slug: string, topic = G): PlanItem => ({ kind: "process", topic, slug });
-const soon = (titleHe: string): PlanItem => ({ kind: "soon", titleHe });
 const L = (slug: string) => (section?: string): PlanItem => ({ kind: "lesson", slug, section });
 const W = (slug: string) => (problem: string): PlanItem => ({ kind: "lesson", slug, problem });
 const mp = L("mendel-probability"), mpWp = W("mendel-probability");
@@ -80,7 +79,7 @@ export const tauGeneticsPlan: CoursePlan = {
     { n: 9, titleHe: "SNPs, גנטיקה חישובית וגנטיקה של אוכלוסיות", items: [L("ev-selection")("hardy-weinberg"), pd("hardy-weinberg"), L("ev-drift")(), L("hg-multifactorial")("gwas")] },
     { n: 10, titleHe: "תכונות מורכבות; גנטיקה וסביבה; אפיגנטיקה", items: [sub(S.polygenic), da("sex-environment"), nm("imprinting"), L("hg-multifactorial")(), L("gx-epigenetics")()] },
     { n: 11, titleHe: "אבולוציה של גנים וגנומים; טרנספוזונים", items: [L("gx-repeats-mobile")(), L("gx-gene-families")()] },
-    { n: 12, titleHe: "המהפכה הגנומית", items: [L("gx-genome-structure")(), L("bi-sequencing")(), soon("סעיף: פרויקט הגנום האנושי")] },
+    { n: 12, titleHe: "המהפכה הגנומית", items: [L("gx-genome-structure")(), L("bi-sequencing")(), L("sh-genomics-data")("hgp")] },
   ],
   tutorials: [
     { n: 1, titleHe: "תרגול על הרצאה 1: מונוהיבריד, דיהיבריד, הסתברות", items: [mpWp("testcross"), mpWp("trihybrid"), mpWp("binomial"), mpWp("chi-dihybrid")] },
@@ -88,11 +87,11 @@ export const tauGeneticsPlan: CoursePlan = {
     { n: 3, titleHe: "תרגול על הרצאה 3: מיפוי", items: [lmWp("phase"), lmWp("three-point")] },
     { n: 4, titleHe: "תרגול על הרצאה 4: מסלולים ואינטראקציות", items: [giWp("pathway-order"), giWp("ratio-id"), giWp("labrador"), giWp("complementation")] },
     { n: 5, titleHe: "תרגול על הרצאה 5: קומפלמנטציה ומבנה עדין", items: [ngWp("complementation-matrix"), ngWp("cis-trans"), ngWp("benzer-rf")] },
-    { n: 6, titleHe: "תרגול על הרצאה 6: האופרון", items: [soon("תרגילים פתורים: אופרון lac")] },
-    { n: 7, titleHe: "תרגול על הרצאה 7: בקרה באאוקריוטים", items: [soon("תרגילים פתורים: בקרת שעתוק")] },
+    { n: 6, titleHe: "תרגול על הרצאה 6: האופרון", items: [W("gx-operons")("merodiploids"), W("b1-gene-expression")("lac-mutants"), W("mol-transcription-prok")("cis-trans-test")] },
+    { n: 7, titleHe: "תרגול על הרצאה 7: בקרה באאוקריוטים", items: [W("gx-transcription-factors")("gal-mutants"), W("gx-transcription-factors")("stripe2-reporter"), W("mol-transcription-euk")("enhancer-test")] },
     { n: 8, titleHe: "תרגול על הרצאה 8: מוטציות ותיקון", items: [muWp("classify"), muWp("fluctuation"), muWp("ames"), muWp("suppressor")] },
-    { n: 9, titleHe: "תרגול על הרצאה 9: גנטיקה של אוכלוסיות", items: [soon("תרגילים פתורים: הרדי-ויינברג")] },
-    { n: 10, titleHe: "תרגול על הרצאה 10: תכונות מורכבות", items: [soon("תרגילים פתורים: תורשתיות")] },
-    { n: 11, titleHe: "תרגול על הרצאה 11: אבולוציה של גנומים", items: [soon("תרגילים פתורים: אבולוציה של גנים")] },
+    { n: 9, titleHe: "תרגול על הרצאה 9: גנטיקה של אוכלוסיות", items: [W("ev-selection")("hw-calc"), W("pedigrees")("hw-carrier"), W("pedigrees")("hw-incidence")] },
+    { n: 10, titleHe: "תרגול על הרצאה 10: תכונות מורכבות", items: [W("hg-multifactorial")("twins-falconer"), W("ev-measuring-selection")("selected-sharks"), W("sh-quantitative-genetics")("heritability-lines")] },
+    { n: 11, titleHe: "תרגול על הרצאה 11: אבולוציה של גנומים", items: [W("ev-evidence")("ortholog-paralog"), W("gx-genome-structure")("pseudogene-id")] },
   ],
 };

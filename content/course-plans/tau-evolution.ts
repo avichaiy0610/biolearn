@@ -1,5 +1,5 @@
 import type { CoursePlan } from "./types";
-import { L, soon, REUSE_NOTE_HE } from "./helpers";
+import { L, W, REUSE_NOTE_HE } from "./helpers";
 
 // TAU 0455-2536 "אבולוציה" — phase-1 mapping (2026-11-25), no insider input.
 // Topics: the official IMS syllabus (2026), 12 topics. Lectures: the course's detailed syllabus of 2025 sem. B
@@ -31,10 +31,10 @@ export const tauEvolutionPlan: CoursePlan = {
     { titleHe: "מנגנון הברירה הטבעית", items: [sel("conditions"), sel("variation"), ms()] },
     { titleHe: "גנטיקה של אוכלוסיות ומודלים של סלקציה", items: [sel("hardy-weinberg"), sel("selection-model"), sf(), ps()] },
     { titleHe: "תהליכים אקראיים והתאוריה הניטרליסטית", items: [drift()] },
-    { titleHe: "ממודלים של שני גנים ועד גנטיקה כמותית", items: [sel("quantitative"), ms("response"), L("sh-quantitative-genetics")(), soon("סעיף: שני לוקוסים ואי-שיווי משקל בתאחיזה")] },
+    { titleHe: "ממודלים של שני גנים ועד גנטיקה כמותית", items: [sel("quantitative"), ms("response"), L("sh-quantitative-genetics")(), L("sh-evo-methods")("ld"), L("sh-evo-methods")("ld-sources")] },
     { titleHe: "סיסטמטיקה ושחזור עצים פילוגנטיים", items: [evid("trees"), evid("reconstruction"), L("ev-tree-of-life")("rrna-tree")] },
     { titleHe: "ספציאציה והיווצרות מינים חדשים", items: [spec(), anim("extinctions")] },
-    { titleHe: "חקר אדפטציות", items: [ms("dnds"), ms("sweep"), soon("יחידה מלאה: חקר התאמות — השיטה ההשוואתית ובדיקת השערות אדפטציה")] },
+    { titleHe: "חקר אדפטציות", items: [ms("dnds"), ms("sweep"), L("sh-evo-methods")("adaptation"), L("sh-evo-methods")("testing"), L("sh-evo-methods")("comparative")] },
     { titleHe: "רמות הפעולה של הברירה הטבעית; האבולוציה של אלטרואיזם", items: [soc()] },
     { titleHe: "בעיית האבולוציה של ה-Sex", items: [gs("cost-of-sex"), gs("why-sex"), gs("y-chromosome"), gs("consequences")] },
     { titleHe: "ברירה זוויגית", items: [sel("other-forms"), L("sh-sexual-selection")()] },
@@ -45,11 +45,11 @@ export const tauEvolutionPlan: CoursePlan = {
     { n: 3, titleHe: "סיסטמטיקה ושחזור עצים פילוגנטיים", items: [evid("trees"), evid("reconstruction"), L("ev-tree-of-life")("rrna-tree")] },
     { n: 4, titleHe: "מנגנון הברירה הטבעית ודרכי פעולתו", items: [sel("conditions"), sel("variation"), ms("direct"), ms("competition")] },
     { n: 5, titleHe: "גנטיקה של אוכלוסיות ומודלים של ברירה טבעית", items: [sel("hardy-weinberg"), sel("selection-model"), sf("balancing"), sf("mutation-selection"), sf("cline")] },
-    { n: 6, titleHe: "גנטיקה של אוכלוסיות — תרגול", items: [ps(), soon("תרגילים פתורים: הרדי-ויינברג ומודלי ברירה")] },
+    { n: 6, titleHe: "גנטיקה של אוכלוסיות — תרגול", items: [ps(), W("ev-selection")("hw-calc"), W("ev-drift")("ne-calc"), W("ev-measuring-selection")("selected-sharks")] },
     { n: 7, titleHe: "תהליכים אקראיים והתאוריה הניטרלית", items: [drift(), sf("selection-drift")] },
-    { n: 8, titleHe: "ממודלים של שני גנים לגנטיקה כמותית", items: [sel("quantitative"), ms("response"), L("sh-quantitative-genetics")(), soon("סעיף: שני לוקוסים ואי-שיווי משקל בתאחיזה")] },
+    { n: 8, titleHe: "ממודלים של שני גנים לגנטיקה כמותית", items: [sel("quantitative"), ms("response"), L("sh-quantitative-genetics")(), L("sh-evo-methods")("ld"), L("sh-evo-methods")("ld-sources")] },
     { n: 9, titleHe: "היווצרות מינים ותהליכי הכחדה", items: [spec(), anim("extinctions")] },
-    { n: 10, titleHe: "חקר התאמות — השימוש בתאוריה האבולוציונית במחקר הביולוגי", items: [ms("dnds"), ms("sweep"), soon("יחידה מלאה: חקר התאמות — השיטה ההשוואתית ובדיקת השערות אדפטציה")] },
+    { n: 10, titleHe: "חקר התאמות — השימוש בתאוריה האבולוציונית במחקר הביולוגי", items: [ms("dnds"), ms("sweep"), L("sh-evo-methods")("adaptation"), L("sh-evo-methods")("testing"), L("sh-evo-methods")("comparative")] },
     { n: 11, titleHe: "רמות הפעולה של הברירה הטבעית: גן, פרט, אוכלוסייה", items: [soc()] },
     { n: 12, titleHe: "האבולוציה של ה-Sex (נוסף בסילבוס תשפ\"ז)", items: [gs("cost-of-sex"), gs("why-sex"), gs("y-chromosome"), gs("consequences")] },
     { n: 13, titleHe: "ברירה זוויגית (נוסף בסילבוס תשפ\"ז)", items: [sel("other-forms"), L("sh-sexual-selection")()] },

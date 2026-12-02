@@ -1,4 +1,4 @@
-import { L, soon } from "./helpers";
+import { L } from "./helpers";
 import { hujiPlan, GAP } from "./huji-common";
 
 /* HUJI year-2/3 courses (see huji-common.ts for how the order is set). */
@@ -45,7 +45,7 @@ export const hujiBiochemAdvPlan = hujiPlan("huji-biochem-adv", "72339", [
 export const hujiGeneticsAdvPlan = hujiPlan("huji-genetics-adv", "72345", [
   { titleHe: "מחזור התא", items: [L("cell-cycle-control")()] },
   { titleHe: "התגובה התאית לנזקי DNA", items: [L("cell-cycle-control")("p53"), L("mol-repair")(), L("ub-genome")()] },
-  { titleHe: "החלפת הזוויג בשמר", items: [soon("סעיף: החלפת הזוויג בשמר (mating-type switching)")] },
+  { titleHe: "החלפת הזוויג בשמר", items: [L("gx-integration")("yeast"), L("gx-translation-control")("localization"), L("mol-recombination")("dsb-model"), L("mol-recombination")("gene-conversion")] },
   { titleHe: "תחילת הכפלת ה-DNA", items: [L("mol-replication-origins")()] },
   { titleHe: "טלומרים, טלומראז וצנטרומרים", items: [L("mol-replication-origins")("telomerase"), L("mol-chromatin")("centromere-telomere")] },
   { titleHe: "גנטיקה של הסרטן", items: [L("hg-cancer")(), L("ca-tumor-suppressors")()] },
@@ -104,7 +104,7 @@ export const hujiNeuroPlan = hujiPlan("huji-neuro", "72369", [
   { titleHe: "התפתחות המוח", items: [L("nb-development")()] },
   { titleHe: "מחסום הדם-מוח", items: [L("nb-neuroimmune")("bbb"), L("ph-nervous-system")("csf-bbb")] },
   { titleHe: "מערכת העצבים, מערכת החיסון והמיקרוביום", items: [L("nb-neuroimmune")()] },
-  { titleHe: "מודלים של תא בודד", items: [L("ph-action-potential")("passive"), L("sy-neurons")("rc"), soon("סעיף: מודלים של תא עצב בודד — מעגל RC ומודל הודג'קין-האקסלי")] },
+  { titleHe: "מודלים של תא בודד", items: [L("ph-action-potential")("passive"), L("sy-neurons")("rc"), L("sh-hodgkin-huxley")()] },
 ]);
 
 // 72343 פיזיולוגיה של מערכת העצבים
@@ -167,7 +167,7 @@ export const hujiPlantAdvPlan = hujiPlan("huji-plant-adv", "72346", [
   { titleHe: "אותות והעברת אותות", items: [L("pp-auxin")(), L("pp-cytokinin-gibberellin")(), L("pp-aba-ethylene")()] },
   { titleHe: "הובלת מומסים", items: [L("pp-water-balance")(), GAP.mineral] },
   { titleHe: "טרנסלוקציה בשיפה", items: [GAP.mineral] },
-  { titleHe: "נשימה ומטבוליזם של שומנים", items: [L("met-oxphos")(), L("met-citric-acid")("glyoxylate"), soon("סעיף: נשימה ומטבוליזם של שומנים בצמח")] },
+  { titleHe: "נשימה ומטבוליזם של שומנים", items: [L("met-oxphos")(), L("met-citric-acid")("glyoxylate"), L("sh-plant-respiration")()] },
   { titleHe: "אינטראקציות ביוטיות: פתוגנים ואינטראקציות בין צמחים", items: [L("pp-biotic-stress")()] },
 ], "הציון: מבחן בית, פרויקט, הצעת מחקר והרצאה; המאמרים מתחלפים מדי שנה. ");
 
@@ -176,7 +176,7 @@ export const hujiBioinformaticsPlan = hujiPlan("huji-bioinformatics", "94510", [
   { titleHe: "מהפכת הריצוף, ביולוגיה עתירת נתונים ומאגרי מידע", items: [L("bi-sequencing")("technologies"), L("bi-databases")()] },
   { titleHe: "השוואת שני רצפים והשוואה מול בנק רצפים", items: [L("bi-pairwise")(), L("bi-blast")()] },
   { titleHe: "ניתוח נתוני ביטוי גנים ושחבור חלופי", items: [L("bi-rnaseq")(), L("gx-expression-data")(), L("gx-alternative-splicing")()] },
-  { titleHe: "אפיון אפיגנטי: מתילציה של DNA ושינויים בזנבות היסטונים", items: [L("gx-chromatin-modifications")(), L("bi-msa")("chip-seq"), soon("סעיף: ניתוח נתוני מתילציה וסימני היסטונים")] },
+  { titleHe: "אפיון אפיגנטי: מתילציה של DNA ושינויים בזנבות היסטונים", items: [L("gx-chromatin-modifications")(), L("bi-msa")("chip-seq"), L("sh-genomics-data")("methylation"), L("sh-genomics-data")("histone-chip")] },
   { titleHe: "ניתוח מוטיבים ואתרי קישור של חלבונים ל-DNA", items: [L("gx-genomic-tracks")(), L("bi-msa")("motifs")] },
   { titleHe: "ביואינפורמטיקה במחקר הסרטן וברפואה מותאמת אישית", items: [L("dg-personalized")(), L("hg-diagnosis")("ngs")] },
   { titleHe: "רצפי חלבונים, קשר תפקודי בין חלבונים וניבוי מבנה", items: [L("bi-protein-structure")(), L("bi-networks")(), L("bi-msa")("domains")] },

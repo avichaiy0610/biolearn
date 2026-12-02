@@ -1,5 +1,5 @@
 import type { CoursePlan } from "./types";
-import { L, REUSE_NOTE_HE, sessionsFromTopics, soon } from "./helpers";
+import { L, REUSE_NOTE_HE, sessionsFromTopics } from "./helpers";
 
 /* Hebrew University, phase-1 mapping (2026-11-25), no insider input. Every HUJI syllabus in the shnaton (2027,
    synced) is a topic list without dates or lesson numbers, so the lectures view is one session per official topic, in

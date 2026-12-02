@@ -1,5 +1,5 @@
 import type { CoursePlan, OrderSource } from "./types";
-import { L, soon, REUSE_NOTE_HE } from "./helpers";
+import { L, REUSE_NOTE_HE } from "./helpers";
 
 /* Bar-Ilan, phase-1 mapping (2026-11-25), no insider input: animal physiology, biochemistry A and B, biostatistics.
    Every lecture list is the course's own lesson table from its syllabus PDF on the faculty site (synced record,
@@ -84,7 +84,7 @@ export const biuBiochemAPlan: CoursePlan = {
 /* ---------- 80202 ביוכימיה ב' (van Holde 4e) — four parts, numbered here continuously ---------- */
 const mc = L("met-concepts"), gl = L("met-glycolysis"), ca = L("met-citric-acid"), ox = L("met-oxphos"), fa = L("met-fatty-acids");
 const aa = L("met-amino-acids"), nu = L("met-nucleotides"), gng = L("met-gluconeogenesis"), gy = L("met-glycogen"), mi = L("met-integration");
-const HEME = soon("יחידה מלאה: מטבוליזם של הם ופורפירינים — סינתזה ופירוק");
+const HEME = L("sh-heme")();
 const BCB: CoursePlan["lectures"] = [
   { n: 1, titleHe: "חלק א': מבוא לקורס", items: [mc("overview")] },
   { n: 2, titleHe: "מבוא לביוכימיה; מבוא לביואנרגטיקה", items: [mc("atp"), mc("carriers"), L("b1-energy")("free-energy")] },
@@ -128,8 +128,8 @@ const BCB: CoursePlan["lectures"] = [
   { n: 40, titleHe: "RTK", items: [L("cell-rtk")()] },
   { n: 41, titleHe: "הורמונים סטרואידים", items: [L("en-receptors")("nuclear"), L("en-steroids-disruptors")("nomenclature")] },
   { n: 42, titleHe: "הגבלה קלורית, הארכת חיים ואוטופגיה", items: [L("md-master-regulators")("mtor"), L("md-master-regulators")("sirt1"), L("md-autophagy")()] },
-  { n: 43, titleHe: "אספקת הדלק המטבולי למוח", items: [soon("סעיף: המטבוליזם האנרגטי של המוח")] },
-  { n: 44, titleHe: "קפאין ומטבוליזם אנרגטי", items: [soon("סעיף: קפאין ומטבוליזם אנרגטי")] },
+  { n: 43, titleHe: "אספקת הדלק המטבולי למוח", items: [L("sh-brain-energy")("demand"), L("sh-brain-energy")("transport"), L("sh-brain-energy")("shuttle"), L("sh-brain-energy")("fasting")] },
+  { n: 44, titleHe: "קפאין ומטבוליזם אנרגטי", items: [L("sh-brain-energy")("caffeine-mechanism"), L("sh-brain-energy")("caffeine-metabolism")] },
 ];
 export const biuBiochemBPlan: CoursePlan = {
   courseSlug: "biu-biochem-b",
@@ -158,7 +158,7 @@ const BS: CoursePlan["lectures"] = [
   { n: 7, titleHe: "מבחן T למדגמים בלתי תלויים ומזווגים; קריאת פלטים", items: [L("bs-two-means")()] },
   { n: 8, titleHe: "קורלציה ורגרסיה", items: [L("bs-correlation")(), L("bs-regression")()] },
   { n: 9, titleHe: "חי בריבוע", items: [L("bs-categorical")()] },
-  { n: 10, titleHe: "ניתוח שונות חד-כיווני ודו-כיווני", items: [L("bs-anova")(), soon("סעיף: ניתוח שונות דו-כיווני")] },
+  { n: 10, titleHe: "ניתוח שונות חד-כיווני ודו-כיווני", items: [L("bs-anova")(), L("sh-two-way-anova")()] },
 ];
 export const biuBiostatisticsPlan: CoursePlan = {
   courseSlug: "biu-biostatistics",
