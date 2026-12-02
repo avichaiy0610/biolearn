@@ -161,7 +161,7 @@ export const technionHumanGeneticsScope: CourseScope = {
     },
     "chromosome-number": {
       terms: outside("מונחים וסימונים"),
-      nondisjunction: refresher(DEVELOPMENT, "אי-היפרדות"),
+      nondisjunction: refresher(DEVELOPMENT, "nondisjunction"),
       human: refresher(DEVELOPMENT, "אנאופלואידיות באדם"),
       polyploidy: outside("פוליפלואידיה"),
     },

@@ -34,6 +34,7 @@ Rules:
 | סליל-על (protein) | coiled coil | — |
 | רישוי (origins, DCs) | licensing | 34 vs 0 |
 | מסלול (lane in a gel) | באר | 796 vs 0 |
+| אי-היפרדות | nondisjunction (masculine: "ה-nondisjunction התרחש") | 91 vs 0 |
 
 Correct Hebrew that looks similar — keep it:
 - **הצלבת הראייה** (optic chiasm), **הצלבה** of collagen/polymers (cross-linking), **תגובה צולבת** (cross-reactivity).
@@ -41,5 +42,4 @@ Correct Hebrew that looks similar — keep it:
 - **דלוק / כבוי** for operons and genes (colloquial, used in class).
 - **פעימה** of the heart, pulsatile hormone release; **מושהית** (delayed hypersensitivity).
 
-Open (Avichai to decide): the course material writes **רצפטור** ~13× more than **קולטן**, and **nondisjunction**
-rather than **אי-היפרדות**; both Hebrew forms are standard textbook Hebrew, so they were left as they are.
+Decided by Avichai (2026-12-02): **רצפטור / קולטן** — either is fine, no change; **nondisjunction** replaces אי-היפרדות.

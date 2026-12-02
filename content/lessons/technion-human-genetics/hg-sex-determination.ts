@@ -204,7 +204,7 @@ export const hgSexDetermination: Lesson = {
       question: "איך נוצר, לרוב, זכר 46,XX?",
       options: [
         { text: "שחלוף חריג בין X ל-Y בזרע של האב מעביר את SRY ל-X", why: "נכון." },
-        { text: "אי-היפרדות של Y", why: "אז היה 47,XXY." },
+        { text: "nondisjunction של Y", why: "אז היה 47,XXY." },
         { text: "וריאנט ב-AR", why: "זה AIS." },
         { text: "חסר של X", why: "לא." },
       ],
