@@ -133,7 +133,7 @@ export default async function CoursePage({ params, searchParams }: PageProps<"/[
                     {it.kind === "paper" ? (he ? "מאמר" : "Paper") : he ? "תרחיש" : "Scenario"}
                   </span>
                   <span className="flex-1 text-zinc-900 dark:text-zinc-50">{it.titleHe}</span>
-                  <span className="text-xs text-zinc-400 shrink-0">{it.topicHe} · {totalPoints(it)} {he ? "נק'" : "pts"} · ~{it.minutes} {he ? "דק'" : "min"}</span>
+                  <span className="basis-full sm:basis-auto text-xs text-zinc-400"><bdi>{it.topicHe}</bdi> · {totalPoints(it)} {he ? "נק'" : "pts"} · ~{it.minutes} {he ? "דק'" : "min"}</span>
                 </Link>
               </li>
             ))}

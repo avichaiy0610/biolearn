@@ -3,6 +3,8 @@
 // points, a model answer and grading notes — the format of the course's own exams. Courses assessed by home
 // assignments or paper presentations also get guided paper reading. Every scenario is original (written for the
 // site, in the style of the course, never copied from an exam).
+// Level (Avichai, 2026-12-02): match the course's real exercises — short parts of 1–4 points with 1–5-line answers,
+// recall mixed with reasoning, grading notes in the course's style ("טעות נפוצה", "התקבל גם"); more than 3 items.
 
 export type PracticePart = {
   id: string;
@@ -10,6 +12,7 @@ export type PracticePart = {
   points: number;
   answerHe: string; // markdown — the model answer
   gradingHe?: string; // what earns full / partial credit, common mistakes
+  lines?: number; // answer-length limit, as the course states it ("עד 4 שורות")
 };
 
 export type LessonLink = { slug: string; section?: string; labelHe: string };

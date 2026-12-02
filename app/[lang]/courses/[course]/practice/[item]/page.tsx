@@ -58,7 +58,7 @@ export default async function PracticeItemPage({ params }: PageProps<"/[lang]/co
 
       <header className="mt-4">
         <p className="text-xs font-bold text-brand">
-          {item.kind === "paper" ? "קריאה והצגה של מאמר" : "תרחיש מחקרי"} · {item.topicHe} · כ-{item.minutes} דקות · {totalPoints(item)} נקודות
+          {item.kind === "paper" ? "קריאה והצגה של מאמר" : "תרחיש מחקרי"} · <bdi>{item.topicHe}</bdi> · כ-{item.minutes} דקות · {totalPoints(item)} נקודות
         </p>
         <h1 className="mt-2 text-[clamp(26px,3.6vw,38px)] font-black leading-tight tracking-tight">{isolatePrimes(item.titleHe)}</h1>
         <p className="mt-2 text-sm text-muted">כתבו תשובה לכל סעיף לפני שאתם פותחים את התשובה לדוגמה — כך בדיוק נבדק הקורס.</p>
@@ -83,6 +83,7 @@ export default async function PracticeItemPage({ params }: PageProps<"/[lang]/co
           <li key={p.id} id={`part-${p.id}`} className={`scroll-mt-24 ${box}`}>
             <p className="text-xs font-bold text-brand">
               סעיף {String.fromCharCode(0x5d0 + i)} · {p.points} {p.points === 1 ? "נקודה" : "נקודות"}
+              {p.lines ? ` · עד ${p.lines} שורות` : ""}
             </p>
             <Rich text={p.promptHe} />
             <details className="group mt-2 rounded-xl border border-line bg-surface-2 px-4 py-3">
