@@ -58,6 +58,11 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["haifa-cell-b", "ביולוגיה של התא ב"], ["haifa-ecology-evolution", "מבוא לאקולוגיה ואבולוציה"],
     ["haifa-biochem-a", "ביוכימיה א"], ["haifa-biochem-b", "ביוכימיה ב"], ["haifa-molecular", "ביולוגיה מולקולארית"],
     ["haifa-genetics", "גנטיקה כללית"], ["haifa-microbiology", "מיקרוביולוגיה כללית"], ["haifa-neurobiology", "מבוא לנוירוביולוגיה"],
+    // the rest of the single-major mandatory list (shnaton 2025/26; added 2026-12-06)
+    ["haifa-cell-a", "ביולוגיה של התא א"], ["haifa-human-physiology", "מבוא לפיזיולוגיה ומבנה גוף האדם"], ["haifa-bioinformatics", "מבוא לביואינפורמטיקה"],
+    ["haifa-ecology", "אקולוגיה"], ["haifa-immunology", "אימונולוגיה"], ["haifa-plant-sciences", "מבוא למדעי הצמח"],
+    ["haifa-systems-physiology", "פיזיולוגיה של מערכות א"], ["haifa-embryology", "התפתחות עוברית"], ["haifa-genetic-engineering", "הנדסה גנטית"],
+    ["haifa-molecular-b", "ביולוגיה מולקולרית ב"],
   ]),
   // TAU — 8-digit codes (yedion); the IMS syllabus page takes code + group "01"
   ...t("tau", [
