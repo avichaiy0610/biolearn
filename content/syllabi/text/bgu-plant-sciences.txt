@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 205.1.1221 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.1221
+	:מספר קורס
+מדעי הצמח
+	:שם קורס
+Plant Science A
+	:שם לועזי
+ 
+	:סטטוס
+2.00
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2013
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+1. ממלכת הצמחים - מגוון ואחידות, מיון עולם הצמחים, סקירה אבולוציונית של הקבוצות הטקסונומיות העיקריות של צמחים וסקולריים (שרכנים ובעלי זרע), שרכנים ובעלי זרע), חשיבות צמחים במערכות חיים על פני כדור הארץ, מחזור הפחמן ושינוי אקלים, אתגרי הקיום ביבשה של אורגניזם קבוע - מקום. 2. התא הצמחי ורקמות תאים: הרכב ותפקיד. חלוקת התא. רקמות: הרכב, התפתחות ותפקיד. רקמות מריסטמטיות, רקמות הובלה, רקמות תמיכה והגנה. 3. הציר שורש-גבעול-עלה: מבנה ותפקוד, צמיחה והתמיינות, הורמונים ופעולתם. יחסי מים-קרקע- צמח- אטמוספירה, תנועת מים ומוטמעים בצמח. 4. הצמח כיצרן ראשוני. מיהם יצרנים ראשונים? תהליך הפוטוסינטזה - חשיבות, אבני יסוד, שלבים, צמחי C3, C4, ו-CAM. תהליך הנשימה. 5. רבייה בעולם הצמחים: מיוזה ויצירת גמטות, מחזורי חיים בקבוצות השונות, פרחים, פירות וזרעים ומקביליהם. מבנה הפרח, האבקה, יצירת פירות וזרעים, הפצה, נביטה. 6. גורמי תפוצה ושפעה בעולם הצמחים, ברמות ארגות שונות: אוכלוסייה, חברה, ביום.
+
+	:תקציר
+
+
+1. The plant kingdom - The evolution of fungi, algae and plants, plant systematics, the major groups of plants (bryophytes, pteridophytes, gymnosperms and angiosperms), the contribution of plants to ecosystem function, carbon- nitrogen and phosphate- cycles, global warming. 2. The plant cell and tissues: composition and function. Cell division. Tissue differentiation and function. Meristematic tissues, vascular tissues and ground tissues. 3. Root-stem-leaf axis: structure and function, growth and differentiation. Photosynthesis (C3, C4 and CAM plants) and transport of water and assimilates in the plant. 4. Reproduction in the plant world: sexual reproduction: meiosis, gametes and fertilization, life cycles in the different plant groups, flowers, fruits and seeds. Floral structure, pollination, fruit and seed production, seed dispersal and germination. 5. Species diversity and species interactions (mutualism, competition, herbivory, and disease). Text Books: 1) Raven, P. H., Evert, R. F., and Eichhorn, S. E. 1999. Biology of Plants, 6th edition. W.H. Freeman and Company, New York. 2) Stern, K.R. 2003. Introductory Plant Biology, 9th edition. McGraw-Hill, Boston.
+
+	:תקציר לועזי
+
+ספרות: האוניברסיטה הפתוחה 1992, צומח וצמחים, מהדורה שנייה. יחידות 6- 10. Raven, P.H.,R.F. Evert, and S.E. Eichhorn. 1999. Biology of Plants, 6th edition. Worth Publishers, New York. Stern, K.R. 2003. Introductory Plant Biology, 9th edition. McGraw-Hill, Boston.
+
+	:ביבליוגרפיה

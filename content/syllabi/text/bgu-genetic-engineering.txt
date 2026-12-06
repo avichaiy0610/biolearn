@@ -1,0 +1,54 @@
+===== Ben-Gurion annual course catalog · 205.1.9191 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9191
+	:מספר קורס
+הנדסה גנטית
+	:שם קורס
+Genetic Engineering
+	:שם לועזי
+ 
+	:סטטוס
+3.00
+	:שעות שבועיות
+2.50
+	:נקודות זכות
+2002
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.3491   ביולוגיה מולקולרית   קורס מקביל=לא להשתמש
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+אוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+קורס זה מרחיב את הלימוד על המבנה והתפקוד של חומצות גרעין, מעבר לנלמד במבוא לביוכימיה. בנוסף, הוא דן בהרחבה בנושאים הבאים: 1. שיטות ליצירת מולקולות של DNAרקומביננטי: אנזימי רסטריקציה; מפות רסטריקציה; קביעת רצף נוקלאוטידים; ליגציה. 2. בידוד גנים ושיבוטם: ספריות גנים; קלונים של DNAושיבוטם; שיטות לזיהוי גנים ותוצריהם. 3. החדרת גנים לתאים אאוקריוטיים וביטויים: טרנספקציה; איחוי ממברנות; מיקרו-הזרקה; סלקציה באמצעות סמנים גנטיים;;Expression vectors ביטוי גנים זרים בתאים, החדרת גנים לצמחים, עכברים טרנסגנים. 4. מוטציות מכוונות. 5. החדרת גנים לתאי ה- Germ lineוביטויים. 6. מחלות גנטיות והסיכויים ל- .Gene therapy 7. זיהוי אתרים פולימורפים בגנים וידאגנוסטיקה גנטית. 8. אנליזה בשיטות שלHigh Throng Put ; Microarrays. 9. הנדסה גנטית בצמחים ובתעשיה. 10.המהפכה הביוטכנולוגית המולקולרית - Genomics ו- Proteomics
+
+	:תקציר
+
+
+Recombinant DNA technology, Restriction enzymes, ligation reactions, Restriction enzyme-based mapping, DNA sequencing Plasmids Gene Cloning, Libraries, Methodologies to identify genes and gene products. DNA sequence analysis Microarrays Methods for introducing foreign DNA into prokaryotes and eukaryotes. Selection of transgenic cells/organisms. Generating transgenic bacteria, yeast, eukaryotic cell lines, plants, Drosophila and mice. Gene knock-outs using gene replacement, gene silencing using RNA interference Expression of recombinant proteins Inducible gene expression The two Hybrid technique Genetic diseases and methods for diagnosis Genomic mapping techniques: RFLPs, VNTRs, Genetic engineering in agriculture and industry The Biological revolution advantages and bioethics
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Principles of Gene manipulation, Twy man and Old 6th Ed. 2. I Genetics, P. Russel.
+
+	:ביבליוגרפיה

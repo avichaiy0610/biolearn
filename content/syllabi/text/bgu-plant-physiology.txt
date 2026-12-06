@@ -1,0 +1,55 @@
+===== Ben-Gurion annual course catalog · 205.1.1121 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.1121
+	:מספר קורס
+פיזיולוגיה של הצמח
+	:שם קורס
+Plant Physiology
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.50
+	:נקודות זכות
+2005
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.9171   ביוכימיה א   קורס קדם
+205.1.1221   מדעי הצמח   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+אוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+נשימה ונשימה תלויית אור, ופוטוסינטיזה - ברמת התא וברמת הצמח השלם; ממשק המים בתא ובצמח; תנועת מים ומוטמעים בצמח; הזנה וקיבוע מינרלים; בקרת תהליכי התפתחות על-ידי חומרי צמיחה; מנגנוני צמיחה, התפתחות והתמיינות; תגובת הצמח לאור- פיטוכרום ופוטומורפוגנזה; בקרת הפריחה והתפתחות הפרח; הזדקנות ומות התא והצמח.
+
+	:תקציר
+
+
+Plant physiology is the study of plant cellular, organ and organism function. Thus we shall explore the genetic, biochemical and physiological aspects of: Water balance of plants; Mineral nutrients; Water and solute transport; Photosynthesis, photorespiration and respiration; CO2 concentrating mechanisms; Plant growth and development; Light control of plant development, Plant hormones and growth responses; and the control of flowering. Bibliography: Taiz&Zeiger (2002) Plant Physiology; Buchanan&Gruisem&Jones (2000) Biochemistry and Molecular Biology of plants
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Taiz & Zeiger (2000, 2002) Plant Physiology. 2. Buchanan & Gruissem & Jones (2000) Biochemistry & Molecular Biology of Plants.
+
+	:ביבליוגרפיה

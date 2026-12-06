@@ -1,0 +1,56 @@
+===== Ben-Gurion annual course catalog · 205.1.9161 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9161
+	:מספר קורס
+פיזיולוגיה של בע"ח
+	:שם קורס
+Animal Physiology
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.50
+	:נקודות זכות
+2015
+	:עדכון אחרון בשנת
+שעור  -    3.00 שעות, 3.00 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+900.5.2022   הדרכת בטיחות כימית וביולוגית- רענון 2   קורס קדם
+205.1.9011   התא   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+אוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+ברמת התא ידונו מנגנוני הומוסטזיס, מנגנוני מעבר חומרים דרך ממברנות, פוטנציאל המנוחה ופוטנציאל הפעולה בתאי עצב. במהלך הקורס ידונו המערכות הבאות: 1. מערכת העצבים: כולל העברה סינפטית, מבנה מערכת העצבים, חושים. 2. אנדוקרינולוגיה. 3. מערכת השרירים. 4. מערכת מחזור הדם - כולל מבנה ותפקוד הלב וכלי הדם. 5. מערכת הנשימה. 6. מערכת דרכי השתן (כליה). 7. מערכת העיכול. 8. מטבוליזם ומשק האנרגיה.
+
+	:תקציר
+
+
+Introduction and Homeostatic mechanisms, Central and autonomous nervous systems; Membranes potentials, Synapses, Neural tissue and Structure of the CNS. The Sensory Systems: Somatic, Visual, auditory, Principles of hormonal control systems. Striated and Smooth muscle physiology; The respiratory system; The cardio-vascular system; The digestive system; The enteric nervous system; The renal system; The immunology system. Reference: "Human Physiology", 7th edition, Ed. Vander, Sherman & Luciano, Pub. McGraw- Hill
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Vander A., Sherman J. and Luciano D. (1998). Human Physiology, seventh edition McGraw- Hill, New York.
+
+	:ביבליוגרפיה

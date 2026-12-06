@@ -1,0 +1,69 @@
+===== Ben-Gurion annual course catalog · 205.1.9181 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9181
+	:מספר קורס
+ביוכימיה ב
+	:שם קורס
+Biochemistry B
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2002
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.1701   ביוכימיה ב   קורס זהה
+205.1.9171   ביוכימיה א   קורס קדם
+205.1.9051   ביוכימיה ב 2   קורס זהה
+
+תואר ראשון, כימיה, חד מחלקתי, כימיה של מערכות ביולוגיות
+205.1.9041   ביוכימיה א 1   קורס קדם
+
+תואר ראשון, כימיה, משולב לתואר כפול, כימיה וננוטכנולוגיה, הנדסה כימית
+205.1.9041   ביוכימיה א 1   קורס קדם
+
+תואר ראשון, כימיה, משולב תואר כפול, כימיה ומדעי המחשב
+205.1.9041   ביוכימיה א 1   קורס קדם
+
+תואר ראשון, כימיה, משולב תואר כפול, ביופיזיקה-ביואינפורמטיקה
+205.1.9041   ביוכימיה א 1   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+אוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב, קמפוס אילת
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+חימצון וביוסינתזה של חומצות שומן. הרכב ומבנה של ממברנות ביולוגיות. מעבר חומרים דרך ממברנות. שרשרת הנשימה, פוספורילציה מחמצנת, מנגנוני צמוד ביואנרגטי. פוטוסינתזה: מעבר אלקטרונים, פוטופוספורילציה, קיבוע CO2 . מטבוליזם של גליקוגן, מסלול הפוספוגלוקונט. השריר: מנגנוני בקרה של תהליכי התכווצות והרפיה. מעבר אותות כימיים בתא.
+
+	:תקציר
+
+
+In this course, concepts learned in Biochemistry A will be expanded upon. Through a series of lectures and exercises, students in this course will deepen their understanding of metabolism, glycogen metabolism, the tricarboxylic acid cycle, oxidative phosphorylation and photosynthesis, fatty acid metabolism and their regulation. Transport of ions, solutes and proteins across biological membrane will be presented focusing on principles and structure-function relationships. Finally, a set of topics, designed to unite the various principles learned in the course into a comprehensive picture, will be considered. The student will be graded based on performance in exercises, on a mid-term exam and on a final exam.
+
+	:תקציר לועזי
+
+ספרות מומלצת: Stryer, L.: Biochemistry ( 7th edition) Freeman, New York 2012.
+
+	:ביבליוגרפיה
