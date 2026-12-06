@@ -1,5 +1,5 @@
 import type { CoursePlan, PlanGroup } from "./types";
-import { L, soon, sessionsFromTopics } from "./helpers";
+import { L, sessionsFromTopics } from "./helpers";
 
 // TAU — Life Sciences electives (years 2–3), phase B (2026-12-06).
 // The list: the faculty's elective lists on mashdsp (2019 and 2021; newer years return no rows) → every biology course
@@ -66,7 +66,7 @@ export const tauEndocrinePlan = plan("tau-endocrine", [
   { titleHe: "בקרת הרבייה", items: [L("en-hpg")(), L("en-reproduction")()] },
   { titleHe: "בקרת הגדילה", items: [L("en-growth")(), L("en-thyroid")()] },
   { titleHe: "סטרס", items: [L("en-adrenal")()] },
-  { titleHe: "השעון הביולוגי", items: [soon("שעון היממה בבעלי חיים: המנגנון המולקולרי והמרכזי")] },
+  { titleHe: "השעון הביולוגי", items: [L("sh-animal-clocks")()] },
   { titleHe: "מטבוליזם ותצרוכת מזון", items: [L("en-pancreas")(), L("sh-brain-energy")()] },
 ], syl("04553051"));
 
@@ -120,9 +120,9 @@ export const tauVertebratesPlan = plan("tau-vertebrates", [
 
 export const tauBrainImagingPlan = plan("tau-brain-imaging", [
   { titleHe: "הקדמה למיפוי המוח", items: [L("nb-methods")()] },
-  { titleHe: "הבסיס הפיזיקלי של MRI: ספינים, דעיכה וסוגי תמונות; חומרי ניגוד", items: [soon("MRI ו-fMRI: עקרונות פיזיקליים ומיפוי המוח")] },
-  { titleHe: "הבסיס הפיזיולוגי של fMRI; שיטות ויישומים", items: [L("nb-methods")(), L("sh-brain-energy")()] },
-  { titleHe: "מיפוי אנטומי, דיפוזיה וקונקטומים", items: [soon("MRI ו-fMRI: עקרונות פיזיקליים ומיפוי המוח"), L("nb-anatomy-senses")()] },
+  { titleHe: "הבסיס הפיזיקלי של MRI: ספינים, דעיכה וסוגי תמונות; חומרי ניגוד", items: [L("sh-mri")("nmr"), L("sh-mri")("relaxation-contrast")] },
+  { titleHe: "הבסיס הפיזיולוגי של fMRI; שיטות ויישומים", items: [L("sh-mri")("bold"), L("sh-mri")("fmri-design"), L("sh-brain-energy")()] },
+  { titleHe: "מיפוי אנטומי, דיפוזיה וקונקטומים", items: [L("sh-mri")("structural-diffusion"), L("sh-mri")("connectome-plasticity")] },
   { titleHe: "גמישות מוחית", items: [L("nb-learning-memory")()] },
 ], off("04553505", "s20261", false, " ציון: בחינה 80%, אתגר מיפוי המוח 20%."));
 
@@ -149,14 +149,14 @@ export const tauFaunaBirdsAmphibiansPlan = plan("tau-fauna-birds-amphibians", [
   { titleHe: "ביולוגיה של עופות: נוצות ותעופה", items: [L("sh-amniotes")("birds"), L("sh-amniotes")("flight"), L("z-integument")()] },
   { titleHe: "רבייה והתנהגות בעופות: תזמון, חיזור וטפילות קינון", items: [L("sh-sexual-selection")(), L("sh-behavioral-ecology")()] },
   { titleHe: "פיזיולוגיה ותזונה של עופות; מקור ואכילה", items: [L("z-digestive")(), L("z-respiration")()] },
-  { titleHe: "תעופה ונדידה", items: [soon("ניווט ונדידה בבעלי חיים")] },
+  { titleHe: "תעופה ונדידה", items: [L("sh-navigation-migration")()] },
 ], off("04552656", "s20250", true, " קורס שנתי עם כשמונה ימי סיור. ציון: בחינה 80% (כולל זיהוי מינים), סמינריון 20%."));
 
 export const tauAnimalCognitionPlan = plan("tau-animal-cognition", [
   { titleHe: "ההיסטוריה של חקר התבונה בבעלי חיים", items: [L("sh-behavioral-ecology")()] },
   { titleHe: "תיאוריית התודעה; קוגניציה חברתית ושיתוף פעולה", items: [L("ev-social")()] },
   { titleHe: "קוגניציה פיזיקלית ושימוש בכלים", items: [L("nb-learning-memory")()] },
-  { titleHe: "ניווט והתמצאות במרחב", items: [soon("ניווט ונדידה בבעלי חיים")] },
+  { titleHe: "ניווט והתמצאות במרחב", items: [L("sh-navigation-migration")()] },
   { titleHe: "ספירה, רגשות ותכנון העתיד", items: [L("nb-learning-memory")()] },
   { titleHe: "תרבות בבעלי חיים", items: [L("ev-social")()] },
 ], syl("04553835", " הקורס מקוון ברובו."));

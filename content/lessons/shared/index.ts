@@ -57,6 +57,14 @@ import { shNeuromodulators } from "./sh-neuromodulators";
 import { shInteroception } from "./sh-interoception";
 import { shPsychiatric } from "./sh-psychiatric";
 import { shStatsMore } from "./sh-stats-more";
+import { shNavigationMigration } from "./sh-navigation-migration";
+import { shAnimalClocks } from "./sh-animal-clocks";
+import { shMicroscopy } from "./sh-microscopy";
+import { shNeuroethology } from "./sh-neuroethology";
+import { shMri } from "./sh-mri";
+import { shNeuralNetworks } from "./sh-neural-networks";
+import { shEstimation } from "./sh-estimation";
+import { shIron } from "./sh-iron";
 
 /* Units written for the other universities' tracks (phase 2, 2026-11-25): each fills a gap named by the official
    syllabi of several courses, so the course a unit "belongs" to is only the first one that needed it. */
@@ -77,4 +85,6 @@ export const SHARED_LESSONS: Lesson[] = [
   // phase 3 (2026-12-06): TAU and HUJI-statistics gaps (Codex drafts, reviewed by Claude + Codex)
   shProteinDesign, shFishAmphibians, shAmniotes, shThermoregulation, shGeneTherapy, shPlastids,
   shPlantSignals, shNeuromodulators, shInteroception, shPsychiatric, shStatsMore,
+  // phase B (2026-12-06): gaps of the HUJI/BGU/TAU electives (Codex drafts, reviewed by Claude + Codex)
+  shNavigationMigration, shAnimalClocks, shMicroscopy, shNeuroethology, shMri, shNeuralNetworks, shEstimation, shIron,
 ];

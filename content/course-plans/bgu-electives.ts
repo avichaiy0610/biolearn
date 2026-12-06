@@ -1,5 +1,5 @@
 import type { CoursePlan, PlanGroup } from "./types";
-import { L, soon, sessionsFromTopics } from "./helpers";
+import { L, sessionsFromTopics } from "./helpers";
 
 // BGU — Life Sciences electives, phase B (2026-12-06). The list: catalog תשפ"ו tables 3 ("בחירה מוגברת לפי תחומים")
 // and 5 ("בחירה במחלקה לפי תחומים"). Topic lists: the course abstract in the annual catalog (bgu4u), synced by
@@ -33,7 +33,7 @@ export const bguBirdsPlan = plan("bgu-birds", [
   { titleHe: "קינון ורבייה: גודל התטולה האופטימלי", items: [L("sh-behavioral-ecology")()] },
   { titleHe: "מחזורי חיים ואוכלוסיות; מלכודות אקולוגיות", items: [L("ec-population-growth")(), L("ec-population-regulation")()] },
   { titleHe: "חברת העופות ויחסי גומלין בין מינים", items: [L("ec-competition")(), L("sh-coexistence")()] },
-  { titleHe: "האקולוגיה של הנדידה והחנייה", items: [soon("ניווט ונדידה בבעלי חיים")] },
+  { titleHe: "האקולוגיה של הנדידה והחנייה", items: [L("sh-navigation-migration")()] },
   { titleHe: "מקרואקולוגיה: מגוון מינים ודגמי תפוצה", items: [L("ec-diversity")(), L("ec-environment")()] },
   { titleHe: "אקולוגיה יישומית, ממשק ושמירת טבע", items: [L("ec-human-impact")()] },
 ], bgu("205.1.9141", "2014", " כולל שני סיורים."));
@@ -94,9 +94,9 @@ export const bguPsychopharmacologyPlan = plan("bgu-psychopharmacology", [
 
 export const bguNeuralNetworksPlan = plan("bgu-neural-networks", [
   { titleHe: "הנוירון כיחידה חישובית", items: [L("sh-hodgkin-huxley")()] },
-  { titleHe: "מודל Hopfield וזיכרון אסוציאטיבי", items: [soon("רשתות עצביות: מודל Hopfield וזיכרון אסוציאטיבי")] },
-  { titleHe: "רשתות מרובות שכבות ו-backpropagation", items: [L("sh-machine-learning")()] },
-  { titleHe: "תיאוריות דינמיות של חישוביות עצבית וקידוד עצבי", items: [soon("קידוד עצבי ודינמיקה של רשתות")] },
+  { titleHe: "מודל Hopfield וזיכרון אסוציאטיבי", items: [L("sh-neural-networks")("hopfield")] },
+  { titleHe: "רשתות מרובות שכבות ו-backpropagation", items: [L("sh-neural-networks")("perceptron"), L("sh-neural-networks")("backprop"), L("sh-machine-learning")()] },
+  { titleHe: "תיאוריות דינמיות של חישוביות עצבית וקידוד עצבי", items: [L("sh-neural-networks")("dynamics"), L("sh-neural-networks")("coding")] },
 ], bgu("205.1.7924", "2022", " ציון: 4 תרגילים ובחינה סופית (50%)."));
 
 export const bguBacterialGeneticsPlan = plan("bgu-bacterial-genetics", [
@@ -175,8 +175,8 @@ export const bguEpidemicVirusesPlan = plan("bgu-epidemic-viruses", [
 ], bgu("470.2.5056", "2022", " הקורס ניתן באנגלית."));
 
 export const bguMicroscopyPlan = plan("bgu-microscopy", [
-  { titleHe: "מושגי יסוד באופטיקה; הדמאה, NA, רזולוציה וגבול הדיפרקציה", items: [soon("עקרונות המיקרוסקופיה: אופטיקה, הגדלה ורזולוציה")] },
-  { titleHe: "מרכיבי המיקרוסקופ; מיקרוסקופ העברה, החזרה והפוך", items: [soon("עקרונות המיקרוסקופיה: אופטיקה, הגדלה ורזולוציה")] },
-  { titleHe: "פאזה, DIC, פלואורסצנציה, קונפוקלי, רב-פוטוני ו-TIRF", items: [L("cell-methods")()] },
-  { titleHe: "גלאי אור והדמאה דיגיטלית; עיבוד תמונה", items: [L("cell-methods")()] },
+  { titleHe: "מושגי יסוד באופטיקה; הדמאה, NA, רזולוציה וגבול הדיפרקציה", items: [L("sh-microscopy")("optics"), L("sh-microscopy")("resolution")] },
+  { titleHe: "מרכיבי המיקרוסקופ; מיקרוסקופ העברה, החזרה והפוך", items: [L("sh-microscopy")("components")] },
+  { titleHe: "פאזה, DIC, פלואורסצנציה, קונפוקלי, רב-פוטוני ו-TIRF", items: [L("sh-microscopy")("contrast"), L("sh-microscopy")("fluorescence-confocal"), L("cell-methods")()] },
+  { titleHe: "גלאי אור והדמאה דיגיטלית; עיבוד תמונה", items: [L("sh-microscopy")("digital-imaging")] },
 ], bgu("369.2.6473", "2004", " כולל מעבדה."));

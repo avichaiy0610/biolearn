@@ -1,5 +1,5 @@
 import type { CoursePlan, PlanGroup } from "./types";
-import { L, soon, sessionsFromTopics } from "./helpers";
+import { L, sessionsFromTopics } from "./helpers";
 
 // HUJI — year 2–3 electives of the Life Sciences single-major track (4010), phase B (2026-12-06).
 // Source of each topic list: the official syllabus (HUJI syllabus API, תשפ"ז), synced by scripts/syllabus-fetch.ts.
@@ -47,16 +47,16 @@ export const hujiAnimalBehaviorPlan = plan("huji-animal-behavior", [
   { titleHe: "אתולוגיה קלאסית וברירה טבעית של התנהגות", items: [L("sh-behavioral-ecology")()] },
   { titleHe: "גנים, עצבים והורמונים והתנהגות", items: [L("hg-behavior")(), L("nb-synapse")(), L("en-intro")()] },
   { titleHe: "התפתחות התנהגות; למידה וזיכרון", items: [L("nb-learning-memory")()] },
-  { titleHe: "שעונים ביולוגיים", items: [L("pp-circadian-photoperiod")(), soon("שעון היממה בבעלי חיים: המנגנון המולקולרי והמרכזי")] },
-  { titleHe: "ניווט ונדידה; חיפוש מזון ומציאת בית גידול", items: [L("sh-behavioral-ecology")(), soon("ניווט ונדידה בבעלי חיים")] },
+  { titleHe: "שעונים ביולוגיים", items: [L("pp-circadian-photoperiod")(), L("sh-animal-clocks")()] },
+  { titleHe: "ניווט ונדידה; חיפוש מזון ומציאת בית גידול", items: [L("sh-behavioral-ecology")(), L("sh-navigation-migration")()] },
   { titleHe: "הגנה מטורפים, חיזור ומערכות רבייה", items: [L("ec-predation")(), L("sh-sexual-selection")()] },
   { titleHe: "תקשורת והתנהגות חברתית", items: [L("ev-social")()] },
 ], syl("72585"));
 
 export const hujiNeuralBehaviorPlan = plan("huji-neural-behavior", [
   { titleHe: "נוירואתולוגיה; מרפלקסים ל-CPGs ורשתות מוטוריות", items: [L("sh-motor-control")()] },
-  { titleHe: "העולם הנשמע: סונאר בעטלפים, שירת ציפורים ומיקום טרף בתנשמת", items: [soon("נוירואתולוגיה של שמיעה: סונאר בעטלפים, שירת ציפורים ומיקום קול בתנשמת")] },
-  { titleHe: "העולם הכימי והחשמלי: ריח ודגי חשמל", items: [L("sh-special-senses")(), soon("חוש חשמלי בדגים")] },
+  { titleHe: "העולם הנשמע: סונאר בעטלפים, שירת ציפורים ומיקום טרף בתנשמת", items: [L("sh-neuroethology")("echolocation"), L("sh-neuroethology")("owl-localization"), L("sh-neuroethology")("birdsong")] },
+  { titleHe: "העולם הכימי והחשמלי: ריח ודגי חשמל", items: [L("sh-special-senses")(), L("sh-neuroethology")("passive-electro"), L("sh-neuroethology")("active-electro"), L("sh-neuroethology")("jar")] },
   { titleHe: "מערכת הראייה: רשתית, LGN, V1 ועיבוד תנועה", items: [L("sh-special-senses")()] },
   { titleHe: "קידוד עצבי בקורטקס הסומטו-סנסורי והמוטורי; פלסטיות", items: [L("sh-somatosensory")(), L("sh-motor-control")()] },
   { titleHe: "התמצאות במרחב (היפוקמפוס), למידה וזיכרון", items: [L("nb-learning-memory")()] },
@@ -71,14 +71,14 @@ export const hujiPlantDevelopmentPlan = plan("huji-plant-development", [
 
 export const hujiClocksPlan = plan("huji-clocks", [
   { titleHe: "אקולוגיה התנהגותית ואבולוציה של שמירת זמן", items: [L("sh-behavioral-ecology")()] },
-  { titleHe: "הביולוגיה המולקולרית של השעון", items: [soon("שעון היממה בבעלי חיים: המנגנון המולקולרי והמרכזי")] },
+  { titleHe: "הביולוגיה המולקולרית של השעון", items: [L("sh-animal-clocks")("properties"), L("sh-animal-clocks")("fly-clock"), L("sh-animal-clocks")("mammal-clock")] },
   { titleHe: "השעון בציאנובקטריה, בפטריות ובצמחים", items: [L("pp-circadian-photoperiod")()] },
-  { titleHe: "שעון היממה ביונקים", items: [soon("שעון היממה בבעלי חיים: המנגנון המולקולרי והמרכזי")] },
+  { titleHe: "שעון היממה ביונקים", items: [L("sh-animal-clocks")("scn"), L("sh-animal-clocks")("peripheral")] },
   { titleHe: "מקצבים עונתיים ופוטופריודיזם", items: [L("pp-circadian-photoperiod")()] },
 ], syl("72756"));
 
 export const hujiBiostatAdvPlan = plan("huji-biostat-adv", [
-  { titleHe: "אומדנים: תכונות, נראות מרבית ושיטת המומנטים; bootstrap", items: [L("bs-confidence-intervals")(), soon("אמידה מתקדמת: נראות מרבית, שיטת המומנטים ו-bootstrap")] },
+  { titleHe: "אומדנים: תכונות, נראות מרבית ושיטת המומנטים; bootstrap", items: [L("bs-confidence-intervals")(), L("sh-estimation")()] },
   { titleHe: "ANOVA ומבחני המשך", items: [L("bs-anova")(), L("sh-two-way-anova")()] },
   { titleHe: "מבחנים על נתונים מדורגים", items: [L("bs-nonparametric")()] },
   { titleHe: "השוואות מרובות ומבחני פרמוטציה", items: [L("bi-stats-exploration")()] },
@@ -99,7 +99,7 @@ export const hujiCancerPlan = plan("huji-cancer", [
 ], syl("72941", " ציון: בחני אמצע 100%."));
 
 export const hujiMicroscopyPlan = plan("huji-microscopy", [
-  { titleHe: "אופטיקה, גלים ואור; חלקי המיקרוסקופ", items: [soon("עקרונות המיקרוסקופיה: אופטיקה, הגדלה ורזולוציה")] },
+  { titleHe: "אופטיקה, גלים ואור; חלקי המיקרוסקופ", items: [L("sh-microscopy")("optics"), L("sh-microscopy")("resolution"), L("sh-microscopy")("components")] },
   { titleHe: "מיקרוסקופיית אור ופלואורסצנציה: מינוח, מדידה וניתוח תמונה", items: [L("cell-methods")()] },
   { titleHe: "נושאים מתקדמים ומיקרוסקופיית אלקטרונים", items: [L("cell-methods")(), L("bi-protein-structure")()] },
 ], syl("72964", " ציון: בחינה בעל פה 100%."));
@@ -170,6 +170,6 @@ export const hujiProteinDesignPlan = plan("huji-protein-design", [
 
 export const hujiIronPlan = plan("huji-iron", [
   { titleHe: "הברזל בכדור הארץ וביצורים חיים; תכונות כימיות", items: [L("hemoglobin")(), L("met-oxphos")()] },
-  { titleHe: "הומאוסטזיס של ברזל: מחיידקים דרך צמחים לבעלי חיים", items: [soon("הומאוסטזיס של ברזל: קליטה, אחסון ובקרה")] },
+  { titleHe: "הומאוסטזיס של ברזל: מחיידקים דרך צמחים לבעלי חיים", items: [L("sh-iron")()] },
   { titleHe: "מחלות הקשורות לברזל", items: [L("sh-heme")(), L("ph-blood-disorders")()] },
 ], syl("92848", " ציון: הרצאה 80%, השתתפות 20%."));
