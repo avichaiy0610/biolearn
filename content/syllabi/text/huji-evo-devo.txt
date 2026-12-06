@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 90708 · year 2026 =====
+{
+ "courseCode": "90708",
+ "year": 2026,
+ "courseName": {
+  "he": "אבולוציה והתפתחות (evo-devo)",
+  "en": "Evolution and Development (evo-devo)"
+ },
+ "periodName": {
+  "he": null,
+  "en": null
+ },
+ "ectsCredits": "4.5",
+ "degreeLevel": "1",
+ "creditPoints": "2",
+ "academicYear": "0",
+ "semester": "2",
+ "department": {
+  "he": "ביוכימיה מבנית ומולקולרית",
+  "en": "Structural & Molecular Biochemistry"
+ },
+ "facultyCode": "2",
+ "campusName": {
+  "he": "",
+  "en": ""
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "ד\"ר אורי גת",
+  "en": "Dr. Uri Gat"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "",
+  "en": ""
+ },
+ "officeHours": {
+  "he": "בתאום מראש",
+  "en": "By appointment"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס מציג את התחום הצעיר והמשגשג הנמצא בממשק בין הביולוגיה האבולוציונית לבין חקר ההתפתחות העוברית. כיצד תהליכי התפתחות משתנים לאורך האבולוציה? כיצד שינויים בהתפתחות העוברית מובילים את האבולוציה? כיצד נוצרים מבני גוף כה שונים ומשונים בעולם החי?\n",
+  "en": "The study of the evolutionary changes in development, which is responsible for the change in the body patterns of all organisms, is considered by many biologists to be a dynamic and fast evolving field. This course is a graduate level seminar based course that covers the interface between evolutionary biology and developmental biology. The course will discuss how changes in development mediate evolutionary changes and how development itself evolves. During the course examples of research in evolutionary developmental biology will be given, ranging from species level and ecological changes, up to novelties and changes in overall body plan. The molecular base of processes in evolutionary development will be emphasized and discussed at a high level. The course will cover the current advance in the science of what is considered to be at the front of both development and evolution, the synthesis of which greatly contributes to both of these important disciplines and much beyond."
+ },
+ "courseAims": {
+  "he": "במהלך הקורס התלמידים יקבלו את היסודות הבסיסיים באבולוציה ובביולוגיה ההתפתחותית ולאחר מכן את המושגים, ההגדרות ונושאי היסוד של התחום הבסיסי של האבולוציה ההתפתחותית וכלי המחקר שבהם משתמשים החוקרים בתחום.",
+  "en": "During the course examples of research in evolutionary developmental biology will\r\nbe given, ranging from species level and ecological changes, up to novelties and\r\nchanges in overall body plan. The molecular base of processes in evolutionary\r\ndevelopment will be emphasized and discussed at a high level. The course will cover\r\nthe current advance in the science of what is considered to be at the front of both\r\ndevelopment and evolution, the synthesis of which greatly contributes to both of these\r\nimportant disciplines."
+ },
+ "learningOutcomes": {
+  "he": "להכיר את מושגי היסוד של מדע זה.\nלנתח תוצאות התפתחויות במסגרת אבולוציונית.\nלמצוא ספרות רלבנטית לשאלות אבולוציוניות ספציפיות.",
+  "en": "Be familiar and understand the basic subjects in the field.\r\nAnalyze developmental results in an evolutionary context.\r\nFind relevant literature for specific evolutionary questions\r\n"
+ },
+ "courseContent": {
+  "he": "בחלק הראשון יועברו מושגי יסוד בנושא האבו-דבו על ידי מרצי הקורס וסיכומים של נושאים נבחרים על ידי התלמידים עצמם. ראו רשימת נושאים באנגלית.\nבחלק השני יציגו הסטודנטים סמינרים על נושאים נבחרים בתחום המייצגים את המחקר המתקדם והישגי המקצוע.",
+  "en": "Part 1: introductory lectures and short student summaries (~ 7 weeks):\r\n\r\nWeek 1: Introduction to evo-devo, history, concepts & terminology \r\nWeek 2: Phylogenetic terminology. Developmental repatterning \r\nWeek 3: Types of repatterning: Hetero –chrony, topy, metry and typy – Students summaries*.\r\nWeek 4: Development of body shapes and the developmental toolkit \r\nWeek 5: The major developmental signaling pathways - Students summaries*.\r\nWeek 6: Genome level control and Gene Regulatory Networks (GRNs) \r\nWeek 7: Developmental constraints, bias, novelties, character identity \r\n\r\n* The students will work in pairs to shortly describe the above subjects from the course textbooks.\r\n\r\nPart 2: Student seminars (6-7 weeks):\r\nThe students will be given a list of subjects to choose from (and they can propose their own subjects). The presentation will provide a short introduction on the subject and cover several specific key research papers that will be read, analyzed and discussed by the student. Each seminar will be 30-40 minutes long, with time for discussion (2 seminars per meeting).\r\n\r\nDepending on the number of students who register for the course, in the last weeks of the semester, the course lecturers may present additional specific subjects in the format of a journal club.\r\n"
+ },
+ "attendanceRequirements": {
+  "he": "ניתן להיעדר מבחירה משיעור אחד ורק באישור מראש של לפחות שבוע.",
+  "en": "It is possible to be electively absent from one course session only with prior permission obtained at least a week before."
+ },
+ "teachingMethod": {
+  "he": "הרצאות וסמינרים",
+  "en": "Lectures and seminars"
+ },
+ "requiredReading": {
+  "he": "תקציר הסמינרים של התלמידים בחלק השני של הקורס ומאמרים נבחרים ועדכניים בהתאם לנושאי הסמינרים שהסטודנטים בוחרים ובתאום עם המורים.",
+  "en": "Abstracts for the students' seminars in the second part of the course and selected and up to date papers according to the subjects of the students' seminars"
+ },
+ "additionalReading": {
+  "he": " ספרי הקורס(ראה הרשימה באנגלית)",
+  "en": "1. Evolution a developmental approach by Wallace Arthur 2011.\r\n\r\n2.From DNA to diversity by Carroll, Grenier and Weatherbee 2001; 2005.\r\n\r\n3. Developmental Biology/ Scott Gilbert 10th-11th ed., Relevant chapters and especially \"Developmental mechanisms of evolutionary changes.\r\n\r\n4. Principles of Development/ Lewis Wolpert 5th ed.\r\n Relevant chapters and especially \"Evolution&Development\"\r\n\r\n\r\n "
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "ההרצאות יינתנו באנגלית אלא אם אין דוברי אנגלית. סמינרים של הסטודנטים יינתנו בעברית או באנגלית לפי בחירת הסטודנט. יינתן בונוס ניכר על השתתפות פעילה ומתמשכת בהרצאות ובסמינרים, על מתן קשב במהלך הסמינרים וכן על הצגות המושגים הנבחרים במהלך הקורס.",
+  "en": "The seminars by the teacher will be given in English unless there are no English speakers while the seminars by\r\nthe students will be given in Hebrew or in English according to their preference.\r\nA bonus will be awarded for active and continuous participation in the lectures and seminars, on attentiveness during the seminars as well as for the short presentations during the course.\r\n"
+ },
+ "degreeName": {
+  "he": null,
+  "en": null
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": "0",
+ "oralExamPercentage": "0",
+ "presentationPercentage": "0",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "P",
+ "timesUpdated": "16",
+ "updateDate": "2025-03-05T13:17:18"
+}

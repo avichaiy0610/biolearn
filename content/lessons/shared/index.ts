@@ -46,6 +46,17 @@ import { shFungi } from "./sh-fungi";
 import { shRetroviruses } from "./sh-retroviruses";
 import { shViralDisease } from "./sh-viral-disease";
 import { shParasitology } from "./sh-parasitology";
+import { shProteinDesign } from "./sh-protein-design";
+import { shFishAmphibians } from "./sh-fish-amphibians";
+import { shAmniotes } from "./sh-amniotes";
+import { shThermoregulation } from "./sh-thermoregulation";
+import { shGeneTherapy } from "./sh-gene-therapy";
+import { shPlastids } from "./sh-plastids";
+import { shPlantSignals } from "./sh-plant-signals";
+import { shNeuromodulators } from "./sh-neuromodulators";
+import { shInteroception } from "./sh-interoception";
+import { shPsychiatric } from "./sh-psychiatric";
+import { shStatsMore } from "./sh-stats-more";
 
 /* Units written for the other universities' tracks (phase 2, 2026-11-25): each fills a gap named by the official
    syllabi of several courses, so the course a unit "belongs" to is only the first one that needed it. */
@@ -63,4 +74,7 @@ export const SHARED_LESSONS: Lesson[] = [
   // phase 2d (2026-12-01): remaining single-course gaps (Claude)
   shHeme, shBrainEnergy, shLaminaPeroxisome, shTwoWayAnova, shPlantAnatomyMetabolites, shPlantRespiration,
   shHodgkinHuxley, shEchinoderms, shGenomicsData, shMachineLearning, shEvoMethods, shLandscapeEcology,
+  // phase 3 (2026-12-06): TAU and HUJI-statistics gaps (Codex drafts, reviewed by Claude + Codex)
+  shProteinDesign, shFishAmphibians, shAmniotes, shThermoregulation, shGeneTherapy, shPlastids,
+  shPlantSignals, shNeuromodulators, shInteroception, shPsychiatric, shStatsMore,
 ];

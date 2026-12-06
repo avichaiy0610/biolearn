@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 72585 · year 2026 =====
+{
+ "courseCode": "72585",
+ "year": 2026,
+ "courseName": {
+  "he": "התנהגות בעלי-חיים",
+  "en": "ANIMAL BEHAVIOR"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": "",
+ "degreeLevel": "0",
+ "creditPoints": "3",
+ "academicYear": "0",
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": "2",
+ "campusName": {
+  "he": "קרית א\"י ספרא",
+  "en": "E. Safra"
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "פרופ' גיא בלוך",
+  "en": "Prof Guy Bloch"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ גיא בלוך",
+  "en": "Prof. Guy Bloch"
+ },
+ "officeHours": {
+  "he": "בתאום מראש",
+  "en": "By appointment"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס מציג גישה אינטגרטיבית לחקר התנהגות בע\"ח בהקשר אקולוגי. התנהגות מושפעת מגנים, מהסביבה, ומאינטראקציות בין גנים והסביבה.  על מנת להבין התנהגות יש צורך להכיר את המנגנונים הגנטיים, הפיסיולוגיים, והעצביים אשר משפעים על התנהגות, אך צריך גם להבין את המשמעות האדפטיבית והכוחות שעצבו את ההתנהגות במהלך האבולוציה. בקורס נלמד שהתנהגות היא מרכיב חיוני בהתאמת בע\"ח לסביבתו האקולוגית ונבחן כיצד תהליכים מולקולריים, עצביים, ואנדוקרינולוגים תורמים לארגון וביצוע התנהגות. בין הנושאים שידונו: גנים והתנהגות, הורמונים והתנהגות, התפתחות של התנהגות, מקצבים ביולוגיים, למידה וזיכרון, מציאת מזון ומחסה, הגנה מטורפים, אגרסיוויות, תקשורת, התנהגות חיזור ורבייה, התנהגות הורית, התנהגות חברתית.",
+  "en": "The course presents an integrative multi-level approach to the scientific study of animal behavior in a natural ecologically relevant context. Animal behavior is influenced by genes, the environment, and the interaction between genes and the environment. In order to fully understand behavior it is therefore necessary to know both the mechanisms underlying behavior, its adaptive value, and the evolutionary processes that shaped behavior over time. In the course we will learn that behavior is an integral part of animal adaptation to its environment. We will see how molecular, endocrine, and molecular processes are integrated to produce behavior. Among the topics to be studied: the evolution and ecology of behavior, behavioral genetics, hormones and behavior, neuroethology, the development of behavior, biological rhythms, learning and cognition, finding food and habitat, anti-predator behavior, communication, mating and courtship, parental care, and social behavior."
+ },
+ "courseAims": {
+  "he": "הכרות המחקר המדעי על התנהגות בעלי חיים, הבנת הבסיס הפיסיולוגי, הגנטי והעצבי של התנהגות כמו גם ערכה האדפטיבי והאקולוגי.",
+  "en": "Learning the methods and scopes of animal behavior research, understanding the physiological, genetic, and neuronal bases of animal behavior, as well as its ecological and adaptive value."
+ },
+ "learningOutcomes": {
+  "he": "בסיום הקורס התלמידים יכירו את המחקר המדעי על התנהגות בע\"ח ויהיו מסוגלים להבין את המורכבות של המנגנונים העומדים בבסיסה של התנהגות טבעית. תהיה לתלמידים יכולת הבנה וניתוח של תהליכים אבולוציוניים ואקולוגיים שעיצבו את ההתנהגות העכשווית של בע\"ח. התלמידים יפתחו יכולת הבחנה בין שאלות העוסקות בערך האדפטיבי מול הבסיס המנגנוני של התנהגות כמו גם יכולת לאינטגרציה בין מחקרים ברמות ארגון ביולוגי שונה החל ממולקולות ותאים ועד חברות בע\"ח ומערכות אקולוגיות.",
+  "en": "At the end of the course the students will be acquainted with the scientific research on animal behavior and will understand the complexity of the mechanisms controlling behavior. The students will understand how ecological and evolutionary processes have shaped the behavior of contemporary animal species. The students will distinguish between mechanistic (proximate) and evolutionary (ultimate) causations of behavior and will be able to integrate studies at broad levels of biological organization, spanning from molecules and cells to societies and ecosystems."
+ },
+ "courseContent": {
+  "he": "1אתולוגיה קלאסית ופסיכולוגיה השוואתית\n2ברירה טבעית ואנליזה אקולוגית של התנהגות\n3גנים והתנהגות \n4עצבים והתנהגות\n5הורמונים והתנהגות\n6התפתחות של התנהגות\n7למידה, זיכרון, וקונטיביות בבע\"ח\n8שעונים ביולוגים\n9ניווט ונדידה\nחיפוש מזון\n10מציאת בית גידול\nהגנה מטורפים\n11חיזור ורבייה\n12מערכות רבייה התנהגות הורית\n13תקשורת\n14התנהגות חברתית וחברתיות\n",
+  "en": "1) The history of animal behavior research\r\n2) The evolution and ecology of animal behavior\r\n3) Genes and behavior\r\n4) The neuronal bases of behavior (neuroethology)\r\n6) the development of behavior\r\n7) Learning, memory, and cognition\r\n8) Biological rhythms\r\n9) Migration and navigation\r\n10) Finding food and habitat, anti-predator behavior\r\n11) Mating and reproduction\r\n12) Mating systems and parental care\r\n13) Communication\r\n14) Social behavior"
+ },
+ "attendanceRequirements": {
+  "he": "אין",
+  "en": "None"
+ },
+ "teachingMethod": {
+  "he": "הרצאות פרונטאליות",
+  "en": "Frontal lectures"
+ },
+ "requiredReading": {
+  "he": "אין",
+  "en": "None"
+ },
+ "additionalReading": {
+  "he": "§  Judith Goodenough, Betty McGuire, Elizabeth Jakob  Perspectives on Animal Behavior, 3rd Edition\n\n \n§  John Alcock Animal Behavior: An Evolutionary \nApproach, Ninth Edition\n\n\nJohn Alcock\n edition 11 \nOxford University Press, 2019",
+  "en": "§  Judith Goodenough, Betty McGuire, Elizabeth Jakob Perspectives on Animal Behavior, 3rd Edition\r\n\r\n \r\n§  John Alcock Animal Behavior: An Evolutionary Approach, Ninth Edition\r\n\r\nJohn Alcock\r\n11 edition  \r\nOxford University Press, 2019"
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "None"
+ },
+ "degreeName": {
+  "he": "קורס   תואר בוגר",
+  "en": "1st degree (Bachelor)"
+ },
+ "grade1Description": {
+  "he": "מבחן ממוחשב בחוות המחשבים",
+  "en": "Computerized Exam - At the cluster"
+ },
+ "writtenExamPercentage": "100",
+ "oralExamPercentage": "0",
+ "presentationPercentage": "0",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "",
+ "timesUpdated": "14",
+ "updateDate": "2025-11-03T12:37:59"
+}

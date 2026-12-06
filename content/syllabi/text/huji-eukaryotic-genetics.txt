@@ -1,0 +1,151 @@
+===== HUJI syllabus API · course 72683 · year 2027 =====
+{
+ "courseCode": "72683",
+ "year": 2027,
+ "courseName": {
+  "he": "גנטיקה מולקולרית של אאוקריוטים",
+  "en": "MOLECULAR GENETICS OF EUKARYOTES"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "2",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ מיכל עיני גולדברג\nד\"ר מיכאל ברנדיס",
+  "en": "Prof. Michal Goldberg\nDr. Michael Brandeis"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "לימוד נושאים שונים וחדשניים בגנטיקה מולקולרית",
+  "en": "Study of diverse novel topics in molecular genetics"
+ },
+ "courseAims": {
+  "he": "הבנת מגוון נושאים מתקדמים בגנטיקה מולקולרית, כתיבת תקציר, הצגת מאמר, הכנת מצגות, חשיבה ביקורתית, יכולת לשאול שאלות, חשיבה על אתיקה במדע וכתיבת CV מדעי",
+  "en": "Understanding advance molecular genetics subjects, abstract writing, presentation of an article, asking question, scientific thinking, Ethics and writing an academic CV"
+ },
+ "learningOutcomes": {
+  "he": "1. לנתח ולבקר ניסויים שונים בגנטיקה מולקולרית, 2. לנתח ולהעריך באופן ביקורתי מאמרים מדעיים.",
+  "en": "1. Analyze and evaluate different experiments in molecular genetics, 2. Critically analyze and evaluate  scientific papers."
+ },
+ "courseContent": {
+  "he": "נושאים נבחרים בגנטיקה שפורסמו בשנתיים האחרונות, בעתנות נבחרת. העברת מצגת. אתיקה",
+  "en": "Novel topics in genetics published in high impact journal over the last 2 years.\r\nHow to give a presentation. Ethics."
+ },
+ "attendanceRequirements": {
+  "he": "100",
+  "en": "100"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "התלמידים צריכים לבחור מאמר בנושאים ומעיתונים שיצויינו בשיעור הראשון",
+  "en": "The students will have to find a research paper. We will explain which paper in the first lesson"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "-חובת נוכחות\r\n- חובה לשאול שאלות לסמינרים ספציפיים, לפי רשימה\r\n-חובה להציג מצגת על מאמר מחקרי\r\n-חובה להשתתף במשימת אתיקה",
+  "en": "-100% attendance\r\n-Questions for specific seminars\r\n-seminar presentation\r\n- take part of ethics work"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "20",
+   "name": {
+    "he": "עבודה מסכמת",
+    "en": "Final Essay"
+   },
+   "groupUniqueName": "final_essay",
+   "groupName": {
+    "he": "עבודת סיכום",
+    "en": "Final Essay"
+   },
+   "weight": 0,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "30",
+   "name": {
+    "he": "הרצאה",
+    "en": "Lecture"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [
+  {
+   "type": "השתתפות פעילה",
+   "weight": 20,
+   "description": "שאילת שאלות בנוסף למה שצריך,"
+  }
+ ],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-09-17T13:40:35"
+}

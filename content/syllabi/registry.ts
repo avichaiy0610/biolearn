@@ -21,6 +21,8 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["huji-biochem-adv", "72339"], ["huji-micro-adv", "72342"], ["huji-neuro-phys", "72343"],
     ["huji-genetics-adv", "72345"], ["huji-plant-adv", "72346"], ["huji-neuro", "72369"],
     ["huji-ecology-adv", "72604"], ["huji-immunology", "72665"], ["huji-bioinformatics", "94510"], ["huji-statistics", "72301"],
+    // year 2–3 electives taught in 2025 (catalog track 4010 elective pool; added 2026-12-06, phase B)
+    ["huji-human-genetics", "72350"], ["huji-microbial-ecology", "72501"], ["huji-animal-behavior", "72585"], ["huji-neural-behavior", "72625"], ["huji-plants-humans", "72639"], ["huji-plant-development", "72653"], ["huji-eukaryotic-genetics", "72683"], ["huji-clocks", "72756"], ["huji-biostat-adv", "72920"], ["huji-mol-methods", "72940"], ["huji-cancer", "72941"], ["huji-microscopy", "72964"], ["huji-pathogen-cell", "86899"], ["huji-ncrna", "88805"], ["huji-r-stats", "88895"], ["huji-animal-evolution", "90106"], ["huji-evo-devo", "90708"], ["huji-energy-organelles", "93880"], ["huji-animal-cell-mol", "94506"], ["huji-protein-methods", "94674"], ["huji-phage-engineering", "94679"], ["huji-protein-design", "92623"], ["huji-iron", "92848"],
   ]),
   // Technion — 6-digit portal codes (catalog 2025/26 uses 8 digits: 01340020 → 134020)
   ...t("technion", [

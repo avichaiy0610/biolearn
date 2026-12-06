@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 92848 · year 2027 =====
+{
+ "courseCode": "92848",
+ "year": 2027,
+ "courseName": {
+  "he": "הברזל כמתכת החיים בבריאות ובחולי",
+  "en": "IRON AS METAL OF LIFE IN HEALTH AND DISEASE"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "ביוכימיה מבנית ומולקולרית",
+  "en": "Structural & Molecular Biochemistry"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ יואב קבנצ'יק",
+  "en": "Prof. Yoav Cabantchik"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "קורס זה דן בפונקציות כימיות וביולוגיות חיוניות שהינן תלויות-ברזל והקשר שלהן לאיכות הסביבה, לתזונה ולמחלות שונות.",
+  "en": "This course covers the chemical and biological roles of iron in life essential functions as reflected in health and disease, in the life and death of cells as reflected in the most common diseases of all living organisms"
+ },
+ "courseAims": {
+  "he": "הצגה של מגוון התפקידים והריאקציות, בהן מעורב ברזל, ועובדת היותו \"חרב פיפיות\" - מצד אחד הכרחי לקיום החיים ומצד שני טוקסי ומסוכן.",
+  "en": "Presentation of the various roles and functions in which iron is involved, and being iron a double-edged  sword (absolutely required for life but extremely toxic when not properly handled), its homeostasis is among the most essential mechanism of survival and hence, crucial in health as ion disease"
+ },
+ "learningOutcomes": {
+  "he": "לתאר ולנתח תהליכים תלויי ברזל ומנגנונים, העומדים ביסודן של מחלות שונות",
+  "en": "To describe and analyze iron dependent processes and the homeostasis of iron in the life kingdom, from bacteria to humans (in health disease). As iron is involved in 1/3rd of vital functions, derangement in iron levels are involved  in multiple diseases (causatively or otherwise)(hematological, infectious, metabolic, neurological, endocrine, cardiac, etc)"
+ },
+ "courseContent": {
+  "he": "1. תאור כללי של פיזורו של הברזל בכדור הארץ, ביצורים חיים ותפקידו בתהליכים שונים. הפנים הטובות, הרעות והמכוערות של מתכת המעבר החשובה ביותר בביולוגיה.\r\n2. התכונות הכימיות של הברזל והמבנים והתיפקודים הביולוגיים, שהתפתחו סביבו \r\n3. הומיאוסטזיס של ברזל ביצורים חיים: מחיידקים דרך צמחים לבעלי חיים.\r\n4. מחלות עיקריות הקשורות לברזל.",
+  "en": "IRON- the metal of life and death (3 credit points)\r\nBIOCHEMISTRY and PHYSIOLOGY OF IRON IN HEALTH AND DISEASE 92848 \r\nfrom theory to practice\r\n\r\nThe course deals with iron, the most abundant transition metal in Biology that is essential for key functions such as respiration and energy production, DNA-replication, DNA modulation, synthesis of neurotransmitters and O2 transportation. The metal has also a major role in human diseases associated with iron deficiency (nutritional, acquired or inherited) or iron overload of lethal character (genetic hemochromatosis, transfusional siderosis, neurodegenerative disorders). \r\nHow was iron generated and distributed in our planet and what does that tell us about the history of life in our planet, \r\nWhy is iron so poorly accessible to living entities despite its abundance, \r\nWhy does iron have to be mobilized and transferred across compartments occluded within special carriers like siderophores or protein structures, \r\nHow is iron regulated in cells and whole organisms –from microbes to humans-both at cell and systemic levels? \r\nWhy is it so toxic when not properly handled and how does that explain major human diseases such as thalassemias, hemochromatosis, Parkinson's disease.\r\nHow is iron involved in cell death-ferroptosis- a novel path of regulated cell death that involves key anti-oxidant enzymes \r\nWhy is iron-deficiency anemia so prevalent world wide- not just because of nutritional reasons but because of chronic disorders (genetic or acquired) or changes in nutritional trends?.\r\nWhat are the roles of iron in immunity -innate and induced (vaccination) as reflected in previous epidemics and present corona pandemia ?\r\n Iron is a double-edged sword (absolutely required for life but extremely toxic when nor properly handled by organisms). Biological handling of iron depends on intricate mechanisms of recognition and homeostasis at the cellular and organismic level. \r\nThis fascinating chapter of cell and organism Physiology and Biochemistry and Pathology, unraveled in the last 20 years, will be covered essentially from the metal in solution where life started to its toxic (lethal) accumulation that demands clinical intervention. Our aim is to provide the chemical and biological basis that will assist us in understanding and managing the most common (and often overlooked) human disorders that affect the human population worldwide, more than any other element in our planet."
+ },
+ "attendanceRequirements": {
+  "he": "75%",
+  "en": "75%"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": "Weeks 1-7: frontal lectures. Weeks 8-13: AI-assisted student final presentations and oral defense. limited to 18 graduate students (and 3rd year undergraduates with permission)"
+ },
+ "requiredReading": {
+  "he": "מאמרים נבחרים וכלל החומר שיוצג באתר הקורס",
+  "en": "Selected papers and ALL the material posted  in the course web"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "באנגלית",
+  "en": "The participation in tutorials in class is obligatory including the active participation in discussion of a scientific paper that will be assigned  at mid-course and actively discussed in class by the students/ THE FINAL PRESENTATIONS ARE DONE IN CLASS-IN PERSON - with minor exceptions"
+ },
+ "degreeName": {
+  "he": "תואר שני",
+  "en": "Second degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "30",
+   "name": {
+    "he": "הרצאה",
+    "en": "Lecture"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "40",
+   "name": {
+    "he": "השתתפות פעילה",
+    "en": "Active Participation"
+   },
+   "groupUniqueName": "active_participation",
+   "groupName": {
+    "he": "השתתפות פעילה",
+    "en": "Active Participation"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-08-19T13:30:35"
+}

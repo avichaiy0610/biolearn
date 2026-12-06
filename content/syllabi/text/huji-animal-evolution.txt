@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 90106 · year 2027 =====
+{
+ "courseCode": "90106",
+ "year": 2027,
+ "courseName": {
+  "he": "אבולוציה של עולם החי",
+  "en": "The evolution of the animal kingdom"
+ },
+ "periodName": {
+  "he": null,
+  "en": null
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "4",
+ "academicYear": null,
+ "semester": null,
+ "department": {
+  "he": "אקולוגיה, אבולוציה והתנהגות",
+  "en": "Ecology, Evolution & Behavior"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": null,
+  "en": null
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": null,
+  "en": null
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "הקורס נותן כלים להתמודדות עם שאלות מחקר באבולוציה, דרך סקירת השלבים והתהליכים המרכזיים באבולוציה של עולם החי, החל מהשינויים הא-ביוטיים של הפרה-קמבריום ועד להופעת הקבוצות המודרניות של בעלי החיים. הקורס מציג כלים שונים במחקר האבולוציוני - פליאונטולוגיה, אנטומיה השוואתית, אמבריולוגיה וביולוגיה מולקולרית, ומדגים כיצד ניתן להשתמש בהם להבנה ושחזור של תהליכים אבולוציוניים. במהלך הסקירה ההיסטורית, יושם דגש על כלי המחקר השונים והמתאימים ביותר לחקר כל סוגיה שתידון בכיתה. הקורס כולל הרצאה פרונטלית, תרגילי בית והצגה של חומר פליאונטולוגי והיסטולוגי הרלבנטי לנושאי הלימוד.",
+  "en": "The course provides tools for dealing with research questions in evolutionary biology, through a survey of the main stages and events in animal evolution, starting from the a-biotic changes of the Precambrium and to the appearance of modern taxa. The course presents different tool in evolutionary research: Paleontology, comparative anatomy, embryology and molecular biology, and demonstrates how they can be used to understand and reconstruct evolutionary processes. Throughout the historical survey the most suitable tools for addressing each topic will be emphasized. The course includes frontal lectures, exercises and demonstration of relevant paleontological and current material."
+ },
+ "courseAims": {
+  "he": null,
+  "en": null
+ },
+ "learningOutcomes": {
+  "he": "לזהות את הקבוצות העיקריות בעולם החי כמאובנים וכאורגניזמים חיים\nלשלב בין מקורות מידע שונים להבנת תהליכים אבולוציוניים\nלעקוב אחר תהליכים ארוכי טווח באבולוציה\nלהדגים תהליכים אבולוציוניים תוך הסתכלות השוואתית בבעלי חיים שונים\nלקשר בין עדויות בממצא המאובן לבין תהליכים אבולוציוניים\nלהכליל מן האבולוציה של קבוצות ספציפיות לארועים גלובליים",
+  "en": "To identify the main groups in the animal kingdom as fossils and as living organisms\r\nTo synthesize information from different sources in order to understand evolutionary processes\r\nTo follow long term processes in evolution\r\nTo demonstrate evolutionart processes by comparing different organisms\r\nTo connect the fossil record to evolutionary processes\r\nTo generalize from the evolution of specific taxa to global events"
+ },
+ "courseContent": {
+  "he": "שיטות וכלים במחקר אבולוציוני\nהחיים בפרה-קמבריום\nהפיצוץ הקמברי\nמערכות הבילטריה\nהעולם הקמברי\nהאורדוביק והסילור\nהדבון והמעבר ליבשה\nעידן הפחם והטטרפודה\nהפרם ותאמה מלאה לחיים ביבשה\nהמזוזואיקון הימי\nהמזוזואיקון היבשתי\nהקנוזואיקון\nהפלייסטוקן",
+  "en": "Tools and methods in evolutionary biology \r\nLife in the Precambrian \r\nThe Cambrian explosion \r\nBilaterian phyla \r\nThe Cambrian world \r\nThe Ordovician and Silurian \r\nLand at last / the Devonian \r\nTetrapods / The Carboniferous \r\nAmniotes and the attainment of full terrestriality / The Permian\r\nThe marine Mesozoic \r\nThe Mesozoic on land \r\nThe Cenozoic \r\nThe Pleistocene"
+ },
+ "attendanceRequirements": {
+  "he": "80",
+  "en": "80"
+ },
+ "teachingMethod": {
+  "he": null,
+  "en": null
+ },
+ "requiredReading": {
+  "he": "אין",
+  "en": "none"
+ },
+ "additionalReading": {
+  "he": null,
+  "en": null
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": null,
+  "en": null
+ },
+ "degreeName": {
+  "he": "תואר שני",
+  "en": "Second degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "15",
+   "name": {
+    "he": "מבחן ממוחשב במחשב האישי (בקמפוס)",
+    "en": "Computerized Exam on the personal computer (on campus)"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-02-15T09:38:59"
+}

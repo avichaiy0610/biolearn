@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 94679 · year 2026 =====
+{
+ "courseCode": "94679",
+ "year": 2026,
+ "courseName": {
+  "he": "הנדסה גנטית של חיידקים ובקטריופאג'ים",
+  "en": "Molecular Genetics of Bacteria: A Practical Course"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": "5",
+ "degreeLevel": "0",
+ "creditPoints": "4",
+ "academicYear": "0",
+ "semester": "2",
+ "department": {
+  "he": "מדעים ביו-רפואיים",
+  "en": "Bio-Medical Sciences"
+ },
+ "facultyCode": "18",
+ "campusName": {
+  "he": "עין כרם",
+  "en": "Ein Karem"
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "שושי אלטוביה",
+  "en": "Shoshy Altuvia"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ אילן רוזנשיין,\n אליזבטה סירוטקין,\n ליאור ארואטי,\nפרופ תיאה שושי אלטוביה",
+  "en": "Prof. Ilan Rosenshine,\n Elizabeta Sirotkin,\n Lior Aroeti,\nProf. Thea Shoshy Altuvia"
+ },
+ "officeHours": {
+  "he": "כל יום בתאום בדוא\"ל",
+  "en": "Every day upon coordination via mail"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס מתבסס על הרצאות ועבודה עצמאית של התלמידים בהדרכה צמודה. הקורס מלמד שיטות מתקדמות בהנדסה גנטית של פרוקריוטים",
+  "en": "The course is based on lectures and practical and independent lab work of the students. The student learn advance methodologies in prokaryotic genetic engineering. "
+ },
+ "courseAims": {
+  "he": "להקנות לסטודנטים כלים לחשיבה בקרותית, עיצוב ניסויים, ניתוח תוצאות ונסיון מעשי בהנדסה גנטית ",
+  "en": "The course aims at providing the students with critical thinking, experimental design capabilities, data analysis and practical experience. "
+ },
+ "learningOutcomes": {
+  "he": "הסטודנטים יהיו מסוגלים לתכנן ולבצע ניסויים בעצמם ואף לנתח את התוצאות ולבנות מודל.",
+  "en": "The students should be able to design and execute complex experiments. Analyze the results and build a model. "
+ },
+ "courseContent": {
+  "he": "שיבוט גנים\nיצירה ובידוד מוטנטים \nאנליזה גנטית וביוכימית\nמניפולציה גנומית\n",
+  "en": "Gene cloning\r\nGeneration and isolation of mutants\r\nGenetic and biochemical analysis\r\nGenomic manipulations\r\n"
+ },
+ "attendanceRequirements": {
+  "he": "100",
+  "en": "100"
+ },
+ "teachingMethod": {
+  "he": "הרצאות, דיונים, הדרכה אישית צמודה ועבודה מעשית",
+  "en": "Lectures, discussions, and practical supervised lab work."
+ },
+ "requiredReading": {
+  "he": "חומר קריאה כהכנה למעבדה, חוברת מעבדה שתסופק לתלמידים ורשימת מאמרים שתעודכן על בסיס שנתי",
+  "en": "Pre-lab reading material, lab course manual that will be provided to the students and a list of research papers that will be updated on an annual basis. "
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "כחלק מהציון בקורס יצטרכו הסטודנטים להגיש בתחילת המעבדה עבודה מקדימה (תהווה 10% מהציון הסופי)ולעשות בוחן כניסה למעבדה (יהווה 10%).\n\nכיוון שהקורס מרוכז, חובת הנוכחות הינה 100% ולא ינתנו אישורים להעדרות  ",
+  "en": ""
+ },
+ "degreeName": {
+  "he": "קורס   תואר בוגר",
+  "en": "1st degree (Bachelor)"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": "0",
+ "oralExamPercentage": "0",
+ "presentationPercentage": "0",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "P",
+ "timesUpdated": "13",
+ "updateDate": "2025-04-02T13:03:45"
+}

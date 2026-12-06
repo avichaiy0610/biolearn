@@ -1,5 +1,5 @@
 import type { CoursePlan, PlanGroup } from "./types";
-import { L, soon, sessionsFromTopics } from "./helpers";
+import { L, sessionsFromTopics } from "./helpers";
 
 // TAU — the year-2/3 mandatory biology courses of the single-major program (yedion 2020/21 structure page),
 // mapped 2026-12-06 after Avichai found them missing (courses existed in the DB with no plan).
@@ -29,7 +29,7 @@ const BIOCHEM: PlanGroup[] = [
   { titleHe: "קביעת מבנה: קריסטלוגרפיה, cryo-EM ו-AlphaFold", items: [L("bi-protein-structure")()] },
   { titleHe: "קיפול חלבונים, שפרונים ופרוטאוסטזיס", items: [L("protein-folding")(), L("sh-oxidative-folding")()] },
   { titleHe: "פירוק חלבונים: יוביקוויטין, ליזוזום ועמילואידים", items: [L("ub-conjugation")(), L("ub-proteasome")(), L("ub-trafficking")(), L("sh-idps-condensates")()] },
-  { titleHe: "תכנון חלבונים", items: [soon("תכנון חלבונים (protein design)")] },
+  { titleHe: "תכנון חלבונים", items: [L("sh-protein-design")()] },
   { titleHe: "אנזימולוגיה: מנגנון, מיכאליס-מנטן, kcat ו-KM, מעכבים", items: [L("enzyme-principles")(), L("catalytic-mechanisms")(), L("enzyme-kinetics")()] },
   { titleHe: "אלוסטריה: המוגלובין ומיוגלובין, אפקט Bohr ו-BPG", items: [L("hemoglobin")(), L("allosteric-regulation")()] },
   { titleHe: "הולכת סיגנלים: סוגי רצפטורים, GPCR ורצפטורים אנזימטיים", items: [L("cell-signaling-principles")(), L("cell-gpcr")(), L("cell-rtk")()] },
@@ -51,8 +51,8 @@ const ZOOLOGY: PlanGroup[] = [
   { titleHe: "רכיכות", items: [L("sh-molluscs")()] },
   { titleHe: "סרטנים, פרוקי רגליים יבשתיים, עכבישניים וחרקים", items: [L("z-arthropods")()] },
   { titleHe: "קווצי עור ואיצטלנים", items: [L("sh-echinoderms")(), L("z-chordates")()] },
-  { titleHe: "דגים ודו-חיים", items: [soon("דגים ודו-חיים: תבנית גוף, מגוון והסתגלות"), L("z-integument")()] },
-  { titleHe: "זוחלים, עופות ויונקים", items: [soon("זוחלים, עופות ויונקים: תבנית גוף, מגוון והסתגלות")] },
+  { titleHe: "דגים ודו-חיים", items: [L("sh-fish-amphibians")(), L("z-integument")()] },
+  { titleHe: "זוחלים, עופות ויונקים", items: [L("sh-amniotes")()] },
   { titleHe: "שלד ותנועה; עצבים וחישה", items: [L("sh-skeleton")(), L("ph-skeletal-muscle")(), L("z-nervous-senses")()] },
   { titleHe: "רבייה ומחזורי חיים; תבנית גוף ומורכבות", items: [L("z-embryology")(), L("z-urogenital")()] },
   { titleHe: "מערכות הובלה, נשימה ועיכול", items: [L("sh-heart")(), L("z-respiration")(), L("z-digestive")()] },
@@ -64,7 +64,7 @@ const ZOOLOGY: PlanGroup[] = [
 // canonical content of the two parts; thermal physiology is raised because it is the lecturers' field.
 const PHYSIOLOGY: PlanGroup[] = [
   { titleHe: "עקרונות: הומאוסטזיס, משוב ומערכת אוטונומית", items: [L("sh-homeostasis-autonomic")()] },
-  { titleHe: "ויסות חום ומטבוליזם אנרגטי בבעלי חיים", items: [soon("ויסות חום ומאזן אנרגיה: אנדותרמים ואקטותרמים")] },
+  { titleHe: "ויסות חום ומטבוליזם אנרגטי בבעלי חיים", items: [L("sh-thermoregulation")()] },
   { titleHe: "תאי עצב ושריר", items: [L("ph-membrane-potential")(), L("ph-action-potential")(), L("ph-skeletal-muscle")()] },
   { titleHe: "מחזור הדם", items: [L("sh-heart")(), L("sh-vessels")()] },
   { titleHe: "נשימה וחילוף גזים", items: [L("sh-respiration")(), L("z-respiration")()] },
@@ -108,23 +108,23 @@ const MOLBIOTECH: PlanGroup[] = [
   { titleHe: "ניתוח אינטראקציה בין DNA לחלבון", items: [L("mol-transcription-methods")(), L("gx-genomic-tracks")()] },
   { titleHe: "\"אומיקס\"", items: [L("sh-genomics-data")(), L("gx-expression-data")(), L("bi-rnaseq")()] },
   { titleHe: "הנדסה גנטית: אורגניזמים ומודלים טרנסגניים, עריכה גנומית", items: [L("sh-transgenic-mice")(), L("gx-crispr-tools")()] },
-  { titleHe: "טיפול גנטי", items: [soon("ריפוי גנטי: וקטורים, עריכה בגוף וטיפולים מאושרים")] },
+  { titleHe: "טיפול גנטי", items: [L("sh-gene-therapy")()] },
 ];
 
 // ── 0455-1521 ביולוגיה מולקולרית של צמחים (פרופ' שאול ילובסקי, ד"ר ליאור טל) — the IMS page lists 26 lectures in order.
 // Grading: a 50-question multiple-choice exam.
 const PLANT: PlanGroup[] = [
   { titleHe: "דופן התא, ציטוקינזה וגדילת התא הצמחי", items: [L("pp-plant-cell")(), L("pp-cell-growth")()] },
-  { titleHe: "ביוגנזה של פלסטידות ואנדוסימביוזה", items: [L("cell-nuclear-mito-import")(), soon("פלסטידות: גנום, יבוא חלבונים ותקשורת גרעין-פלסטידה")] },
-  { titleHe: "ברסינוסטרואידים", items: [soon("ברסינוסטרואידים: ביוסינתזה והעברת אותות")] },
+  { titleHe: "ביוגנזה של פלסטידות ואנדוסימביוזה", items: [L("cell-nuclear-mito-import")(), L("sh-plastids")()] },
+  { titleHe: "ברסינוסטרואידים", items: [L("sh-plant-signals")("brassinosteroids"), L("sh-plant-signals")("br-signaling")] },
   { titleHe: "חישת אור: פיטוכרומים, קריפטוכרומים, פוטוטרופינים ו-UVR8", items: [L("pp-photoreceptors")()] },
-  { titleHe: "הורמונים פפטידיים בצמחים", items: [soon("הורמונים פפטידיים בצמחים: מבנה, קולטנים ותפקיד")] },
+  { titleHe: "הורמונים פפטידיים בצמחים", items: [L("sh-plant-signals")("peptide-hormones"), L("sh-plant-signals")("peptide-methods")] },
   { titleHe: "מהשבחה קלאסית להנדסה גנטית, גנומיקה ועריכה גנומית", items: [L("pp-research-tools")(), L("gx-crispr-tools")()] },
   { titleHe: "המריסטמה, עלים, פלוריגן, פריחה ותפרחות", items: [L("pp-development")(), L("pp-flowering")()] },
   { titleHe: "תגובות גרביטרופיות בשורש", items: [L("pp-tropisms")()] },
   { titleHe: "אוקסין: ביוסינתזה, הובלה וקליטה", items: [L("pp-auxin")()] },
   { titleHe: "ג'יברלין, ABA וציטוקינינים", items: [L("pp-cytokinin-gibberellin")(), L("pp-aba-ethylene")()] },
-  { titleHe: "סטריגולקטון ואתילן", items: [soon("סטריגולקטונים: ביוסינתזה, חישה ותפקיד חקלאי"), L("pp-aba-ethylene")()] },
+  { titleHe: "סטריגולקטון ואתילן", items: [L("sh-plant-signals")("strigolactones"), L("sh-plant-signals")("sl-signaling"), L("pp-aba-ethylene")()] },
   { titleHe: "מערכת החיסון בצמחים: עקה ביוטית, SAR וחומצה סליצילית, חלבוני עמידות והנדסה לעמידות", items: [L("pp-biotic-stress")()] },
 ];
 
@@ -135,7 +135,7 @@ const NEURO: PlanGroup[] = [
   { titleHe: "תאי מערכת העצבים: נוירונים ותאי גליה", items: [L("nb-cells")()] },
   { titleHe: "תקשורת בין נוירונים ורשתות", items: [L("nb-synapse")()] },
   { titleHe: "נוירוטרנסמיטורים: גלוטמט וגאבא, מונואמינים ואצטילכולין", items: [L("ph-synapse")()] },
-  { titleHe: "נוירופפטידים ואנדוקנבינואידים", items: [soon("נוירופפטידים ומערכת האנדוקנבינואידים")] },
+  { titleHe: "נוירופפטידים ואנדוקנבינואידים", items: [L("sh-neuromodulators")()] },
   { titleHe: "תכונות חשמליות: מוליכות, Nernst ועקומות זרם-מתח", items: [L("ph-membrane-potential")(), L("nb-channels")()] },
   { titleHe: "פוטנציאל פעולה ומודל הודג'קין-האקסלי", items: [L("ph-action-potential")(), L("sh-hodgkin-huxley")()] },
   { titleHe: "הסינפסה: מחזור הווזיקולה, מנגנון האיחוי ושיטות מדידה", items: [L("nb-synapse")(), L("cell-vesicle-transport")("secretion")] },
@@ -143,8 +143,8 @@ const NEURO: PlanGroup[] = [
   { titleHe: "פלסטיות קצרת-טווח וארוכת-טווח, LTP ולמידה", items: [L("nb-learning-memory")()] },
   { titleHe: "מתא לרשת: מערכת הראייה והרשתית", items: [L("sh-special-senses")()] },
   { titleHe: "התפתחות מערכת העצבים", items: [L("nb-development")(), L("sh-neural-patterning")()] },
-  { titleHe: "אינטרוספציה והקשר מוח-גוף", items: [L("nb-neuroimmune")(), soon("אינטרוספציה: איך המוח חש את הגוף")] },
-  { titleHe: "מחלות מערכת העצבים: ניווניות ופסיכיאטריות", items: [L("nb-neurodegeneration")(), soon("הפרעות פסיכיאטריות: מנגנונים ביולוגיים")] },
+  { titleHe: "אינטרוספציה והקשר מוח-גוף", items: [L("nb-neuroimmune")(), L("sh-interoception")()] },
+  { titleHe: "מחלות מערכת העצבים: ניווניות ופסיכיאטריות", items: [L("nb-neurodegeneration")(), L("sh-psychiatric")()] },
 ];
 
 export const tauBiochemistryPlan = plan("tau-biochemistry", BIOCHEM, {
@@ -195,7 +195,7 @@ const NEURO_TUT: PlanGroup[] = [
   { titleHe: "מחזור וזיקולות סינפטיות והחלבונים הסינפטיים", items: [L("nb-synapse")(), L("cell-vesicle-transport")("secretion")] },
   { titleHe: "אינטגרציה", items: [L("nb-synapse")()] },
   { titleHe: "פלסטיות", items: [L("nb-learning-memory")()] },
-  { titleHe: "נוירופפטידים ואנדוקנבינואידים: מסרים מודולטוריים", items: [soon("נוירופפטידים ומערכת האנדוקנבינואידים")] },
+  { titleHe: "נוירופפטידים ואנדוקנבינואידים: מסרים מודולטוריים", items: [L("sh-neuromodulators")()] },
   { titleHe: "שאלות וחזרה", items: [L("nb-synapse")(), L("ph-action-potential")()] },
 ];
 

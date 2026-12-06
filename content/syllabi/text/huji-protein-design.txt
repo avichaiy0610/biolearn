@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 92623 · year 2026 =====
+{
+ "courseCode": "92623",
+ "year": 2026,
+ "courseName": {
+  "he": "תכנון ואבולוציה של חלבונים",
+  "en": "protein design and evolution"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": "",
+ "degreeLevel": "1",
+ "creditPoints": "3",
+ "academicYear": "0",
+ "semester": "2",
+ "department": {
+  "he": "ביוכימיה מבנית ומולקולרית",
+  "en": "Structural & Molecular Biochemistry"
+ },
+ "facultyCode": "2",
+ "campusName": {
+  "he": "קרית א\"י ספרא",
+  "en": "E. Safra"
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "ד\"ר יוליה שיפמן",
+  "en": "Dr. Julia Shifman"
+ },
+ "coordinatorEmail": "[email] ",
+ "teachers": {
+  "he": "פרופ יוליה שיפמן",
+  "en": "Prof. Julia Shifman"
+ },
+ "officeHours": {
+  "he": "בתאום מראש, בנין סילברמן חדר 1-525",
+  "en": "By appointment, Silberman building, Room 1-525"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "בקורס זה נסקור נושאים בתחום של תכנון חלבונים ברמה החישובית והניסויית ובתחום האבולוציה המכוונת של חלבונים. קורס זה מופנה לתלמידי מוסמך ודוקטוראט בביולוגיה, כימיה וביו-הנדסה והוא פתוח גם לסטודנטים בשנה ג' לתואר ראשון.",
+  "en": "In this course, we will survey topics in experimental and computational protein design and directed protein evolution. This course is directed to Ph. D. and M. Sc. students in Biology, Chemistry, and Bioengineering and is also open to 3d year undergraduate students. "
+ },
+ "courseAims": {
+  "he": "לבחון גישות שונות לתכנון חלבונים, תוך הצגת ציוני דרך בתחום.",
+  "en": "Exploring different approaches to protein design, introducing landmarks in this field. Familiarizing with the modern scientific literature on the subject. Prepare to analyze and present a paper on the selected subject in protein design and evolution. "
+ },
+ "learningOutcomes": {
+  "he": "לנתח ולהעריך באופן ביקורתי מאמרים והתקדמות בתחום",
+  "en": "Critically analyze and evaluate papers and progress in this field"
+ },
+ "courseContent": {
+  "he": "מבוא ותכנון חלבונים הליקליים, תכנון חלבוני beta sheet, תכנון באמצעות שיטות קומבינטוריות, תכנון חלבונים פונקציונליים, תכנון באמצעות שיטות חישוביות.",
+  "en": "Introduction and design of helical proteins, Design of beta sheet proteins, design using combinatorial methods, Design of functional proteins, Computational Design Methods"
+ },
+ "attendanceRequirements": {
+  "he": " התלמידים חייבים להשתתף לפחות 75% מההרצאות",
+  "en": "students have to attend at least 75% of lectures"
+ },
+ "teachingMethod": {
+  "he": "הרצאה וסמינר",
+  "en": "Lecture and Seminar"
+ },
+ "requiredReading": {
+  "he": "מאמרים נבחרים",
+  "en": "Selected papers"
+ },
+ "additionalReading": {
+  "he": "אין",
+  "en": "None"
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "None"
+ },
+ "degreeName": {
+  "he": "קורס   תואר מוסמך",
+  "en": "2nd degree (Master)"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": "0",
+ "oralExamPercentage": "50",
+ "presentationPercentage": "50",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "",
+ "timesUpdated": "17",
+ "updateDate": "2026-04-12T17:01:29"
+}

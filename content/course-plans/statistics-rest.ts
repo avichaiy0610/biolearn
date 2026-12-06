@@ -1,5 +1,5 @@
 import type { CoursePlan, PlanGroup } from "./types";
-import { L, soon, sessionsFromTopics } from "./helpers";
+import { L, sessionsFromTopics } from "./helpers";
 
 // The statistics courses of the other universities' mandatory biology lists, created 2026-12-06
 // (scripts/courses-phase-a-2026-12.ts). They reuse the Technion biostatistics units (134154).
@@ -29,9 +29,9 @@ const CORR = { titleHe: "מתאם ורגרסיה ליניארית", items: [L("b
 
 const HUJI: PlanGroup[] = [
   DESCRIBE, PROB, RV,
-  { titleHe: "התפלגות גיאומטרית ואחידה", items: [soon("התפלגות גיאומטרית והתפלגות אחידה")] },
+  { titleHe: "התפלגות גיאומטרית ואחידה", items: [L("sh-stats-more")("geometric"), L("sh-stats-more")("uniform")] },
   NORMAL, CI, TESTS,
-  { titleHe: "רגרסיה ליניארית, רגרסיה log-log ומתאם", items: [L("bs-regression")(), soon("רגרסיה בסקלה לוגריתמית (log-log): חוקי חזקה בביולוגיה"), L("bs-correlation")()] },
+  { titleHe: "רגרסיה ליניארית, רגרסיה log-log ומתאם", items: [L("bs-regression")(), L("sh-stats-more")("log-transform"), L("sh-stats-more")("loglog"), L("sh-stats-more")("power-laws"), L("bs-correlation")()] },
 ];
 const INTRO: PlanGroup[] = [DESCRIBE, PROB, RV, NORMAL, CI, TESTS, CAT, CORR];
 const PROBABILITY: PlanGroup[] = [PROB, RV, NORMAL];

@@ -1,0 +1,130 @@
+===== HUJI syllabus API · course 88805 · year 2027 =====
+{
+ "courseCode": "88805",
+ "year": 2027,
+ "courseName": {
+  "he": "הביולוגיה של רנ\"א לא- מקודד",
+  "en": "Biology of non-coding RNAs"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "גנטיקה",
+  "en": "Genetics"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ יהוא מורן\nפרופ יהודה צפתי\nפרופ רות שפרלינג\nד\"ר דפנה נחמני",
+  "en": "Prof. Yehu Moran\nProf. Yehuda Tzfati\nProf. Ruth Sperling\nDr. Daphna Nachmani"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "הדוגמה המרכזית ההיסטורית של הביולוגיה, הקובעת כי \"DNA יוצר RNA היוצר חלבון\", היוותה אבן פינה במחקרים של בקרה ותפקוד ברמה המולקולרית והתאית. פריצות דרך מדעיות במהלך העשור האחרון קוראות תיגר על השקפה פשטנית זו, וחושפות מנגנונים נוספים של בקרת ביטוי גנים, הכרוכים באינטראקציות לא מקובלות והפוכות בין RNA, DNA כרומטין וחלבונים. בנוסף לתפקידי בקרה, נמצא כי למולקולות RNA תפקידים אנזימטיים ומבניים שונים. התגלו סוגים חדשים של מולקולות RNA, כגון:  miRNAs, siRNAs, piRNAs , lncRNAs RNA בטלומראזות, בספלייסוזום וכו'. קורס זה בוחן את מולקולות ה-RNA הבילתי מקודדות ואת תפקידיהן הביולוגיים מנקודות מבט מבנית, מולקולרית, אבולוציונית, גנומית וכמותית.",
+  "en": "The historical central dogma of molecular biology, stating that “DNA makes RNA makes protein”, has been the cornerstone for studies of cellular and molecular regulation and function. Scientific breakthroughs during the last decade challenge this simplistic view and reveal additional mechanisms of gene expression regulation involving many non-canonical and inverse interactions between RNA and RNA, DNA, chromatin, and proteins. In addition to regulatory roles, RNA molecules have been shown to play diverse structural and enzymatic functions. Many new types of RNA molecules were discovered, which are essential for these non-canonical regulatory, structural and enzymatic functions. These include small RNAs (miRNAs, siRNAs, piRNAs, circRNA and many more), long non-coding RNAs (lncRNAs), telomerase RNA, spliceosomal RNAs, ribosomal RNAs and many others. The course examines these non-coding RNAs and their biological roles from structural, molecular, evolutionary, genomic and quantitative perspectives."
+ },
+ "courseAims": {
+  "he": "הסטודנטים ירכשו ידע מעודכן על הביולוגיה של RNA, ויכירו סוגים שונים של RNA בלתי מקודד, מבניהם ותפקידיהם. מעבר לכך, הסטודנטים ילמדו על מחקרים עדכניים בתחום ה-RNA הלא מקודד ויציגו תוכנית מחקר בפני הכיתה",
+  "en": "Students will acquire up-to-date knowledge of RNA biology, and will become familiar with different types of non-coding RNA, their structures, and their functions. Furthermore, students will learn about current research in the field of non-coding RNA and present a research plan to the class."
+ },
+ "learningOutcomes": {
+  "he": "1. לתאר סוגים שונים של RNA בילתי מקודד ושיטות המשמשות לחקר מולקולות אלה.\r\n\r\n2. לקרוא ולהעריך באופן ביקורתי ספרות מדעית בתחום.\r\n\r\n3. לזהות שאלה ביולוגית חשובה בתחום של רנ׳׳א לא מקודד, לתכנן אסטרטגיית מחקר שמטרתה לענות על שאלה זו.",
+  "en": "1. Describe various types of non-coding RNAs and methods used for the study of these RNAs. \r\n\r\n2. Critically read and evaluate scientific publications in the field.\r\n\r\n3. Identify an important biological question in the field of non-coding RNAs, design a research strategy to address this question."
+ },
+ "courseContent": {
+  "he": "Introduction to ncRNA\r\nRNA structure \r\nribonucleoprtein complexes\r\ntelomerase\t\r\nRNAi\t\t\t\t\r\nmiRNA \t\t\t\r\npiRNA\r\nbacterial regulatory RNA\t\r\nSplicing\t\t\t\r\nAlternative splicing\r\nRNA mosifications\r\nRNA editing\r\nlncRNAs\r\nThe RNA world\r\nCritical reading of scientific papers \r\nWriting and presenting a research proposal",
+  "en": "Introduction to ncRNA\r\nRNA structure \r\nribonucleoprtein complexes\r\ntelomerase\t\r\nRNAi\t\t\t\t\r\nmiRNA \t\t\t\r\npiRNA\r\nbacterial regulatory RNA\t\r\nSplicing\t\t\t\r\nAlternative splicing\r\nRNA mosifications\r\nRNA editing\r\nlncRNAs\r\nThe RNA world\r\nCritical reading of scientific papers \r\nWriting and presenting a research proposal"
+ },
+ "attendanceRequirements": {
+  "he": "80% בכל הקורס. בפרט 100% נוכחות חובה בסמינרים של הסטודנטים",
+  "en": "80% throughout the course. In particular, 100% attendance is mandatory in student seminars."
+ },
+ "teachingMethod": {
+  "he": "פרונטאלית",
+  "en": "in class"
+ },
+ "requiredReading": {
+  "he": "יינתן במהלך קורס",
+  "en": "Will be given during the course."
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "השתתפות ומעורבות בשיעור חשובה ותהווה חלק מהציון הסופי",
+  "en": "Participation and involvement in class is important and will form part of the additional grade."
+ },
+ "degreeName": {
+  "he": "תואר שני",
+  "en": "Second degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "30",
+   "name": {
+    "he": "הרצאה",
+    "en": "Lecture"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 100,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-09-19T20:56:04"
+}

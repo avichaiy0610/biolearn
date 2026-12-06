@@ -1,0 +1,130 @@
+===== HUJI syllabus API · course 72625 · year 2027 =====
+{
+ "courseCode": "72625",
+ "year": 2027,
+ "courseName": {
+  "he": "מנגנונים עצביים בהתנהגות של בעלי חיים",
+  "en": "NEURAL MECHANISMS OF ANIMAL BEHAVIOUR"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "4",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ אהוד זהרי\nפרופ מיכאל לונדון\nפרופ מרשל דבור\nמר שחר בן-נון",
+  "en": "Prof. Ehud Zohary\nProf. Mickey London\nProf. Marshall Devor\nMr. Shahar Ben-Noun"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס מלמד על היסודות העצביים של התחושה וההתנהגות תוך ניתוח של מערכות טבעיות המראות רמה גבוהה של אדפטציה. דוגמאות:  סונאר לנווט וזהוי טרף בעטלפים,  יצוג מיקום טרף על בסיס מידע ראייתי ושמיעתי בתנשמות, תפיסת תנועה בזבובים ובקופים, הבסיס העצבי להתמצאות מרחבית אצל מכרסמים, ושירת ציפורים.  נדון בתכונות הפיזיקליות של הגירוי התחושתי, קליטתו באברי חוש, עיבוד מרכזי ומיצוע של מידע רלוונטי מבחינה התנהגותית, קבלת החלטות ופקודות, יצירת תבניות ירי עצביות המעצבות את ההתנהגות, ולמידה.",
+  "en": "The goal of this course is portray the link between animal behavior and the neural mechanisms underlying it. We focus on natural behavior (such as localization of prey based on sound) analyzing the nature of the physical stimulus, its sensation, and the neural code representing its perception, and decision making leading to action."
+ },
+ "courseAims": {
+  "he": "הכרת מספר דוגמאות קלאסיות במטרה להבין את הבסיס העצבי של התנהגויות ספציפיות בבעלי חיים.",
+  "en": "Understanding various sensory and motor systems, and the neural codes responsible for perception and action."
+ },
+ "learningOutcomes": {
+  "he": "לתת דוגמאות ולהסביר את הקוד העצבי במספר מערכות מח הקשורות להתנהגות ספציפית של בעל החיים",
+  "en": "Give a few examples and explain the neural coding in  the brain responsible for a specific behavior."
+ },
+ "courseContent": {
+  "he": "אתולוגיה קלסית ונוירואתולוגיה, מרפלקסים  ל-  CPGs, תזונה בזבוב, רשתות מוטוריות בחולייתנים – מח השדרה, העולם הנשמע - העטלפים (התנהגות), העולם הנשמע - העטלפים (עיבוד מידע במוח), העולם הנשמע - שירת ציפורים, העולם הנשמע - שירת ציפורים (עיבוד מידע במוח), העולם הכימי – חוש הריח, העולם החשמלי של  דגים  - דגי חשמל חלשים, מיקום ומפות רב-תחושתיות בחולייתנים, תאום סנסורי מוטורי, ערות והכרה, מערכת הראיה:  עיבוד מידע ברשתית  ובLGN, מערכת הראיה: עיבוד מידע בקורטקס הראייתי 1V, מערכת הראיה: מנגנונים לעיבוד תנועה, פלסטיות של קליפת המח בעבוד מידע ראייתי, עקרונות קידוד עצבי בקורטקס הסומטו-סנסורי, פלסטיות במערכת הסומטו-סנסורית, עקרונות קידוד עצבי בקורטקס המוטורי, העולם הנשמע - מיקום טרף ע\"י התנשמת, קידוד עצבי של מיקום טרף במח התנשמת, הבסיס העצבי להתמצאות במרחב (היפוקמפוס),  יסודות תאיים של למידה וזיכרון, עקרונות יסוד בחישוביות עצבית, רשתות עצביות",
+  "en": "Classical ethology and neuroethology, Reflexes and  central pattern generators; Motor systems in vertebrates; Echolocation in bats; Bird song and its neural basis; Pheromones and olfactory systems; The visual system. motion  perception and its underlying neural basis.\r\nMotor functions; sound localization in barm owls; Cognitive maps and their neural basis."
+ },
+ "attendanceRequirements": {
+  "he": "80",
+  "en": "80"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "1)  Carew, T.J.  (2000) Behavioral Neurobiology,  Sinauer, Sunderland Mass\r\n2)\tCamhi, J. (1984)  Neuroethology, Sinauer, Sunderland Mass.\r\nשני הספרים נמצאים בספרית הרמן בגבעת רם.\r\n3)\tמאמרים מצולמים נמצאים בספרית הרמן שבגבעת רם ורובם כ- pdf  באתר הקורס.",
+  "en": "Behavioral Neurobiology,  Sinauer, Sunderland Mass\r\n2)\tCamhi, J. (1984)  Neuroethology, Sinauer, Sunderland Mass.\r\nשני הספרים נמצאים בספרית הרמן בגבעת רם.\r\n3)\tמאמרים מצולמים נמצאים בספרית הרמן שבגבעת רם ורובם כ- pdf  באתר הקורס."
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "",
+  "en": ""
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "10",
+   "name": {
+    "he": "מבחן בכתב",
+    "en": "Written Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 100,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-10-06T11:22:27"
+}

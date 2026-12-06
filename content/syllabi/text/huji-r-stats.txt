@@ -1,0 +1,160 @@
+===== HUJI syllabus API · course 88895 · year 2027 =====
+{
+ "courseCode": "88895",
+ "year": 2027,
+ "courseName": {
+  "he": "סטטיסטיקה מעשית באמצעות R",
+  "en": "Practical statistics using R"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "4",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "גנטיקה",
+  "en": "Genetics"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": "פרופסור שגיב שיפמן",
+  "en": "פרופסור Sagiv Shifman"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ שגיב שיפמן\nמר אלעד דביר",
+  "en": "Prof. Sagiv Shifman\nMr. Elad Dvir"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "הקורס עוסק בבעיות חישוביות וסטטיסטיות בגנטיקה ופתרונן במחשב.",
+  "en": "The course deals with solving computational and statistical genetic problems"
+ },
+ "courseAims": {
+  "he": "בקורס תלמדו כיצד להשתמש ב-R כדי לנתח ולהציג נתונים ביולוגיים ולענות על שאלות מחקר. נתחיל מהיסודות של העבודה ב-R, ובהמשך תלמדו לארגן נתונים, להציג אותם באופן גרפי, לבחור שיטת ניתוח המתאימה למבנה הניסוי ולסוג הנתונים, ולהבין את התוצאות ואת מידת אי-הוודאות שלהן.\r\n\r\nלא נסתפק בהרצת פקודות. תלמדו לבחון את ההנחות שעליהן מבוסס הניתוח, לזהות טעויות נפוצות, לפרש את המשמעות הביולוגית של התוצאות ולהסביר את מגבלותיהן. כמו כן, תלמדו להשתמש בכלי בינה מלאכותית באופן ביקורתי: לבדוק את הקוד וההסברים שהם מציעים ולא להסתמך עליהם ללא בחינה.\r\n\r\nהמיומנויות שתרכשו בקורס יסייעו לכם לתכנן ניסויים, לנתח את הנתונים שלכם, להעריך באופן ביקורתי תוצאות המתפרסמות במאמרים ולהציג מסקנות המבוססות על הנתונים.",
+  "en": "In this course, you will learn how to use R to analyse and present biological data and answer research questions. We will begin with the basics of working in R. You will then learn how to organise data, present them graphically, select an analysis appropriate for the experimental design and type of data, and understand the results and their uncertainty.\r\n\r\nThe course will not focus only on running commands. You will learn how to examine the assumptions underlying an analysis, identify common errors, interpret the biological meaning of the results, and explain their limitations. You will also learn how to use artificial intelligence tools critically by checking the code and explanations they provide rather than accepting them without evaluation.\r\n\r\nThe skills developed in this course will help you design experiments, analyse your own data, critically evaluate results reported in scientific papers, and present conclusions supported by data."
+ },
+ "learningOutcomes": {
+  "he": "בעקבות הקורס תוכלו:\r\n\r\n* לייבא נתונים ל-R, לבדוק את מבנה הנתונים, לזהות ערכים חסרים או חריגים, ולארגן את הנתונים לקראת ניתוח.\r\n* להפיק סיכומים מספריים ותרשימים המתאימים לסוג הנתונים ולשאלת המחקר.\r\n* להגדיר את שאלת המחקר, המשתנים ויחידת הניתוח, ולזהות האם התצפיות בלתי תלויות, מזווגות או חוזרות.\r\n* לנסח השערה סטטיסטית ולבחור שיטת ניתוח המתאימה לשאלה, למבנה הניסוי ולסוג הנתונים.\r\n* לבצע ב-R מבחנים סטטיסטיים ומודלים, ולהסביר מדוע השיטה שנבחרה מתאימה לנתונים.\r\n* להשתמש בסימולציות כדי לבחון התפלגויות, שיעור תוצאות חיוביות שגויות, עוצמה סטטיסטית והשפעה של גודל המדגם.\r\n* לבדוק את הנחות הניתוח באמצעות תרשימים ומדדים מתאימים, לזהות הפרות של ההנחות ולבחון ניתוח חלופי בעת הצורך.\r\n* לפרש את גודל האפקט, מידת אי-הוודאות, ערך ה-p ותוצאות של בדיקות מרובות, ולנסח מסקנה ביולוגית המתאימה לממצאים.\r\n* לנתח נתוני ביטוי גנים, לזהות דפוסי ביטוי ולהתמודד עם ריבוי בדיקות והשוואות.\r\n* לבדוק ולתקן קוד ב-R, לרבות קוד שהופק באמצעות כלי בינה מלאכותית, ולהסביר כיצד וידאתם שהקוד והתוצאות נכונים.\r\n* להציג ניתוח מלא הכולל את שאלת המחקר, הנתונים, הקוד, התוצאות, המסקנות והמגבלות באופן ברור ושקוף.",
+  "en": "After completing the course, you will be able to:\r\n\r\n* Import data into R, examine their structure, identify missing or unusual values, and organise the data for analysis.\r\n* Produce numerical summaries and graphical displays appropriate for the type of data and research question.\r\n* Define the research question, variables and unit of analysis, and determine whether observations are independent, paired or repeated.\r\n* Formulate a statistical hypothesis and select an analysis appropriate for the question, experimental design and type of data.\r\n* Perform statistical tests and models in R and explain why the selected method is appropriate for the data.\r\n* Use simulations to examine distributions, false-positive rates, statistical power and the effects of sample size.\r\n* Evaluate the assumptions of an analysis using appropriate plots and measures, identify violations and apply an alternative analysis when necessary.\r\n* Interpret effect sizes, uncertainty, p-values and the results of multiple testing, and formulate a biological conclusion supported by the findings.\r\n* Analyse gene-expression data, identify expression patterns and account for multiple tests and comparisons.\r\n* Examine and correct R code, including code generated by artificial intelligence tools, and explain how you verified the code and results.\r\n* Present a complete analysis, including the research question, data, code, results, conclusions and limitations, in a clear and transparent manner."
+ },
+ "courseContent": {
+  "he": "מבוא ל-R: קריאה, מניפולציה, כתיבה, ויצירת גרפים\r\nמבחנים פרמטריים וא-פרמטריים\r\nמודלים ליניאריים\r\nאומדן של שכיחויות גנוטיפים והפלוטיפים\r\nפתרונות למבחנים מרובים\r\nפרמוטציות וסימולציות\r\nאנליזה של ביטוי גנים, כולל באמצעות ריצוף רחב היקף\r\nקיבוץ וסיווג\r\nרשתות של גנים על סמך ביטוי משותף",
+  "en": "Introduction to R: reading, manipulation, writing and plotting\r\nParametric and non-parametric tests\r\nLinear models\r\nEstimation of genotype and haplotype frequencies\r\nMultiple testing solutions\r\nPermutations and simulations\r\nGene expression analysis including high-throughput sequencing\r\nClustering\r\nCo-expression gene networks"
+ },
+ "attendanceRequirements": {
+  "he": "80",
+  "en": "80"
+ },
+ "teachingMethod": {
+  "he": "הקורס משלב הרצאות, הדגמות חיות ותרגול מעשי בשפת R. העקרונות הסטטיסטיים נלמדים באמצעות סימולציות וניתוח של נתונים ביולוגיים. במהלך התרגולים הסטודנטים עובדים באופן עצמאי ובקבוצות, בוחרים שיטות ניתוח מתאימות, כותבים ובוחנים קוד ב-R, מפרשים את התוצאות ודנים בהנחות ובמגבלות של הניתוח. בחלק מהפעילויות ניתן להשתמש בכלי בינה מלאכותית, אך הסטודנטים נדרשים לבדוק ולהסביר את כל העבודה המוגשת. פעילויות נבחרות יבוצעו ללא שימוש בבינה מלאכותית, כדי להעריך את ההבנה העצמאית של הסטודנטים.",
+  "en": "The course combines lectures, live demonstrations and hands-on work in R. Statistical concepts are introduced through simulations and the analysis of biological datasets. During tutorials, students work individually and in groups to select appropriate methods, write and evaluate R code, interpret results and discuss the assumptions and limitations of their analyses. AI tools may be used in designated activities, but students are required to verify and explain all submitted work. Selected activities are completed without AI to assess independent understanding."
+ },
+ "requiredReading": {
+  "he": "מפורסם באתר הקורס",
+  "en": "Published in the course website"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "None"
+ },
+ "degreeName": {
+  "he": "תואר שני",
+  "en": "Second degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "20",
+   "name": {
+    "he": "עבודה מסכמת",
+    "en": "Final Essay"
+   },
+   "groupUniqueName": "final_essay",
+   "groupName": {
+    "he": "עבודת סיכום",
+    "en": "Final Essay"
+   },
+   "weight": 50,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 40,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "51",
+   "name": {
+    "he": "מבדקים עצמיים",
+    "en": "Self-tests"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 10,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-08-20T16:39:01"
+}

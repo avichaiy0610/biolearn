@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 72920 · year 2027 =====
+{
+ "courseCode": "72920",
+ "year": 2027,
+ "courseName": {
+  "he": "ביוסטטיסטיקה מתקדמת",
+  "en": "Advanced Biostatistics"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ לירן כרמל\nגב תהילה אטלן",
+  "en": "Prof. Liran Carmel\nMs. Tehila Atlan"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "קורס המפתח עקרונות סטטיסטיים, ומלמד שיטות השימושיות למחקר הביולוגי.",
+  "en": "The course teaches  statistical techniques that are relevant to the biological research."
+ },
+ "courseAims": {
+  "he": "הקניית כלי מחקר  סטטיסטי לתלמידי ביולוגיה. הקורס יתמקד בצורות אנליזה הנדרשות פעמים רבות במהלך ביצוע מחקר ביולוגי.",
+  "en": "Providing students with statistical techniques that are highly useful in Biological research."
+ },
+ "learningOutcomes": {
+  "he": "להשתמש באנליזות סטטיסטיות לצורך מחקרם בצורה מושכלת ומתאימה.",
+  "en": "Apply the appropriate statistical analyses required in their particular research."
+ },
+ "courseContent": {
+  "he": "1. אומדנים סטטיסטיים: אומדן נקודתי, תכונות של אומדנים, אומדנים בסיסיים, אומדני נראות מירבית, שיטת המומנטים.\n2. שיטת bootstrapping.\n3. מבחן ANOVA, ומבחני המשך (post-hoc).\n4. מבחנים על מידע מדורג (ranked): U-test, Wilcoxon text ומבחנים דומים.\n5. סטטיסטיקה של השוואות מרובות: בונפרוני, FDR.\n6. מבחני פרמוטציה.\n7. דחיסת מימדיות של נתונים: PCA, t-SNE.\n8. קלאסיפיקציה ורגרסיה לוגיסטית.\nנושאים נוספים אם יתיר הזמן: רגרסיה מרובת משתנים, ניתוח של contingency tables: מבחן היפרגאומטרי, Fischer exact test, מודל מרקוב ושימושיו.",
+  "en": "1. Estimators: point estimators, properties of estimators, basic estimators, maximum-likelihood estiamtors, the method of moments.\r\n2. Bootstrapping.\r\n3. ANOVA test, post-hoc tests.\r\n4. Ranked statistics: U-test, Wilcoxon test and related tests.\r\n5. Multiple comparisons: Bonferroni, FDR\r\n6. Permutation tests.\r\n7. Dimensionality reduction: PCA, t-SNE.\r\n8. Classification and logistic regression.\r\nMore topics if time permits: multiple linear regression, Analysis of contingency tables: hypergeometric test, Fischer exact test, Markov models and its applications in Biology."
+ },
+ "attendanceRequirements": {
+  "he": "100",
+  "en": "100"
+ },
+ "teachingMethod": {
+  "he": null,
+  "en": null
+ },
+ "requiredReading": {
+  "he": "אין",
+  "en": "None"
+ },
+ "additionalReading": {
+  "he": null,
+  "en": null
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "התרגילים מהווים 20% מגן",
+  "en": "Written assignments comprise 20% of final grade, only if lead to an increase in the grade"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "10",
+   "name": {
+    "he": "מבחן בכתב",
+    "en": "Written Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2025-10-20T14:25:59"
+}

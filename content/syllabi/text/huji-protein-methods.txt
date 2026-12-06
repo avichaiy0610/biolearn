@@ -1,0 +1,190 @@
+===== HUJI syllabus API · course 94674 · year 2027 =====
+{
+ "courseCode": "94674",
+ "year": 2027,
+ "courseName": {
+  "he": "שיטות נבחרות בגנטיקה ובביוכימיה של חלבונים",
+  "en": "Selected Methods in Genetics and Protein Biochemistry"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "2",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "מדעים ביו-רפואיים",
+  "en": "Bio-Medical Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "עין כרם",
+  "en": "Ein Kerem"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": "פרופסור עופר גרליץ",
+  "en": "פרופסור Offer Gerlitz"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ עופר גרליץ\nפרופ ראובן וינר\nגב טלי-אסתר- לוי\nגב תהילה גרשון\nאסמהאן אבו סנינה\nיסמין ריבקין",
+  "en": "Prof. Offer Gerlitz\nProf. Reuven Wiener\nMs. Tali Levy\nMs. Tehila Gershon\nAsmahan Abusnieneh\nYasmin Rivkin"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "קורס מעבדה בסיסי הכולל 4 שיעורים  פרונטלים (כפולים) ו-7 מפגשים במעבדה בני 3 שעות. עבודה בזוגות. הגשת דו\"חות מודפסים בזוגות, עד כשבועיים מתאריך ביצוע המעבדה. לעיתים חלקים בדו\"ח המעבדה מתבססים גם על תרגילים וחומר תאורטי המתפרסמים באתר הקורס.",
+  "en": "A basic laboratory course that includes 4 frontal (double) lessons and 7 3-hour laboratory sessions. Work in pairs. Submit printed reports in pairs, up to two weeks from the date of the laboratory. Sometimes parts of the laboratory report are also based on exercises and theoretical material published on the course website."
+ },
+ "courseAims": {
+  "he": "קורס מעבדה ראשוני להכרת שיטות נבחרות בגנטיקה ובביוכימיה של חלבונים",
+  "en": "An introductory laboratory course to introduce selected methods in protein genetics and biochemistry."
+ },
+ "learningOutcomes": {
+  "he": "להתנסות בעבודה עם שיטות   מעבדה בסיסיות",
+  "en": "Experience working with basic laboratory methods"
+ },
+ "courseContent": {
+  "he": "הסתכלות ברקמות וסוגי תאים שונים \r\nמעבדה בציטוגנטיקה\r\nהפרדת חלבונים ע\"פ מטען\r\nהפרדת ופעילות חלבונים\r\nגנטיקה זבובים – דרוזופילה\r\nהכרת מערכת גידול תאים בתרבית\r\nמעבדת זיהוי קב' דם",
+  "en": "Looking at different tissues and cell types\r\nCytogenetics Laboratory\r\nSeparation of proteins by charge\r\nSeparation and activity of proteins\r\nFly genetics - Drosophila\r\nUnderstanding the cell culture system\r\nBlood cell identification laboratory"
+ },
+ "attendanceRequirements": {
+  "he": "100",
+  "en": "100"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "החומר התאורטי נמצא באתר",
+  "en": "The theoretical material is available on the website."
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "הציון יקבע באופן הבא:\r\nדוחות מעבדה(יוגשו במודל) 50%\r\nבחנים  20%\r\nהערכת מדריך על עבודה מעשית 20%\r\nהכנה של תרשים זרימה למעבדה 10%\r\nנוכחות חובה",
+  "en": "The grade will be determined as follows:\r\nReports 50%\r\nExams 20%\r\nInstructor evaluation 20%\r\nLab preparation (flow chart) 10%\r\nAttendance required"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 10,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "53",
+   "name": {
+    "he": "דוחות",
+    "en": "Reports"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 50,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "89",
+   "name": {
+    "he": "בחני אמצע",
+    "en": "Quizzes"
+   },
+   "groupUniqueName": "mid_terms",
+   "groupName": {
+    "he": "מבחני/בחני אמצע",
+    "en": "Mid-Terms"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "78",
+   "name": {
+    "he": "ע\"י המדריכ/ה",
+    "en": "by Tutor"
+   },
+   "groupUniqueName": "personal_assessment",
+   "groupName": {
+    "he": "הערכה אישית",
+    "en": "Personal Assessment"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "90",
+   "name": {
+    "he": "נוכחות",
+    "en": "Attendance"
+   },
+   "groupUniqueName": "attendance",
+   "groupName": {
+    "he": "נוכחות",
+    "en": "Attendance"
+   },
+   "weight": 0,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-10-26T14:22:32"
+}

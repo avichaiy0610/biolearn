@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 72756 · year 2026 =====
+{
+ "courseCode": "72756",
+ "year": 2026,
+ "courseName": {
+  "he": "שעונים ביולוגיים",
+  "en": "Biological Clocks"
+ },
+ "periodName": {
+  "he": null,
+  "en": null
+ },
+ "ectsCredits": "2",
+ "degreeLevel": "0",
+ "creditPoints": "2",
+ "academicYear": "0",
+ "semester": "2",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": "2",
+ "campusName": {
+  "he": "",
+  "en": ""
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "ד\"ר רהל גרין",
+  "en": "Prof. Rachel Green"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "",
+  "en": ""
+ },
+ "officeHours": {
+  "he": "בתאום מראש",
+  "en": "By appointment"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "בקורס זה נכיר מגוון רחב של תופעות ביולוגיות הנקבעות ע\"י שעונים ביולוגיים שונים, ונתוודע אל המערכות הביולוגיות המשמשות למחקר בתחום.",
+  "en": "This course introduces a wide range of biological phenomena determined or affected by biological clocks and the related research systems and methodologies."
+ },
+ "courseAims": {
+  "he": "להכיר מגוון רחב של תופעות ביולוגיות הנקבעות ע\"י שעונים ביולוגיים שונים, ולהתוודע אל המערכות הביולוגיות המשמשות למחקר בתחום.",
+  "en": "Getting familiar with a wide range of biological phenomena determined or affected by biological clocks and the related research systems and methodologies."
+ },
+ "learningOutcomes": {
+  "he": "להבין מונחים נפוצים בכרונוביולוגיה ולהכיר את  המערכות הניסוייות. התלמידים יוכלו לקרוא ולהבין מאמרים בעיתונות מדעית, לסכם ולהציג את עיקרי המאמר.",
+  "en": "understand common terms in chronobiology and be familiar with most experimental systems. Read primary scientific literature and summarise it concisely"
+ },
+ "courseContent": {
+  "he": "1.  אקולוגיה התנהגותית ואבולוציה של שמירת זמן\n2. ביולוגיה מולקולרית של השעון 1\n3. ביולוגיה מולקולרית של השעון 2\n4. cyanobacteria ופטריות השעון של היום ב\n5. השעון של היום בצמחים\n6. שעון היממה ביונקים\n7. מקצבים עונתיים\n8. פוטופרידיזם\n9. סוציואקרונוביולוגיה\n10. הרצאות סטודנטים\n11. הרצאות סטודנטים\n12. הרצאת אורח\n\n",
+  "en": "1.  Behavioural ecology and evolution of time keeping\r\n2 . Fundamental properties of circadian rhythms 1 \r\n3 . Fundamental properties of circadian rhythms 2\r\n4.  Molecular clock -cyanobacteria and fungi\r\n5.  Molecular clock -plants\r\n6.  Molecular clock -animals\r\n7.  Circannual rhythms\r\n8.   Photoperiodism\r\n9.  Sociochronobiology\r\n10.  Student presentations\r\n11. Student presentations\r\n12.  Guest lecture\r\n"
+ },
+ "attendanceRequirements": {
+  "he": "80%",
+  "en": "80%"
+ },
+ "teachingMethod": {
+  "he": "הרצאות ודיונים",
+  "en": "class and discussion sessions"
+ },
+ "requiredReading": {
+  "he": "מאמרים לסמינרים",
+  "en": "Articles for seminars"
+ },
+ "additionalReading": {
+  "he": "אין",
+  "en": "-N/A"
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "הקורס מוגבל ל-30 משתתפים משנה ג' ומעלה",
+  "en": "Limited to 30 participants."
+ },
+ "degreeName": {
+  "he": null,
+  "en": null
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": "0",
+ "oralExamPercentage": "0",
+ "presentationPercentage": "0",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "P",
+ "timesUpdated": "14",
+ "updateDate": "2025-04-01T11:07:54"
+}

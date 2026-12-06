@@ -1,0 +1,160 @@
+===== HUJI syllabus API · course 93880 · year 2027 =====
+{
+ "courseCode": "93880",
+ "year": 2027,
+ "courseName": {
+  "he": "ביולוגיה של אברוני האנרגיה בתא",
+  "en": "Biology of the Energy Producing Organelles"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "מדעי הצמח",
+  "en": "Plant Science"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ אורן אוסטרזצר\nרועי מתן",
+  "en": "Prof. Oren Ostersetzer\nRoei Matan"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "אבולוציה, גנטיקה וביוכימיה של אברוני האנרגיה בתא",
+  "en": "Evolution, genetics and biochemistry of  the Energy-Producing Organelles"
+ },
+ "courseAims": {
+  "he": "הקניית ידע רחב ומעמיק על האבולוציה,  הביוכימיה, והגנטיקה של אברוני האנרגיה בתא",
+  "en": "To introduce students with the unique biological  aspects of mitochondria and chloroplasts"
+ },
+ "learningOutcomes": {
+  "he": "היכרות מעמיקה של הביוכימיה, הגנטיקה ואבולוציה של אברוני האנרגיה בתא",
+  "en": "A deeper understating of the Evolution, genetics and biochemistry of  the Energy-Producing Organelles"
+ },
+ "courseContent": {
+  "he": "מבנה / תפקוד  של כלורופלסטים ומיטוכונדריות. אבולוציה, ביוגנזה והתמיינות של האברונים בתא. העברת אלקטרונים בשרש' נשאים והמרתה לסינתזה של  ATP. מטבוליזם של ייצור פחממות (ומטבוליטים חיוניים נוספים אחרים). בקרת ביטויו של הגנום האברוני, תהליכי שעתוק, בתר-שעתוק, תרגום ופרוק חלבונים באברונים.  מנגנונים תאיים המעורבים בדו-שיח הגנומי (genome cross-talk)  בין המערכות הגנטיות הנפרדות בתא (nuclear-genome, cpDNA and mtDNA) וחשיבותם להתמיינות ולהתאמת אורגניזמים שונים, עם דגש על צמחים, לתנאי סביבה. הנדסה גנטית של גנומים אברוניים ומסלולים ביואנרגטיים באברונים לצורך ריפוי גנטי (בבע\"ח) ולשם הגדלת ייבולים ושיפור גידול בצמחים בתנאי עקה .",
+  "en": "Structure / Function of Mitochondria and chloroplasts. Electron transport and ATP. Carbohydrate metabolism and catabolism. Organellar genomes expression, transcription, RNA processing, translation and protein degradation. Nuclear-organellar cross-talk, and its importance in development and adaptation. Genetic engeneering of organellar metabolism pathways for therapy (animals) and crop production (plants)"
+ },
+ "attendanceRequirements": {
+  "he": "חובה",
+  "en": "Required"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "בעיקר מאמרים שונים. במהלך הקורס כל תלמיד/ה יבחר נושא עליו הוא יכתוב תקציר. כל תלמיד מתבקש להציג שתי הרצאות. אחת קצרה באורך של 3 עד 5 דק' (יעודכן במהלך הקןרס) וכן כל תלמיד/ה מציג/ה מצגת עצמאית באורך של 15 עד 30 דק' (כתלות במס' המציגים בקןורס - יעודכן במהלך הקןרס).",
+  "en": "Mostly scientific articles. During the course, each student chooses a topic on which they will write aמ Abstract. Each student need to prepare a 3~5 min talk (flash talk) as well as a main lecture of 15 up to 30 min (depends on the number of presenting students) presentation."
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "הנוכחות חובה. כל תלמיד נותן שתי הרצאות אחת קצרה + הרצאה מסכמת. במנוסף התלמידים מתבקשים לכתוב אבסטרקט למצגת הסופית",
+  "en": "Attendance is mandatory. Each student gives two presentations: one short presentation and one final (summary) presentation. In addition, students are required to write an abstract for the final presentation."
+ },
+ "degreeName": {
+  "he": "תואר שני",
+  "en": "Second degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "30",
+   "name": {
+    "he": "הרצאה",
+    "en": "Lecture"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "31",
+   "name": {
+    "he": "מצגת",
+    "en": "Presentation"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 0,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "33",
+   "name": {
+    "he": "סמינר",
+    "en": "Seminar"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-10-06T13:21:12"
+}

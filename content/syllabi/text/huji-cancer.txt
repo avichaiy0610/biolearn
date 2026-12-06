@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 72941 · year 2027 =====
+{
+ "courseCode": "72941",
+ "year": 2027,
+ "courseName": {
+  "he": "ביולוגיה של הסרטן",
+  "en": "The Biology of Cancer"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": "ד\"ר אמיר עדן",
+  "en": "ד\"ר Amir Eden"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "ד\"ר אמיר עדן",
+  "en": "Dr. Amir Eden"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס מתאר את העקרונות הבסיסיים בביולוגיה  שמנחים את החשיבה והמחקר על מחלת הסרטן, ואת הניסויים שהובילו להבנת עקרונות אלו. בנוסף נסקור דוגמאות מהעת האחרונה המדגימים ומרחיבים עקרונות אלו",
+  "en": "The course describes the basic principles that guide thinking and research on the biology of cancer. The experiments findings that  led to elucidation of these principles, as well as more recent examples demonstrating and extending these principles."
+ },
+ "courseAims": {
+  "he": "הבנת העקרונות הבסיסיים בביולוגיה של מחלת הסרטן המקובלים כיום.",
+  "en": "Understanding of the basic principles of the biology of cancer"
+ },
+ "learningOutcomes": {
+  "he": "תוכלו להסביר את הניסויים והממצאים עליהם מבוססים העקרונות המקובלים בביולוגיה של מחלת הסרטן. לנתח נתונים שמדגימים את העקרונות הבסיסיים בביולוגיה של מחלת הסרטן.",
+  "en": "You will be able to explain the experiments and findings on which the accepted principles of cancer biology are based. Analyze data that demonstrate the basic principles of cancer biology."
+ },
+ "courseContent": {
+  "he": "* לא כל הנושאים המתקדמים יוצגו בכל שנה.\r\nהגורמים למחלת הסרטן \r\nמחזור התא, מוות תאים מתוכנת, מנגנוני טרנספורמציה של תאים - אונקוגנים וגנים מונעי סרטן \r\nאלמותיות תאית\r\nמנגנוני איתות וחסימתם כמנגנון ריפוי \r\nסביבתו של הגידול \r\nיצירת כלי דם ופולשניות \r\nמערכת החיסון וסרטן\r\nגנומיקה של סרטן ורפואה מותאמת אישית \r\nאפיגנטיקה בסרטן",
+  "en": "-  Cancer and its causes, basic terms\r\n- Cell cycle control, programmed cell death \r\n- Mechanisms of cell transformation\r\n- Oncogenes, Tumor Suppressor genes, Immortalization and Senescence \r\n- Signaling in cancer (Ras, RTK), therapy & resistance\r\n- Tumor microenvironment, Inflammation & Cancer \r\n- Angiogenesis + Metastasis\r\n- Genomic profiling and personalized medicine \r\n- Chromatin and cancer epigenetics"
+ },
+ "attendanceRequirements": {
+  "he": "75% (9 מתוך 12 מפגשים)",
+  "en": "75% (9/12 meetings)"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "The Biology of Cancer \r\nRobert A. Weinberg \r\nGarland Science",
+  "en": "The Biology of Cancer \r\nRobert A. Weinberg \r\nGarland Science"
+ },
+ "additionalReading": {
+  "he": "The hallmarks of cancer.\r\nHanahan D, Weinberg RA. Cell. 2000\r\n\r\nHallmarks of cancer: the next generation.\r\nHanahan D, Weinberg RA. Cell. 2011",
+  "en": "The hallmarks of cancer.\r\nHanahan D, Weinberg RA. Cell. 2000 \r\n\r\nHallmarks of cancer: the next generation.\r\nHanahan D, Weinberg RA. Cell. 2011"
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "שימו לב:\r\nשינוי מהותי באופן מתן הציון בקורס.\r\nהתכנים בקורס נבנים ממפגש למפגש. לכן צריך לשלוט בחומר שנלמד במפגשים הקודמים. לכן החמרתי את דרישת הנוכחות (לפחות 9 מתוך 12 מפגשים).\r\nבתחילת כל מפגש יהיה בוחן על התוכן שנלמד במפגש הקודם. \r\nלא תהיה בחינה מסכמת.\r\nהציון הסופי בקורס יחושב על פי תוצאות הבחנים השבועיים. (ממוצע של 9 הבחנים עם הציון הכי גבוה).\r\n\r\nאם אינכם יכולים להגיע לשיעורים באופן קבוע כשאתם מתמצאים בחומר,  הקורס הזה איננו בשבילכם.",
+  "en": "Please note:\r\nA fundamental change in the way the course is graded.\r\nThe course content is built from session to session. Therefore, you need to master the material learned in the previous sessions. That is why I have tightened the attendance requirement (at least 9 out of 12 sessions).\r\nAt the beginning of each session there will be a test on the content learned in the previous session.\r\nThere will be no final exam.\r\nThe final course grade will be calculated based on the results of the weekly tests. (Average of the 9 highest tests).\r\n\r\nIf you cannot attend classes regularly when you are familiar with the material, this course is not for you."
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "10",
+   "name": {
+    "he": "מבחן בכתב",
+    "en": "Written Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 0,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "89",
+   "name": {
+    "he": "בחני אמצע",
+    "en": "Quizzes"
+   },
+   "groupUniqueName": "mid_terms",
+   "groupName": {
+    "he": "מבחני/בחני אמצע",
+    "en": "Mid-Terms"
+   },
+   "weight": 100,
+   "assWithFeedback": 9,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-09-08T11:56:00"
+}

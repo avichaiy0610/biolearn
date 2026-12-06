@@ -1,0 +1,114 @@
+===== HUJI syllabus API · course 86899 · year 2026 =====
+{
+ "courseCode": "86899",
+ "year": 2026,
+ "courseName": {
+  "he": "ביולוגיה תאית של חיידקים גורמי מחלות",
+  "en": "Cell Biology of host-bacteria lpathogen interaction"
+ },
+ "periodName": {
+  "he": null,
+  "en": null
+ },
+ "ectsCredits": "3",
+ "degreeLevel": "1",
+ "creditPoints": "3",
+ "academicYear": "0",
+ "semester": "2",
+ "department": {
+  "he": "ביולוגיה תאית והתפתחותית",
+  "en": "Cellular & Developmental Biology"
+ },
+ "facultyCode": "2",
+ "campusName": {
+  "he": "קרית א\"י ספרא",
+  "en": "E. Safra"
+ },
+ "building": "",
+ "room": "",
+ "courseCoordinator": {
+  "he": "פרופ' בנימין ארואטי",
+  "en": "Prof. Benjamin Aroeti"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ בנימין ארואטי",
+  "en": "Prof. Benjamin Aroeti"
+ },
+ "officeHours": {
+  "he": "בתאום מראש",
+  "en": "By appointment"
+ },
+ "contactHours": "",
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "כללי:הקורס ידון במנגנונים שבאמצעותם חיידקים ורעלים פתוגנים חותרים תחת תאיהם המארחים ) בדרך \nכלל תאי אפיתל ( על מנת לגרום זיהום מוצלח .השיחות יתמקדו בממשק חיידק- תא מארח , כלומר, על \nהמנגנונים המשמשים את הפתוגן לתקיפת המארח שלו .התגובה של התא מארח ) חסינות מולדת , וכו '( \nתהווה גם נושא לדיון.\nאנו נדון במערכות ניסיוניות המשמשות לחקר אינטראקציות חיידקים-תא מארח )כולל מערכות ניסיוניות \nשהופעלו ופותחו במעבדות שלנו(. יידונו עבודות מחקר ברמות של מחקר בסיסי ואפליקטיבי .לדוגמא, מחקרים \nשנעשו לאחרונה הציעו את השימוש בחיידקים פתוגניים לטיפול בסרטנים מסוימים בבני אדם.יידונו נושאים של אינטראקציות עם תאי מאכסן יונקיים, וצימחיים.",
+  "en": "The course will discuss the mechanisms by which bacterial pathogens and toxins subvert \r\ntheir host cells (typically epithelial cells) to establish successful infection. The talks will be focused on\r\nthe bacteria-host cell interface, namely, on the mechanisms used by the pathogen to assault its host. \r\nThe host’s cell response (innate immunity, etc) will also be discussed. \r\nWe will emphasize experimental systems used to study bacteria-host interactions (including in our \r\nown laboratories), at both, basic and more applicative (translational) levels. For instance, recent studies suggested \r\nthe use of pathogenic bacteria to treat certain human cancers. Interactions with mammalian and plant cells will be discussed."
+ },
+ "courseAims": {
+  "he": "הכרת מנגנונים שבאמצעותם חיידקים ורעלים פתוגנים חותרים תחת תאיהם המארחים וכיצד המערכות התאיות מגיבות לניטרולם.  ",
+  "en": "Understanding the mechanisms by which bacterial pathogens and toxins subvert \r\ntheir host cells and how the latter respond to neutralize them."
+ },
+ "learningOutcomes": {
+  "he": "להבין את העקרונות  העומדים ביסוד יחסי פתוגן-מארח.\nלקרוא באופן ביקורתי עבודות מדעיות בתחום. להכיר שיטות בביולוגיה תאית שבאמצעותם פוענחו המנגנונים",
+  "en": "Understanding the principles and mechanisms underlying host pathogen interactions.\r\nCritically read and assess scientific work in the field.To get familiar with scientific methodologies aimed at studying the mechanisms of host-pathogen interactions "
+ },
+ "courseContent": {
+  "he": "חיידקים : אנו נדון בחיידקים פתוגנים התוקפים את מארחיהם מבחוץ ובחיידקים שפולשים לתאיהם \nהמארחים ופועלים מתוכם .החיידקים שבהם נדון הם : חיידקי קולי אנטרו-פתוגניים התוקפים מעיים של בני \nאדם וגורמים לשלשולים קשים בילדים, ושלשולים מדמים .זני סלמונלה הגורמים לרעלת מזון בבקר, בני אדם \nומכרסמים . שיגלה דיזנטרית הגורמת לדיזנטריה וליסטריה, הגורמת לדלקת ליסטרית בעיקר בנשים בהריון, \nתינוקות,ומבוגרים עם מערכת חיסונית מוחלשת . הליקובקטר פילורי , הגורם לכיבי קיבה ,וסרטן הקיבה .\nכלמידיה , המועברת במגע מיני וגורמת למחלות בדרכי הנשימה בבני אדם ; קבוצת חיידקי סטרפטוקוקוס, \nהגורמת לנמק קשה של רקמות רכות ,כגון, העור.\nרעלנים חיידקיים שיידונו הם : אנתרקס ; שיגה ; כולרה ; ריצין.\nביולוגיה של התא המארח: ידונו ההיבטים הבאים: א. קישור לתא המארח: כל זיהום מתחיל באינטראקציה\nשל הפתוגן עם קרום הפלזמה של התא המארח שלו חיידקים פתוגניים מוציאים לפועל אסטרטגיות יוצאות \nדופןעל מנת לדבוק וליישב את תאיהם המארחיהם )למשל, באמצעות פילי מסוג IV ואינטראקציות בין חלבוני \n , Tir - intimin וכו. ב. משלוח של מולקולות אפקטוריות מהחיידק לתוך התא המארח : למשל, מספר חיידקים\nפתוגניים גרם שליליים לעתים משתמשים במערכת הפרשה מסוג III להעברה אקטיבית של חלבונים מן \nהציטופלסמה שלהם לתוך תאיהם המארחים . אנו נדון במערכת זו ועל האינטראקציות שלה עם התא המארח.\nג. תחבורת ממברנות ושלד התא : חיידקים ורעלים פתוגניים ידועים ביכולתם לחטוף מנגנונים מולקולאריים \nהעומדים בבסיס תהליכי ניתוב ותחבורה של ממברנות תוך- תאיות, וניצול אלמנטים של השלד התוך-תאי על-\nמנת להשיג הדבקה מוצלחת .המנגנונים המולקולריים שבבסיס אירועים אלו יידונו ביסודיות .לדוגמא :איך\nומדוע חיידקים אנטרופתוגניים מסוימים מייצרים תושבות עתירות אקטין באזורי ההדבקה. איך חיידקים \nפתוגנים מסוימים, כגון סלמונלה וליסטריה חודרים לתאיהם המארחים על-מנת להסתיר את עצמם בתוך \nהפונדקאי ,תוך הימנעות מהרס על ידי המערכת חיסונית, והמערכות הליזוזומליות. ד. הרס המבנה הקוטבי \nשל התא המארח: תשומת לב מיוחדת תינתן להבנת תהליכים שבאמצעותם החיידקים פתוגנים חוטפים \nומשנים )לעיתים הורסים( מנגנונים היוצרים ומתחזקים את הקוטביות של תאי האפיתל, וכל זאת כדי לתקוף \nאותם ולשגשג. לדוגמא, חיידקי אי קולי פתוגניים של המעיים, גורמים לעתים קרובות לשינויים בארגון ולשבירת הצמתים ההדוקים המחברים בין תאי אפיתל על-מנת לפרוץ את המחסום הרירי . דוגמא נוספת היא \nהיכולת של חלק מחיידקים אלו לנצל תנועת ממברנות מקוטבת להחדרת רעלנים המופרשים על ידם, ואת\nעצמם, מנוזלי גוף חיצוניים אל הדם. אנו נדון בתהליכים אלה ברמההתאית והמולקולארית. ה. הולכת אותות \nלתוך התא ושימוש בחיקוי מולקולרי: חיידקים פתוגנים ידועים כמי שיכולים לחטוף מסלולי איתות תוך-תאיים \nבתאיהם המארחים ולתעל אותם לתועלתם . למרבה הפלא, כמה חיידקים אינם מסתמכים על הפעילות של \nמולקולות המארח . במקום זאת, הם מציגים חלבונים משלהם המחקים פונקציות של התא המארח כדי להשיג \nאת האפקט . תגליות חשובות של אירועי החיקוי המולקולריים יידונו בהרחבה.",
+  "en": "Bacteria: We will discuss bacterial pathogens that attack their hosts from the outside, i.e.,\r\nextracellular pathogens, and bacteria that invade their host cells. The following bacteria will be \r\npresented: Enteropathogenic and enterohemorrhagic E. coli (EPEC&EHEC) that attack the human \r\nintestines and cause severe diarrhea in children, and hemorrhagic diarrhea (hemolytic uremic \r\nsyndrome), respectively. Salmonella strains, which cause salmonellosis, i.e., food poisoning in \r\nhumans cattle and rodents. Shigella dysenteriae, which causes dysentery and Listeria\r\nmonocytogenes, which cause listeriosis primarily in pregnant women, newborns, and adults with \r\nweakened immune systems. Helicobacter pylori, causing gastric ulcers, and stomach cancers.\r\nChlamydia trachomatis, which cause sexually transmitted and respiratory diseases in humans; \r\nGroup A streptococcus (GAS), causing severe necrosis of soft tissues, such as the skin. \r\nBacterial toxins to be discussed are: Anthrax; Shiga; Cholera; Ricin.\r\nHost cell biology: We will cover the following aspects: i). Adherence: Every infection initiates by \r\npathogen binding to its host plasma membrane. The outstanding strategies used by bacteria to \r\nadhere and colonize their hosts (e.g., type IV pili, tir-intimin interactions, etc) will be covered from the bacterial and host cell perspectives. ii). Delivery of effector molecules: Some Gram negative \r\npathogens often use the so-called type III secretion system, or injectisome, to deliver proteins from \r\ntheir cytoplasm into eukaryotic cells. We will discuss the system and its interactions with the host.\r\niii). Membrane traffic and the cytoskeleton: Pathogenic bacteria and toxins hijack host cell \r\nmembrane traffic mechanisms and cytoskeletal elements to achieve successful infection. The \r\nmolecular mechanisms underlying these events will be thoroughly discussed. For instance: how (and \r\nwhy) EPEC and EHEC form actin-rich pedestals in their hosts; how bacterial pathogens, such as \r\nSalmonella and Listerya phagocytose to hide themselves within the host, while avoiding destruction \r\nby immune responses and lysosomal degradation; how and for what purpose bacterial pathogens \r\nreorganize the membrane structure and function of their hosts, e.g., by inducing specialized \r\nmembrane domains reminiscent of lipid rafts. iv). Disruption of cell polarity. Special attention will \r\nbe given to the understanding of how bacterial pathogens subvert cell polarity mechanisms to attack \r\nepithelial cells; For example, bacteria of the intestines often hijack the tight junctions to breach the \r\nmucosal barrier. Another example is the ability of some bacterial pathogens to exploit polarized \r\nmembrane traffic to deliver secreted toxins and themselves from of external body fluids into the \r\nblood via transcytosis. We will discuss these processes at the molecular and sub-cellular levels. v). \r\nSignal transduction and molecular mimicry. Bacterial pathogens are known to subvert diverse host \r\ncell signaling pathways for their own benefit. Amazingly, some bacteria do not rely on the activity of \r\ntheir host molecules to induce a specific change. Rather, they introduce their own proteins that \r\nmimic host cell’s functions to achieve the effect. Major discoveries of these molecular mimicry \r\nevents will be discussed. "
+ },
+ "attendanceRequirements": {
+  "he": "90%",
+  "en": "90%"
+ },
+ "teachingMethod": {
+  "he": "הרצאות פרונטאלית על ידי המרצים ; תלמידים יידרשו לקרוא ולנתח עבודות מדעיות ולהציג אותם בהרצאות קצרות  או בעבודה כתובה ",
+  "en": "Frontal lectures given by the lecturers; Students will be required to read and analyze scientific works and present them as short frontal talks and/or as a written study."
+ },
+ "requiredReading": {
+  "he": "מאמרים בתאום עם המורים",
+  "en": "Papers upon teachers' approval"
+ },
+ "additionalReading": {
+  "he": "אין",
+  "en": "None"
+ },
+ "evaluation": {
+  "he": "",
+  "en": ""
+ },
+ "additionalInfo": {
+  "he": "הקורס מוגבל ל-24 סטודנטים\nהרשמת סטודנטים נוספים על פי אישור מרצה. דרישה מוקדמת: קורס  בביולוגיה תאית. קורס במיקרוביולוגיה. השיעורים יוקלטו; תתאפשר השתתפות בשיעורים באמצעות זום אך ורק לתלמידים מחוץ לקמפוס גבעת רם (קמפוס הר הצופים, חקלאות ברחובות והפקולטה לרפואה בעין כרם. אולם, הצגת העבודה על ידי כל הסטודנטים (כולל אלו שמשתתפים בזום כיוון שאינם לומדים בגבעת רם)תעשה בכיתה, בגבעת רם.נוכחות בשעורים חובה. נוכחות בזום עם מצלמות פתוחות המראות את התלמיד הנה חובה.הנוכחות בקורס הינה חובה",
+  "en": "The course is limited to 24 students.Under special circumstances,additional students will be accepted upon approval by the lecturers.  Preliminary requirement: a cell biology  course; A course in Microbiology; classes will be recorded; class attendance via zoom will be enabled for students located in campuses other than the Givat Ram Campus, namely, mount scopus, agriculture (Rehovot) and Ein Karem (medical school) campuses. However, all students presentations, including of students that participate by Zoomת as they do not study in Givat Ram, will be performed in the class at Givat Ram. Attendance is mandatory. The Zoom attendance, which includes turned on video showing in the video recording is mandatory. Attendance is mandatory."
+ },
+ "degreeName": {
+  "he": null,
+  "en": null
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": "0",
+ "oralExamPercentage": "0",
+ "presentationPercentage": "0",
+ "activeParticipationPercentage": "0",
+ "midtermExamsPercentage": "0",
+ "assignmentPercentage": "0",
+ "grade7Percentage": "0",
+ "grade8Percentage": "0",
+ "grade9Percentage": "0",
+ "grade10Percentage": "0",
+ "grade11Percentage": "0",
+ "otherGradeDescription": "",
+ "grades": [],
+ "gradesOther": [],
+ "syllabusApiVersion": "v1",
+ "updatedBy": "",
+ "levelUpdated": "P",
+ "timesUpdated": "19",
+ "updateDate": "2024-10-08T12:31:05"
+}

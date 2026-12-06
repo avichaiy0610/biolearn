@@ -1,0 +1,175 @@
+===== HUJI syllabus API · course 72653 · year 2027 =====
+{
+ "courseCode": "72653",
+ "year": 2027,
+ "courseName": {
+  "he": "מבט חטוף לעולם מופלא: התפתחות צמחים",
+  "en": "AN INSIGHT INTO PLANT DEVELOPMENT"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "2",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ רחל גרין",
+  "en": "Prof. Rachel Green"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "אנגלית",
+  "en": "English"
+ },
+ "courseDescription": {
+  "he": "בקורס זה נתייחס לכמה מן ההיבטים הבסיסיים בהתפתחות צמחים. דגש יושם על הבנת הבסיס הגנטי של ההתפתחות. נתרכז במחקר על צמח המודל אראבידופסיס, המתבסס על הכרת הגנום שלו ושלל מוטאציות מעניינות. התפתחות צמחים הינו נושא רחב מאוד, המהווה מוקד של כמות עצומה של מחקרים. על מנת להכיר את המחקר העכשווי בתחום זה, נתמקד  במספר נושאים (המפורטים בהמשך), ונלמד אותם לעומק.",
+  "en": "In this course we will cover some fundamental aspects of plant development. There will be an emphasis on understanding the genetic basis for development. We will concentrate on work that is being carried out on the model plant, Arabidopsis, which utilizes its well-characterized genome and a wealth of interesting mutants. Plant development is a very broad subject and the focus of a tremendous amount of research. In order to appreciate the work currently being carried out in this fast-moving subject we will pick certain topics (outlined below) to study in depth."
+ },
+ "courseAims": {
+  "he": "הצגה של הנושאים החמים ושיטות המחקר העכשוויות בתחום  התפתחות צמחים, העומד בחזית המחקר הבסיסי והיישומי.",
+  "en": "Introduction of current topics and research methods in the field of plants development, which is the focus of current basic and applied research."
+ },
+ "learningOutcomes": {
+  "he": "1. לתאר ולהסביר את ההבדלים המהותיים בין התפתחות צמחים להתפתחות בעלי חיים.\r\n2. לנתח את התהליכים המולקולריים, הביוכימיים והפיזיולוגיים, המווסתים היבטים מרכזיים של התפתחות צמחים.",
+  "en": "1. Describe and explain the differences between plant and animal development. 2. Analyze the molecular, biochemical and physiological processes that regulate key aspects of plant development."
+ },
+ "courseContent": {
+  "he": "1. התפתחות העלה: הציר האבקסיאלי-אדקסיאלי\r\n2. מריסטמות אפיקליות – יצירת איברים לעומת שימור תאי גזע, הבדלים בין המריסטמות בשורשים ובעלים\r\n3. מקצבים סירקדיאנים ומודלים של פריחה, סיגנלים ביוכמיים ה\"פלוריגן\", רגולציה של פריחה ע\"י אינטגרציה של סיגנלים, המעבר ממריסמה וגטטיבית למריסמה מסיימת, אברי הצמח. מודל גנטי להתמיינות אברי הצמח\r\n4. נקרוזיס לעומת הזדקנות מבוקרת, מוות תאי מכוון – השוואה בין צמחים לבעלי חיים",
+  "en": "1. The embryo and the establishment of developmental patterns in the embryo\r\n-\tapical-basal axial development and radial patterning \r\n\r\n\r\n2. The formation and maintenance of meristems \r\n-\tmaintenance of shoot meristems, organ initiation versus stem cell self-renewal.\r\n-\tdifferences between shoot and root meristems\r\n\r\n3. The development of flowers \r\n-\tthe circadian system, photoperiodism, the coincidence models for regulating flowering. \r\n-\tthe biochemical signals that regulate flowering, “florigen ”\r\n-\tinteractions between the various pathways  (eg photoperiod, hormone and vernalization) that regulate flowering.\r\n-     the change from vegetative to inflorescence (flowering) meristems\r\n-\tthe generation of the different types of floral organs, floral homeotic genes, the   ABC model of floral organ identity\r\n\r\n4. Plant senescence\r\n-\tthe differences between necrosis and senescence, various plant senescence phenomena\r\n-\tprogrammed cell death (PCD), comparison between PCD in plants and apoptosis in animals"
+ },
+ "attendanceRequirements": {
+  "he": "80%",
+  "en": "80%"
+ },
+ "teachingMethod": {
+  "he": "הוראה פרונטלית",
+  "en": "Frontal teaching"
+ },
+ "requiredReading": {
+  "he": "אין",
+  "en": "None"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "N/A"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "13",
+   "name": {
+    "he": "מבחן בית (לא מקוון)",
+    "en": "Home Exam(Offline)"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 75,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "20",
+   "name": {
+    "he": "עבודה מסכמת",
+    "en": "Final Essay"
+   },
+   "groupUniqueName": "final_essay",
+   "groupName": {
+    "he": "עבודת סיכום",
+    "en": "Final Essay"
+   },
+   "weight": 0,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "30",
+   "name": {
+    "he": "הרצאה",
+    "en": "Lecture"
+   },
+   "groupUniqueName": "final_presentation",
+   "groupName": {
+    "he": "הצגה מסכמת",
+    "en": "Final Presentation"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "90",
+   "name": {
+    "he": "נוכחות",
+    "en": "Attendance"
+   },
+   "groupUniqueName": "attendance",
+   "groupName": {
+    "he": "נוכחות",
+    "en": "Attendance"
+   },
+   "weight": 5,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-09-22T12:55:10"
+}

@@ -1,0 +1,130 @@
+===== HUJI syllabus API · course 72964 · year 2027 =====
+{
+ "courseCode": "72964",
+ "year": 2027,
+ "courseName": {
+  "he": "מיקרוסקופיה למדעי החיים",
+  "en": "Microscopy for Life Science"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "2",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": "פרופסור איתן לרנר",
+  "en": "פרופסור Eitan Lerner"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ איתן לרנר",
+  "en": "Prof. Eitan Lerner"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית/אנגלית",
+  "en": "Hebrew/English"
+ },
+ "courseDescription": {
+  "he": "מטרת הקורס היא ללמד את הסטודנטים/ות למדעי החיים מה עומד מאחורי מיקרוסקופיה, עקרונות יסוד ושימושים יישומיים. מטרת העל – לעודד סטודנטים/ות להוסיף את המיקרוסקופיה לארסנל הכלים הנוכחי/עתידי שלהם/ן במחקר או בתעשיה",
+  "en": "Course aim is to teach life sciences students what lies behind microscopy, basic principles and applicative uses. The end goal –encourage students to add microscopy to their current/future toolbox in research or in industry"
+ },
+ "courseAims": {
+  "he": "מטרת הקורס היא ללמד את הסטודנטים/ות למדעי החיים מה עומד מאחורי מיקרוסקופיה, עקרונות יסוד ושימושים יישומיים. מטרת העל – לעודד סטודנטים/ות להוסיף את המיקרוסקופיה לארסנל הכלים הנוכחי/עתידי שלהם/ן במחקר או בתעשיה",
+  "en": "Course aim is to teach life sciences students what lies behind microscopy, basic principles and applicative uses. The end goal –encourage students to add microscopy to their current/future toolbox in research or in industry"
+ },
+ "learningOutcomes": {
+  "he": "הבנה כיצד עובדים מיקרוסקופים והכרת מושגי יסוד במיקרוסקופיה. להכיר סוגים שונים של מיקרוסקופים, מרכיביהם וסוגים שונים של מיקרוסקופיה עבור דוגמאות מסוגים שונים למטרות שונות",
+  "en": "Understanding how microscopes work, and knowing elementary terms in microscopy. Get acquainted with different types of microscopes, their compartments and different microscopy modalities for measuring different samples for different aims"
+ },
+ "courseContent": {
+  "he": "נושאים שמכוסים בקורס: אופטיקה אלמנטרית, גלים ואור, חלקי מיקרוסקופ סטנדרטיים, טרמינולוגיה במיקרוסקופיית אור, דוגמאות למדידה, ניתוח תמונה, נושאים מתקדמים במיקרוסקופיית אור, עקרונות יסוד במיקרוסקופיית אלקטרונים לדימות, חזרה. נושאים יילמדו בהתאם לזמן שיהיה זמין לקורס בפועל.",
+  "en": "Topics covered in the course: elementary optics, waves & light, standard microscope elements, terminology in light microscopy, samples, image analysis, advanced topics in light microscopy, basic concepts in electron microscopy for imaging, rehearsal. Topics will be covered based on the time actually available for the course."
+ },
+ "attendanceRequirements": {
+  "he": "0",
+  "en": "0"
+ },
+ "teachingMethod": {
+  "he": "הוראה פרונטלית.",
+  "en": "Frontal teaching."
+ },
+ "requiredReading": {
+  "he": "לא",
+  "en": "None"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "The plan is a course that includes lectures, and demonstrations.\r\nLectures: Each week there will be 2 lecture hours. \r\n\r\nExam: The final exam will be a frontal oral exam. Duration of exam – 1 hour. Answers to questions will be judged based on the knowledge acquired in the course & on the logic (if the answers make sense in light of what was taught in the course)\r\n\r\nFinal grade: 100% exam (no attendance requirement)\r\n\r\nSchedule of course: Fall semester\r\nContingency: course 93900 will be a spring semester advanced course following the microscopy course.\r\n\r\nPlease note that the lectures will be given in Hebrew and the presentations will be given in English",
+  "en": "The plan is a course that includes lectures, and demonstrations.\r\nLectures: Each week there will be 2 lecture hours. \r\n\r\nExam: The final exam will be a home exam, including 5 open questions, out of which the students will answer 3. Duration of exam – 2 days (with a clear deadline). Answers to questions will be judged based on the knowledge acquired in the course & on the logic (if the answers make sense in light of what was taught in the course)\r\n\r\nFinal grade: 100% exam (eligibility only if attended >80%)\r\n\r\nSchedule of course: Fall semester\r\nContingency: course 93900 will be a spring semester advanced course following the microscopy course.\r\n\r\nPlease note that the lectures will be given in Hebrew and the presentations will be given in English"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "11",
+   "name": {
+    "he": "מבחן בעל פה",
+    "en": "Oral Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 100,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-09-15T07:32:45"
+}

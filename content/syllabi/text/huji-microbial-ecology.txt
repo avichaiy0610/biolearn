@@ -1,0 +1,175 @@
+===== HUJI syllabus API · course 72501 · year 2027 =====
+{
+ "courseCode": "72501",
+ "year": 2027,
+ "courseName": {
+  "he": "אקולוגיה מיקרוביאלית",
+  "en": "MICROBIAL ECOLOGY"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "4",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "ד\"ר עמרי-מרק פינקל",
+  "en": "Dr. Omri Finkel"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הרוב המוחלט של מגוון ביולוגי על-פני כדור-הארץ מורכב ממיקרואורגניזמים. חיידקים נמצאים בכל מקום. הם משגשגים בסביבות הקיצוניות ביותר שניתן לדמיין, ויכולים להשיג את האנרגיה הדרושה לקיומם ממקורות מפתיעים ביותר. בכך, הם מאתגרים את ההבנה שלנו של גבולות החיים. חיידקים מתווכים את התהליכים הביוגיאוכימיים שמקיימים את הביוספירה שלנו ומשמרים את שיווי המשקל העדין שמאפשר לעולם הביולוגי להתקיים. זה יהיה בלתי אפשרי להבין את האקולוגיה של כוכב הלכת שלנו בלי הבנה בסיסית של אקולוגיה מיקרוביאלית.",
+  "en": "An overwhelming majority of biological diversity on Earth is composed of microorganisms. Microbes are everywhere. They inhabit the most hostile environments imaginable and are able to obtain energy from surprising sources, pushing our understanding of the boundaries of life. Microbes mediate the Earth’s biogeochemical processes and keep our biosphere in balance. It is impossible to fully understand the ecology of our planet without a grasp of the basic principles of microbial ecology."
+ },
+ "courseAims": {
+  "he": null,
+  "en": null
+ },
+ "learningOutcomes": {
+  "he": "להבין בצורה מעמיקה את תפקידם של הפרוקריוטים ושל מיקרואורגניזמים אחרים בטבע, ולנתח ולהשוות את הגישות השונות איך לחקור אותם.\n\nלנתח ולהעריך טקסטים העוסקים באקולוגיה מיקרוביאלית, לנסח שאלות מחקריות ולתכנן ניסויים.",
+  "en": "Describe and explain in-depth  the functions of prokaryotes and other microorganisms within diverse ecosystems, and compare and analyze the different approaches to study them"
+ },
+ "courseContent": {
+  "he": "הקורס הזה יקיף את העקרונות התיאורתיים והניסויים של אקולוגיה מיקרוביאלית. הוא יכלול חמישה חלקים:\nחלק ראשון: כיצד ניגשים לחברות מיקרוביאליות: \nשתי שאלות בסיסיות באקולוגיה הן ״מי נמצא שם?״ ו״מה הם עושים?״ אנחנו נדון בשלוש גישות עיקריות למענה על השאלות הללו, כאשר מדובר בחברות חיידקים:\n-\tאנליזה מיקרוסקופית שאינה תלוית-תרבית\n-\tאנליזה תלוית-תרבית\n-\tאנליזה מולקולרית שאינה תלוית-תרבית\nחלק שני: תהליכים באקולוגיה מיקרוביאלית:\nכיצד חיידקים מעצבים את הסביבה? אנחנו נלמד על תהליכים קטבוליים שמתווכים על-ידי חיידקים, ונראה כיצד התהליכים הללו משתלבים כדי ליצור את מעגלי החומרים והאנרגיה של כדור-הארץ. אנחנו גם נלמד כיצד למדוד את התהליכים הללו וכיצד לשלב את המדידות הללו עם המדידות והשיטות האנליטיות שלמדנו בחלק הראשון.\nחלק שלישי: סביבות מיקרוביאליות:\nנלמד להכיר את הסביבות השונות שבהם נמצאים חיידקים (כולל מאכסנים כגון חיות וצמחים), וננסה לקבל תמונה של חברות החיידקים שמשגשגות בסביבות השונות, ואילו יחסי-גומלין הם מקיימים זה עם זה ועם הסביבה.\nחלק רביעי: אבולוציה מיקרוביאלית וההופעה של מיקרובים אאוקריוטים:\nנעקוב אחר האבולוציה של החיים המיקרוביאלים מהופעת התאים הראשונים, עד ההתפתחות של האאוקריוטים הראשונים.\nחלק חמישי: פרקים נבחרים:\nלקורס יגיעו מרצות ומרצים אורחים מקרב סגל האוניברסיטה העברית, שידונו איתנו בנושאים שונים בתחום, הקרובים לליבם.",
+  "en": "This course will cover the theoretical and experimental basis of microbial ecology. It will consist of five parts: \r\nPart one: Accessing microbial communities:\r\nTwo very basic ecological question are “who is there” and “what are they doing”. We will discuss the three main approaches for answering these questions, when the subject is a microbial community: \r\n- culture-independent microscopic analysis \r\n- culture-dependent analysis\r\n- culture-independent molecular analysis\r\nPart two: Processes in microbial ecology:\r\nHow do microbes shape the environment? We will recap catabolic processes that are mediated by microbes and see how these processes combine to form global nutrient and energy cycles. We will also see how to measure these processes and how to combine these measurements with the analytical methods we will have discussed in Part one.\r\nPart three: Microbial ecosystems:\r\nWe will discuss the different ecosystems where microbes are found (including animal and plant hosts), and try to get a picture of the microbial communities that inhabit these ecosystems, how they interact with the environment, and how they interact with one another.\r\nPart four: Microbial evolution and microbial eukaryotes\r\nWe will trace how microbial life evolved from the formation of the first cells, to unicellular eukaryotes.\r\nPart five: Selected topics:\r\nWe will have a series of distinguished guest lecturers from the Hebrew University, which will cover different topics related to the field."
+ },
+ "attendanceRequirements": {
+  "he": "אין",
+  "en": "None"
+ },
+ "teachingMethod": {
+  "he": null,
+  "en": null
+ },
+ "requiredReading": {
+  "he": "Eren & Banfiend (2024) Modern microbiology: Embracing complexity through integration across scales, Cell, Volume 187, Issue 19 p5151-5170",
+  "en": "Eren & Banfiend (2024) Modern microbiology: Embracing complexity through integration across scales, Cell, Volume 187, Issue 19 p5151-5170"
+ },
+ "additionalReading": {
+  "he": null,
+  "en": null
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "None"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "10",
+   "name": {
+    "he": "מבחן בכתב",
+    "en": "Written Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 60,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "40",
+   "name": {
+    "he": "השתתפות פעילה",
+    "en": "Active Participation"
+   },
+   "groupUniqueName": "active_participation",
+   "groupName": {
+    "he": "השתתפות פעילה",
+    "en": "Active Participation"
+   },
+   "weight": 5,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 10,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "87",
+   "name": {
+    "he": "מצגת",
+    "en": "Presentation"
+   },
+   "groupUniqueName": "presentations",
+   "groupName": {
+    "he": "מצגות",
+    "en": "Presentations"
+   },
+   "weight": 25,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-02-15T12:55:28"
+}

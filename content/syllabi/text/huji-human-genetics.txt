@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 72350 · year 2027 =====
+{
+ "courseCode": "72350",
+ "year": 2027,
+ "courseName": {
+  "he": "תורשת האדם",
+  "en": "HUMAN GENETICS"
+ },
+ "periodName": {
+  "he": "סמסטר א",
+  "en": "Semester A"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "3",
+ "academicYear": null,
+ "semester": "1",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": null,
+  "en": null
+ },
+ "coordinatorEmail": null,
+ "teachers": {
+  "he": "פרופ בת-שבע כרם\nפרופ נסים בנבניסטי\nפרופ רחל אייגס\nמר אסיל גדבאן",
+  "en": "Prof. Batsheva Kerem\nProf. Nissim Benvenisty\nProf. Rachel Eiges\nMr. Aseel Gadban"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "פרקים נבחרים בתורשת האדם.",
+  "en": "Selected chapters in human inheritance."
+ },
+ "courseAims": {
+  "he": "היכרות עם פרקים נבחרים בגנטיקה של האדם; היכרות עם שיטות גנטיות מתקדמות והבנת קונספטים מרכזיים בגנטיקה של האדם; קריאה ביקורתית של מאמרים בתחום.",
+  "en": "Understanding selected chapters of human genetics; understanding advanced genetic methods; critical reading of scientific articles."
+ },
+ "learningOutcomes": {
+  "he": "1. לתאר ולהסביר נושאים מרכזיים בגנטיקה של האדם ובמחלות תורשתיות 2. לקרוא ולהעריך מאמרים מדעיים בתחום.",
+  "en": "1. describe and explain main issues in human genetics and human disease, 2. Read and evaluate scientific papers in the field"
+ },
+ "courseContent": {
+  "he": "פרויקט גנום האדם - עידן חדש במחקר גנומי\t\t\r\n\r\nאברציות כרומוזומליות באדם\r\nד\"ר אייגס\r\n \t\tאינאקטיבציה של כרומוזום ה-X\r\n\t\t\t\r\nסרטן תורשתי\r\n\t\t\t\r\nמיפוי וזיהוי מחלות גנטיות באדם – גישות חדשות \t\r\n\t\r\nארגון הגנום והשפעתו על מחלות גנטיות\t\t\r\n\t\r\nמוטציות דינמיות ומחלות\r\n\r\nבדיקות סקר ואבחון גנטי \t\r\n \t\t\t\r\nמחלות מיטוכונדריאליות \t \r\n\t\t\t \r\nתכונות כמותיות\r\n \t\r\nהחתמה גנומית\t\r\n\t\r\nתאי גזע ושיבוט\t\t\r\n\t\t\t\r\nריפוי גנטי\t\t\t\r\n\t\t\r\nאבולוציה של גנום אדם",
+  "en": "The human genome\r\n\r\nChromosomal aberrations\r\n\r\nX chromosome inactivation\r\n\r\nHereditary cancer\r\n\r\nMapping human genetic diseases\r\n\r\nDynamic mutations and disease\r\n\r\nGenetic screens and PGD\r\n\r\nGenomic imprinting\r\n\r\nStem cells and cloning\r\n\r\nGene therapy\r\n\r\nEvolution of the human genomes"
+ },
+ "attendanceRequirements": {
+  "he": "נוכחות חובה בתרגולים",
+  "en": "Mandatory in exercises"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "מאמרים שניתנים בתרגילים",
+  "en": "Articles for tutorials"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "אין",
+  "en": "-"
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "14",
+   "name": {
+    "he": "מבחן ממוחשב בחווה",
+    "en": "Computerized Exam at the computer farm"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-11-30T16:12:49"
+}
