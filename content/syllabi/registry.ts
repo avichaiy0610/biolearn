@@ -63,6 +63,9 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
   ...t("tau", [
     ["tau-bio-intro-a", "04551512"], ["tau-bio-intro-b", "04551513"], ["tau-bio-intro-c", "04551514"],
     ["tau-genetics", "04552526"], ["tau-evolution", "04552536"], ["tau-ecology", "04551809"],
-    ["tau-bioinformatics", "04553066"], ["tau-microbiology", "04552580"], ["tau-neurobiology", "04553237"],
+    ["tau-bioinformatics", "04553066"], ["tau-microbiology", "04552580"], ["tau-neurobiology", "04552237"],
+    // year 2 mandatory (yedion 2020/21 structure page; added 2026-12-06)
+    ["tau-biochemistry", "04552548"], ["tau-zoology", "04551569"], ["tau-physiology", "04552552"],
+    ["tau-cell", "04551510"], ["tau-molecular-biotech", "04552549"], ["tau-plant-molecular", "04551521"],
   ]),
 ];
