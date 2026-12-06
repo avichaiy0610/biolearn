@@ -264,14 +264,18 @@ export const biuDiseasedBrainPlan = plan("biu-diseased-brain", [
 export const biuCellGeneTherapyPlan = plan("biu-cell-gene-therapy", [
   { titleHe: "טיפול גנטי: וקטורים, מטען ודרכי מסירה", items: [L("sh-gene-therapy")()] },
   { titleHe: "עריכת גנום", items: [L("gx-crispr-tools")()] },
+  { titleHe: "עריכת גנום נגד זיהום: CRISPR ו-HIV", items: [L("sh-retroviruses")()] },
+  { titleHe: "השתלת מח עצם ותאי גזע בוגרים", items: [L("sc-adult")()] },
   { titleHe: "תאי גזע, ריפרוגרמינג וטיפול תאי", items: [L("sc-reprogramming")(), L("sc-therapy")()] },
+  { titleHe: "מתילציה בהתפתחות העוברית ותאי מין מתאי גזע", items: [L("hg-imprinting")(), L("sh-gametogenesis-fertilization")()] },
+  { titleHe: "פוטנציאל הרגנרציה", items: [L("dv-regeneration")()] },
   { titleHe: "הנדסת רקמות ואורגנואידים", items: [L("sc-engineering")()] },
   { titleHe: "תאי T מהונדסים", items: [L("dg-engineered-t-cells")()] },
 ], named(" סיכום סטודנטים מ-2025."));
 
 export const biuMicrobiomeHostPlan = plan("biu-microbiome-host", [
   { titleHe: "המיקרוביום האנושי: הרכב, רכישה ושיטות", items: [L("pg-microbiome")(), L("bi-microbiome")()] },
-  { titleHe: "מיקרוביום ומערכת החיסון: Treg, Th17 ו-SFB", items: [L("im-infection")(), L("im-tolerance")()] },
+  { titleHe: "מיקרוביום ומערכת החיסון: Treg, Th17 ו-SFB", items: [L("im-infection")(), L("im-cytokines")(), L("im-tolerance")()] },
   { titleHe: "חדירות המעי ותאי הגזע של המעי", items: [L("sh-digestion")(), L("sc-adult")()] },
   { titleHe: "מיקרוביום וסרטן", items: [L("ca-immunology")()] },
 ], named(" בשחזורים: ניסויים בעכברים נטולי חיידקים וחומצות שומן קצרות."));
@@ -279,8 +283,9 @@ export const biuMicrobiomeHostPlan = plan("biu-microbiome-host", [
 export const biuReproductionPlan = plan("biu-reproduction", [
   { titleHe: "קביעת מין ראשונית ושניונית ביונקים", items: [L("hg-sex-determination")()] },
   { titleHe: "ציר הרבייה והמחזור", items: [L("en-hpg")(), L("en-reproduction")()] },
-  { titleHe: "גמטוגנזה והפריה", items: [L("sh-gametogenesis-fertilization")()] },
-  { titleHe: "חלוקות ראשונות, החלטת הגורל הראשונה וההיריון", items: [L("sc-embryonic")(), L("en-pregnancy")()] },
+  { titleHe: "גמטוגנזה, PGC והפריה; מניעת פוליספרמיה והפריה בקיפוד ים", items: [L("sh-gametogenesis-fertilization")(), L("z-embryology")()] },
+  { titleHe: "מורפוגנים ואנהנסרים בהתמיינות", items: [L("dv-principles")(), L("gx-cis-elements")()] },
+  { titleHe: "חלוקות ראשונות, החלטת הגורל הראשונה, השרשה וההיריון", items: [L("sc-embryonic")(), L("dv-vertebrate-axes")(), L("en-pregnancy")()] },
   { titleHe: "שיבוט, תאי ESC ו-iPSC", items: [L("sc-reprogramming")()] },
   { titleHe: "שיטות: cre/loxP ומדידת RNA", items: [L("sh-transgenic-mice")(), L("gx-expression-data")()] },
 ], named(" שחזורים מ-2021 עד תשפ\"ו."));
@@ -290,7 +295,7 @@ export const biuHematologicMalignanciesPlan = plan("biu-hematologic-malignancies
   { titleHe: "טרנסלוקציות בלוקמיות: BCR-ABL ו-PML-RARA", items: [L("ca-oncogenes")(), L("dg-gleevec")()] },
   { titleHe: "לימפומות: תאי B, מרכז הנבט ו-somatic hypermutation", items: [L("im-b-cells")(), L("im-ig-genetics")()] },
   { titleHe: "מיאלומה נפוצה ונוגדנים לטיפול", items: [L("dg-targeted-antibodies")()] },
-  { titleHe: "אבחון ותסמונות נטייה: Fanconi", items: [L("hg-diagnosis")(), L("mol-repair")()] },
+  { titleHe: "אבחון ותסמונות נטייה: Fanconi", items: [L("hg-diagnosis")(), L("ub-genome")(), L("mol-repair")()] },
 ], named(" שחזורים מ-2012 עד 2022."));
 
 export const biuIonChannelsPlan = plan("biu-ion-channels", [
@@ -302,16 +307,19 @@ export const biuIonChannelsPlan = plan("biu-ion-channels", [
 ], named(" שחזורים עד 2019."));
 
 export const biuHumanMachinePlan = plan("biu-human-machine", [
-  { titleHe: "מערכת העצבים: מבנה וקורטקס", items: [L("nb-anatomy-senses")()] },
+  { titleHe: "מערכת העצבים: מבנה, קורטקס, קרומי המוח ונוזל השדרה", items: [L("nb-anatomy-senses")(), L("ph-membrane-potential")()] },
   { titleHe: "גירוי נוירונים באלקטרודה: זרם קיבולי ופאראדי", items: [L("ph-action-potential")(), L("nb-methods")()] },
   { titleHe: "ראייה ביונית: שתלי רשתית וקורטקס", items: [L("sh-special-senses")()] },
   { titleHe: "ממשקי מוח-מחשב לתנועה", items: [L("sh-motor-control")(), L("sh-neural-networks")()] },
+  { titleHe: "גירוי מוחי עמוק בפרקינסון", items: [L("nb-neurodegeneration")()] },
 ], named(" שחזור 2022."));
 
 export const biuBiospherePlan = plan("biu-biosphere", [
   { titleHe: "אנרגיה לחיים: קרינה והמקור ליסודות", items: [L("ev-origins")()] },
   { titleHe: "פוטוסינתזה ויעילותה", items: [L("pp-light-reactions")(), L("met-photosynthesis")()] },
   { titleHe: "זרימת אנרגיה ומחזורים ביוגיאוכימיים", items: [L("ec-energy-flow")(), L("ec-biogeochemical")()] },
+  { titleHe: "אדפטציה ואקלימציה", items: [L("ec-adaptations")()] },
+  { titleHe: "הכחדות המוניות ותיארוך", items: [L("ev-animals")(), L("ev-origins")()] },
   { titleHe: "ביומות, אקלים והשפעת האדם", items: [L("ec-biomes")(), L("ec-human-impact")()] },
 ], named(" שחזור 2022: 25 שאלות, מחשבון."));
 
@@ -326,12 +334,14 @@ export const biuWholeOrganismPlan = plan("biu-whole-organism", [
   { titleHe: "מודלים של בעלי חיים: זבוב, נמטודה, דג וטוניקטה", items: [L("dv-fly-axes")(), L("dv-worm")(), L("z-chordates")()] },
   { titleHe: "גני Hox", items: [L("dv-hox")()] },
   { titleHe: "גנטיקה קדימה ומוטגנזה", items: [L("dv-genes")(), L("sh-transgenic-mice")()] },
-  { titleHe: "שעונים ביולוגיים במודלים", items: [L("sh-animal-clocks")()] },
+  { titleHe: "שעונים ביולוגיים במודלים; קריפטוכרום", items: [L("sh-animal-clocks")(), L("pp-photoreceptors")()] },
+  { titleHe: "אופטוגנטיקה וכלי מחקר בארבידופסיס", items: [L("nb-methods")(), L("pp-research-tools")()] },
+  { titleHe: "מודל לתסמונת Kallmann", items: [L("en-hpg")()] },
   { titleHe: "מודלים של מחלות: אלצהיימר", items: [L("nb-neurodegeneration")()] },
 ], named(" שחזורים 2013 ו-2023."));
 
 export const biuAdvancedGeneticsPlan = plan("biu-advanced-genetics", [
-  { titleHe: "סריקות גנטיות וקטלניות סינתטית", items: [L("dv-genes")(), L("mol-repair")()] },
+  { titleHe: "סריקות גנטיות, קומפלמנטציה וקטלניות סינתטית", items: [L("dv-genes")(), L("nature-of-gene")(), L("mol-repair")()] },
   { titleHe: "CRISPR ככלי", items: [L("gx-crispr-tools")()] },
   { titleHe: "טיפול ברמת DNA וברמת RNA", items: [L("sh-gene-therapy")(), L("gx-ncrna")()] },
   { titleHe: "גנומיקה של תאים בודדים", items: [L("bi-singlecell")()] },
@@ -364,5 +374,5 @@ export const biuTranscriptionControlPlan = plan("biu-transcription-control", [
   { titleHe: "זרחון ה-CTD", items: [L("mol-transcription-euk")()] },
   { titleHe: "מוטיבים קושרי DNA", items: [L("gx-transcription-factors")()] },
   { titleHe: "כרומטין ושעתוק", items: [L("mol-chromatin")(), L("gx-chromatin-modifications")()] },
-  { titleHe: "שיטות: EMSA, ChIP וגנים מדווחים", items: [L("mol-transcription-methods")(), L("gx-genomic-tracks")()] },
+  { titleHe: "שיטות: טיהור חלבונים, EMSA, ChIP וגנים מדווחים", items: [L("protein-methods")(), L("mol-transcription-methods")(), L("gx-genomic-tracks")()] },
 ], named(" סיכום סטודנטים ישן (2013) ושחזור 2019."));
