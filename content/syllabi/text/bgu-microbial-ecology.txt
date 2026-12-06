@@ -1,0 +1,50 @@
+===== Ben-Gurion annual course catalog · 205.2.2123 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.2.2123
+	:מספר קורס
+אקולוגיה מיקרוביאלית - תיאוריה ושאלות עדכניות
+	:שם קורס
+Microbial ecology - theory and current questions
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2025
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+65
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מטרות הקורס: הקורס יעסוק בנושא אקטואלי בעל חשיבות גוברת בימינו: יחסי הגומלין בין אורגניזמים מיקרוביאליים ובינם לבין סביבתם. התלמידים בקורס יתוודעו לשאלות יסוד בהקשר של יחסים אלו, וביניהם : הגדרת מין בקרב אורגניזמים מיקרוביאליים, מושג הנישה האקולוגית, יחסי גומלין חיוביים ושליליים בין מיקרואורגניזמים, וקשרים סימביוטיים בין המיקרוארוגניזם לסביבתו, בעיקר בתוך מאכסנים רב-תאיים . הסטודנטים בקורס יפגשו מגוון של עקרונות אקולוגיים אשר לאורם ניתן לנתח מערכות אקולוגיות שכאלו, לחזות תפקוד ואף לנסות ולהציע דרכים לשינוי מבנה האוכלוסיה לעבר מצב רצוי של המאכס
+
+	:תקציר
+
+
+This course addresses a highly contemporary and increasingly important topic: interactions between microorganisms and their environments. Students will explore key questions surrounding these relationships, including the definition of microbial species, the ecological niche concept, positive and negative microbe-microbe interactions, and interactions between microorganisms and their environments, with a specific emphasis on animal hosts. Throughout the course, students will become acquainted with diverse ecological principles, providing a framework for analyzing complex ecological systems. They will learn to predict the functions of these systems and suggest interventions to shift microbial communities toward promoting a desired host state. By delving into these critical areas, students will gain a comprehensive understanding of microbial ecology and its profound implications for ecological systems, health, and disease. This course not only fosters academic knowledge but also inspires creative and individual thinking, equipping students with the tools to tackle real-world challenges in microbial ecology.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

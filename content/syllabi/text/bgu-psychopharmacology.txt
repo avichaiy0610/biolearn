@@ -1,0 +1,55 @@
+===== Ben-Gurion annual course catalog · 205.1.7913 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.7913
+	:מספר קורס
+פסיכופרמקולגיה
+	:שם קורס
+Psychopharmacology
+	:שם לועזי
+ 
+	:סטטוס
+3.00
+	:שעות שבועיות
+2.50
+	:נקודות זכות
+2015
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.9161   פיזיולוגיה של בע"ח   קורס קדם
+
+תואר ראשון, מדעי החיים, דו מחלקתי, מדעי הקוגניציה והמוח
+419.1.3000   נוירופיזיולוגיה של מערכות   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מטרת הקורס הנה ללמוד את יסודות הפרמקולוגיה ומנגנון הפעולה הביולוגי של תרופות פסיכאטריות וטיפולים נוירוביולוגיים אחרים. הקורס יעסוק בחקר מנגנונים המוחיים העומדים בבסיסן של מחלות נפש ויתמקד בטיפול הפרמקולוגי בהן כגון נוגדי דיכאון, תרופות אנטי-פסיכוטיות ותרופות הרגעה. יושם דגש על הנוירוטרנסמיטרים הראשיים במערכת העצבים ותפקידם בויסות מצבי רוח, התמכרות, שינה ועוד.
+
+	:תקציר
+
+
+Course description The purpose of this course is to study basic concepts in pharmacology and the mechanism of action of psychiatric medications and other neurobiological treatments. The course will deal with neural mechanisms underlying mental disorders and will focus on the pharmacological treatments such as antidepressants, anxiolytic and antipsychotic drugs. I will put special emphasis on the main neurotransmitters and their role in regulating mood, addiction, sleep and other mental states.
+
+	:תקציר לועזי
+
+Iversen LL, Iversen SD, Bloom FE, Roth, RH. Introduction to Neuropharmacology Oxford University Press 2009 Meyer JS and Quenzer LF (2005): Psychopharmacology: Drugs, the brain and behavior. Sinauer Associates, Inc., Sunderland, MA.
+
+	:ביבליוגרפיה

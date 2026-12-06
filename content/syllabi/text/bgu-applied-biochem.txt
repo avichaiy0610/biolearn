@@ -1,0 +1,50 @@
+===== Ben-Gurion annual course catalog · 205.1.9781 · year 2026 =====
+2026 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9781
+	:מספר קורס
+ביוכימיה יישומית למחקר ותעשיה
+	:שם קורס
+Syllabus Applicative Biochemistry for Research and Industry
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2025
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ו       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+הנושאים העיקריים שיכוסו בקורס: 1) מאגרי מידע של חלבונים ? מציאת רצף חומצות אמיניות ותכונות, מבנה שניוני, מודיפיקציות לאחר תרגום, דמיון לחלבונים אחרים (הומולוגים ואורתולוגים) מבנה שלישוני (ניסיוני או מצופה) 2) מודל אטומי של חלבון ? איך בוחנים? תוכנות לצפייה במבנים, אנליזה של המבנה, בחינת אינטרקציות בין מולקולות חלבון או ליגנדים, השוואה למבנים אחרים ובדיקת השמירות של המבנה 3) מערכות ביטוי ? עקרונות כלליים, אופטימיזציה של תנאי הביטוי, ביטוי בחיידקים ובמערכות עילאיות 4) ניקיון והפרדת חלבונים 5) נוגדנים ? מבנה ותפקיד חלקי הנוגדן השונים, תהליך ההיווצרות הטבעי לעומת הפיתוח הטכנולוגי, שימוש בנוגדנים במחקר ובתעשייה 6) התאמת חלבון לתעשייה ? ייצוב חלבון, שיפור פעילות, שינוי אורגניזם (אימונוגניות) 7) איפיון כמותי וספקטרוסקופי של חלבונים 8) איפיון אינטרקציות בין מקרומולקולות - תיאוריה ושיטות
+
+	:תקציר
+
+
+Main subjects covered in the course: 1. Protein databases ? amino acid sequence and properties, secondary structure, post-translational modifications, similarity to other proteins, tertiary structure (experimental or predicted) 2. How to examine an atomic model of a protein? Software, structure analyses, interactions between molecules, comparison to other structures and examining structure conservation 3. Protein expression systems ? general principles, optimization of expression conditions, expression in bacteria and higher systems 4. Protein purification 5. Antibodies ? structure and function of the various antibody components, natural and synthetic antibodies, usage of antibodies in research and industry 6. Adapting a protein to the industry ? stabilization, activity improvement, and cross reactivity 7. Quantitative and spectroscopic characterization of proteins 8. Characterization of interactions between macromolecules ? theory and methods
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

@@ -1,0 +1,50 @@
+===== Ben-Gurion annual course catalog · 205.1.6111 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.6111
+	:מספר קורס
+גנטיקה ובקרה ביטוי גנים
+	:שם קורס
+Functional Genomics and Gene Rngulation
+	:שם לועזי
+ 
+	:סטטוס
+2.50
+	:שעות שבועיות
+2.50
+	:נקודות זכות
+2017
+	:עדכון אחרון בשנת
+שעור  -    2.50 שעות, 2.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.3491   ביולוגיה מולקולרית   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+הקורס יעסוק בנושאים הבאים: מבוא לשעתוק, הגרעין ומבנה הגנום, אלמנטים רגולטוריים בגנום (promoter, enhancers, repressors, insulators), הכרומטין והמבנה התלת מימדי שלו בגרעין, מנגנוני בקרה נוספים: מטילציה ומודיפיקציות על הכרומטין, רנ"א שאינו מקודד, התפקיד של פקטורי שעתוק ואפיגנטיקה בבקרה גנומית, גישות חישוביות וניסוייות במחקר של בקרה גנומית. כמו כן נעסוק ברשתות בקרה גנומיות ואבולוציה, בתפקיד של בקרה גנומית בהתפתחות האורגניזם וכיצד פגיעה בבקרה יכולה לגרום למחלות באדם.
+
+	:תקציר
+
+
+The course will focus on the following topics: 1. Introduction to transcription. 2. The nucleus and genome structure. 3. Gene regulatory elements: promoter, enhancers, repressors, insulators. 4. Chromatin structure and high order chromatin organization. 5. DNA methylation and histone modifications. 6. Noncoding RNA in gene regulation. 7. Transcription factors and epigenetics in gene regulation. 8. Computational approaches: comparative genomics and motif search and genome browsers. 9. Experimental approaches: ChIP-seq, DNase-seq, chromatin conformation capture, chromatin interaction analysis, massively parallel reporter assay. 10. Gene regulatory networks and evolution aspects of gene regulation. 11. Gene regulation during development. 12. The role of gene regulation in human disorders.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

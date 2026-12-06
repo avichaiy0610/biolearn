@@ -1,0 +1,53 @@
+===== Ben-Gurion annual course catalog · 205.1.7112 · year 2026 =====
+2026 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.7112
+	:מספר קורס
+מבוא לאקולוגיה התנהגותית
+	:שם קורס
+Introduction to Behavioral Ecology
+	:שם לועזי
+ 
+	:סטטוס
+5.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2012
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+סיור  -    2.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.3111   מבוא לאקולוגיה   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ו       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מיועד ל: תלמידי תואר ראשון- שנה ב' (קורס בחירה מוגברת מחלקתית ובמגמה לאקולוגיה) אופן הוראה: 2 שעות הרצאה + 1 שעת תרגול שבועיות; 2 סיורי שדה בימי שישי הקורס מוגבל ל-50 משתתפים (קיבולת של אוטובוס לסיורים) קביעת ציון: בחינה : 50%, הצעת מחקר קצרה (750 מילים): 30%, הגשה של 4 תרגילים: 20% הקורס יציג את הנושאים המרכזיים של האקולוגיה ההתנהגותית, יקנה לתלמידים כלים להעמקה עצמית בתחום ויתרגל שיטות עבודה המשמשות במחקרים של אקולוגיה התנהגותית. בקורס יושם דגש על השיטה ההשואתית (Comparative Method) לבחינת היפותיזות באקולוגיה התנהגותית. למרות שבקורס יוצגו דוגמאות מקבוצות שונות של בעלי חיים, הקורס ידגיש דוגמאות ממשפחת הסוסיים (סוסים, זברות, פראים וחמורים). לקבוצה זאת יש את אחד העצים הפילוגנטיים השלמים ביותר והוא ניבנה על פי המאובנים הרבים שנמצאו ואפשרו את שיחזור המהלך האבולוציוני בקבוצה. כמו כן, המינים החיים כיום במשפחת הסוסיים חיים בסביבות שונות ומאפשרים לבצע השוואות לבחינת הגורמים העומדים מאחורי ההבדלים בין המינים ואף בין אוכלוסיות של מין אחד הנמצאות בסביבות אקולוגיות שונות. הנושאים שילמדו בקורס: 1. מה זאת אקולוגיה התנהגותית; 2. האבולוציה של משפחת הסוסיים; 3. קבלת החלטות על ידי הפרט; 4. תחרות על משאבים; 5. טורפים ונטרפים; 6. החיים בקבוצה; 7. האונטוגנזה של ההתנהגות; 8. חושים ותקשורת בין פרטים; 9. תוקפנות וקואליציות תוך מינית; 10. התנהגות מינית ורביה; 11. מבנה חברתי; 12. חברתיות והתנהגות בסוסים לתועלת האדם; 13. כיצד כותבים הצעת מחקר. קריאה: 1. Krebs, J. R. & N. B. Davies, 1993, An Introduction to Behavioural Ecology, Blackwell, Oxford. 2. Mills, D. & K. Nankervis, 1999, Equine Behaviour: Principles & Practice, Blackwell, Oxford. 3. Berger, J. 1986, Wild Horses of the Great Basin: Social Competition and Population Size, The Univ. of Chicago Press, Chicago.
+
+	:תקציר
+
+
+For: B.Sc., second year Teaching: 2 hours of lecture + 1 hour of exercise per week;2 field trips on Friday The course is limited to 50 students Grading: Final exam: 50%; sort research proposal (up to 750 words): 30%; 4 assignments: 20% The course will present the central topics in Behavioral Ecology, will provide the students with tools for further deepening their understanding in the discipline and will train them in using methods used in Behavioral Ecology studies. The course will emphasize the use of the Comparative Method to test hypotheses in Behavioral Ecology. Although the course will present examples from a variety of animal taxons, we will emphasize examples from the Equids (horses, zebras, wild asses and donkey). This group has one of the most complete phylogenetic trees and it is based on the rich fossil record of the ancestors of the extant equids, enabling the reconstruction of the evolutionary history of the group. In addition, the extant species in the Equid family live in diverse environments and enable comparisons for the identification of factors that may explain the differences between species and even between different populations of the same species found at different ecological environments. The topics taught in the course: 1. What is Behavioral Ecology; 2. The Evolution of the Equid family; 3. Decision making by the individual; 4. Competition over resources; 5. Predators and prey; 6. Life in a group; 7. The ontogeny of behaviors; 8 Senses and communication; 9. Intraspecific aggression and coalitions; 10. Sexual behavior and reproduction; 11. Social structure; 12. Humans and the sociality and behavior of horses; 13. Writing a research proposal.
+
+	:תקציר לועזי
+
+Reading: 1. Krebs, J. R. & N. B. Davies, 1993, An Introduction to Behavioural Ecology, Blackwell, Oxford. 2. Mills, D. & K. Nankervis, 1999, Equine Behaviour: Principles & Practice, Blackwell, Oxford. 3. Berger, J. 1986, Wild Horses of the Great Basin: Social Competition and Population Size, The Univ. of Chicago Press, Chicago.
+
+	:ביבליוגרפיה

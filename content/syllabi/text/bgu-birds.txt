@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 205.1.9141 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9141
+	:מספר קורס
+אקולוגיה של עופות
+	:שם קורס
+Avian Ecollgy
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+2.50
+	:נקודות זכות
+2014
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+סיור  -    2.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.3111   מבוא לאקולוגיה   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+אקולוגיה של עופות: שעתיים הרצאה שבועית ועוד שני סיורים במהלך הסמסטר )אגם ירוחם, שמורת להב(. הקורס יעסוק בחקר התפוצה, השפע, וההתנהגות של עופות, עם דגש על ייחודה של מחלקת העופות בקרב שאר מחלקות בעלי החיים, הנגזר מאופן וכושר התנועה הגבוה המאפיין את המחלקה. הקורס ידגיש את חשיבות העופות מבחינה אקולוגית ותרבותית, יפרט את סביבות המחייה ובתי הגידול של ) עופות, ויתאר את השיטות לחקר עופות. יילמדו הנושאים הבאים: 1( טקסונומיה ואבולוציה 2 אקולוגיה התנהגותית: ברירה זוויגית, ברירת בית גידול ושיחור מזון. 3( מערכות סוציאליות: טריטוריאליות כנגד מושבתיות. 4( קינון ורבייה עם דגש על גודל התטולה האופטימלי. 5( מחזורי חיים ואוכלוסיות, מלכודות אקולוגיות ואבולוציוניות. 6( מבנה והרכב חברת העופות אינטראקציות ? בין מינים. 7( האקולוגיה של הנדידה והחנייה. 8 מקרואקולוגיה: מגוון המינים, דגמי תפוצה שפע בסקאלות רחבות 9( אקולוגיה יישומית, ממשק ושמירת טבע.
+
+	:תקציר
+
+
+Avian Ecology ? 2 hour weekly Lecture + two filed trips (Yeruham lake, Lahav nature reserve) The course will focus on the study of bird abundance, distribution and behavior, emphasizing the uniqueness of the Aves class among the other classes given the high mobility of birds. The course will highlight the cultural and ecological importance of birds, specifying bird environments and habitats, and describing special methods in avian studies. The following topics will be discussed: 1) Evolution and taxonomy 2) Behavioral ecology: sexual selection, habitat selection and optimal foraging. 3) Social systems: territoriality vs. coloniality. 4) Breeding and reproduction, with special attention to optimal clutch size. 5) Population ecology, life histories, ecological and evolutionary traps. 6) Community structure and composition ? inter-specific interactions. 7) Bird migration and stopover ecology 8) Macro-ecology ? species diversity and large scale patterns of abundance and distribution 9) Applied ecology, management and conservation.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

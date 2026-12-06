@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 369.2.6473 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+הנדסת ביוטכנולוגיה
+	:מחלקת אם
+369.2.6473
+	:מספר קורס
+מקרוסקופית אור והדמאה דיגיטלית+מעבדה
+	:שם קורס
+Light Microscope and Digital Imaging_Lab
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.50
+	:נקודות זכות
+2004
+	:עדכון אחרון בשנת
+שעור ומעבדה  -    3.00 שעות, 3.00 נק"ז
+מעבדה  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מושגי יסוד באופטיקה, אור כגלים וכחלקיקים, עקרונות הדמאה אופטית, עקרונות הארה במיקרוסקופיה, עדשות, מראות, מנסרות, מסננים, מקטבים, NA, רזולוציה, גבול הדיפרקציה, וכו'. מרכיבי המיקרוסקופ: מקורות אור, קונדנסר, אובייקטיבים, אוקולרים, דיאפרגמות. מיקרוסקופ העברה והחזרה, מיקרוסקופ הפוך. מיקרוסקופיה מיוחדת: פאזה, DIC, פלואורסנציה, סטריאוסקופית, קונפוקלית, רב-פוטונית, החזרה פנימית מלאה. גלאי אור: פוטודיודות, פוטומולטיפליירים, מצלמות CCD. עקרונות הדמאה דיגיתלית: D/A, A/D, הצגת תמונות דיגיטליות, פסאודו-צבע, פעולות מתמטיות על תמונות, פילטרים דיגיטליים.
+
+	:תקציר
+
+
+Basic concepts in optics, light as waves and particles, principles of optical imaging, principles of illumination in microscopy, lenses, mirrors, prisms, filters, polarizers, N.A., resolution, diffraction limit, etc. Microscope components: light sources, condensers, objectives, oculars, diaphragms. Transmission and reflection microscopes.Specialized microscopy techniques: phase, DIC, fluorescence, stereoscopic, confocal, multi-photon, Total Internal Reflection.Light sensors: photodiodes, photomultipliers, CCD cameras.Priniciples of Digital imaging: A/D, D/A, digital image display, pseudo-color, mathematical operations on digital images, digital filtering.
+
+	:תקציר לועזי
+
+Introduction to light microscopy / Savile Bradbury, Brian Bracegirdle, QH 205.2.B66 Fundamentals of light microscopy and electronic imaging / Douglas B. Murphy, QH 211.M87
+
+	:ביבליוגרפיה

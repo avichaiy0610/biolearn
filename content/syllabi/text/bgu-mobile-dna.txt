@@ -1,0 +1,49 @@
+===== Ben-Gurion annual course catalog · 205.1.3711 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.3711
+	:מספר קורס
+ד.נ.א נייד
+	:שם קורס
+Mobile DNA
+	:שם לועזי
+ 
+	:סטטוס
+3.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2021
+	:עדכון אחרון בשנת
+שעור  -    3.00 שעות, 3.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+DNA נייד - מטרת הקורס הינה הבנת מנגנוני העדר יציבות בגנום. הקורס יכלול לימוד על הסוגים השונים של אלמנטים ניידים בגנום (טרנספוזונים), הרכבם, מנגנוני תנועתם, תכולתם בגנומים השונים ותפקידם המיידי והאבולוציוני בגנום.
+
+	:תקציר
+
+
+Mobile DNA - The aim of the course is to understand the genome instability. The course will include the types of mobile elements (transposons), their structure, transposition mechanisms, their fraction in the various genomes and their direct and evolutionary role in the genome.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

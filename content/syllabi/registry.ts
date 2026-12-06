@@ -55,6 +55,18 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["bgu-animal-physiology", "205.1.9161"], ["bgu-biochem-b", "205.1.9181"], ["bgu-genetic-engineering", "205.1.9191"],
     ["bgu-evolution", "205.1.3171"], ["bgu-bioinformatics", "205.1.9531"],
     ["bgu-probability", "205.1.1131"], ["bgu-statistics", "205.1.4971"],
+    // electives, catalog 2026 tables 3 and 5 (added 2026-12-06, phase B)
+    ["bgu-ecology-b", "205.1.3211"], ["bgu-birds", "205.1.9141"], ["bgu-israel-ecosystems", "205.1.9212"],
+    ["bgu-behavioral-ecology", "205.1.7112"], ["bgu-plants-humans", "205.1.4561"], ["bgu-plant-natural-products", "205.1.5022"],
+    ["bgu-mobile-dna", "205.1.3711"], ["bgu-gene-regulation", "205.1.6111"], ["bgu-applied-genetics", "205.1.7141"],
+    ["bgu-proteins-enzymes", "205.1.2381"], ["bgu-toxins", "205.1.9481"], ["bgu-membrane-transport", "205.1.1911"],
+    ["bgu-applied-biochem", "205.1.9781"], ["bgu-psychopharmacology", "205.1.7913"], ["bgu-neural-networks", "205.1.7924"],
+    ["bgu-intro-neuro", "205.1.1671"], ["bgu-bacterial-genetics", "205.1.1621"], ["bgu-microbial-ecology", "205.2.2123"],
+    ["bgu-microbial-ecology-comp", "205.2.2124"], ["bgu-cell-b", "205.1.9012"], ["bgu-immunology", "205.1.2151"],
+    ["bgu-endo-development", "205.1.2031"], ["bgu-mammals", "205.1.3041"], ["bgu-plant-world", "205.1.2141"],
+    ["bgu-population-ecology", "205.2.1601"], ["bgu-spatial-ecology", "205.2.8031"], ["bgu-symmetry", "205.1.9101"],
+    ["bgu-peptides", "369.2.5061"], ["bgu-sensorimotor", "419.1.3000"], ["bgu-applied-bioinformatics", "205.2.9213"],
+    ["bgu-epidemic-viruses", "470.2.5056"], ["bgu-microscopy", "369.2.6473"],
   ]),
   // Haifa — course name as linked on the department's course list
   ...t("haifa", [

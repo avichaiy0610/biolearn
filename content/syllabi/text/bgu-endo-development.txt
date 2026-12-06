@@ -1,0 +1,54 @@
+===== Ben-Gurion annual course catalog · 205.1.2031 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.2031
+	:מספר קורס
+אנדוקרינולוגיה והתפתחות עוברית
+	:שם קורס
+Endocrinology and embryonic development
+	:שם לועזי
+ 
+	:סטטוס
+2.00
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2025
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.9171   ביוכימיה א   קורס קדם
+205.1.9161   פיזיולוגיה של בע"ח   קורס קדם
+205.1.9011   התא   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+מכללה האקדמית אחווה
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+דיון עדכני בנושא "מהו הורמון". גישות באנדוקרינולוגיה השוואתית. סקירה של בלוטות עיקריות ושל הורמונים ביונקים, בפרוקי רגליים וצמחים. מנגנוני פעולה של הורמונים דרך שליח משני. רצפטורים ממברנליים. מנגנון פעולה של הורמונים החודרים לתא. רצפטורים גרעיניים. אבולוציה של הורמונים, פרומונים ואללוכימיכלים. שיטות מחקר במגוון מערכות באנדוקרינולוגיה. סוכרת כדוגמא להפרעה במערכת האנדוקרינית. דוגמאות להתערבויות באנדוקרינולוגיה שימושית.
+
+	:תקציר
+
+
+Updated discussion on: what is a hormone? and Comparative endocrinology. Central endocrine glands and hormones in mammalians, arthropods and plants. Hormonal action through second messengers. Membrane receptors. Cellular action of penetrating hormones. Nuclear receptors. Evolution of hormones, pheromones and allelochemicals. Scientific methods in endocrinology. Diabetes as an example for endocrine abnormalities. Applied and environmental endocrinology.
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Endocrinology of selected invertebrate types. H. Laufer, and R. G. H. Downer, Eds., Alan R. Liss, Inc. NY. 1987. 2. Textbook of Endocrinl Physiology. James E. Griflin and Sergio R. Ojeda. Oxford University Press 1996. 3. Hormones. Narman and Litwack, Academic Press, 1997.
+
+	:ביבליוגרפיה

@@ -1,0 +1,53 @@
+===== Ben-Gurion annual course catalog · 419.1.3000 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי העצב
+	:מחלקת אם
+419.1.3000
+	:מספר קורס
+נוירופיזיולוגיה של מערכות
+	:שם קורס
+Systems Neurophysiology
+	:שם לועזי
+ 
+	:סטטוס
+2.00
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2022
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+מטלות הקורס: ההרצאות יכללו דיון במאמרים מהשנים האחרונות. הסטודנטים נדרשים לקרוא בעצמם את המאמרים הנידונים. הזמן הנדרש לעבודה עצמית בבית: ההערכה היא שכדי לעבור על החומר הנלמד ולהכין את מטלות הבית ידרשו בממוצע שעתיים בשבוע.
+
+	:מטלות בקורס
+019.1.0036   נוירופיזיולוגיה של מערכות   קורס זהה
+419.1.0003   נוירופיזיולוגיה תאית   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+תיאור הקורס: הקורס יעסוק במנגנוני פעולה של מערכת העצבים המרכזית לביצוע פעולותיה השונות והמגוונות. הדגש יושם על מערכות החושים השונות תוך לימוד הדומה והמיוחד לכל מערכת. ההתמקדות תהיה בבעיות ספציפיות, מהתמרה חושית ועד התמצאות במרחב. הקורס יתבסס במידה רבה על ידע מוקדם וידגיש את החידושים במחקר בשנים האחרונות. מטרות הקורס: הרחבת והעמקת הידע במדעי המוח להכרות עם אופן פעולתן של רשתות נוירונליות המבצעות תפקיד נתון, תוך התבססות על ידע של פיזיולוגיה תאית שנרכש בקורס הקודם. יעדי הקורס: להקנות לסטודנטים ידע מעמיק ויכולת לקרוא מאמרים חדשניים בתחום הפיזיולוגיה של מערכות המוח השונות. תשומות למידה: עם סיום הקורס בהצלחה הסטודנט ידעו הסטודנטים: ? להבין את מנגנוני ההתמרה באברי החישה. ? להכיר את הידוע היום על עיבוד הנתונים במערכת העצבים המרכזית. ? להכיר דוגמאות למנגנונים מפקחי ? התנהגות בסיסית, כמו אכילה או התמצאות מרחבית. ? לקרוא באופן ביקורתי אינפורמציה מחקרית חדשה המתפרסמת בעיתונות או בתקשורת. נהלי נוכחות: הנוכחות בהרצאות אינה חובה. אופן ההוראה: הרצאות פרונטליות. הערכת הסטודנטים בקורס: בחינה בכתב בסוף הסמסטר - 100% __________
+
+	:תקציר
+
+
+Course Description: The course will teach the various mechanisms by which the CNS performs its many roles. It will emphasize on the sensory systems while highlighting similarities and differences. The focus will be on example specific issues, from sensory transduction to spatial localization. The course is based on existing knowledge and expands on the timely research and novel findings. Aims of the module: expansion of knowledge in Neuroscience, to understanding of the operation of complex neuronal networks performing a certain task. Objectives of the module: enable the students to tackle recent research in the field. Learning outcomes of the module: On successful completion of the course, the student should know: ? Understand the mechanisms of transduction in the sensory organs. ? Encounter current knowledge of data processing in the CNS. ? Learn examples of mechanisms behind basic behavior such as eating or spatial navigation. ? Read critically novel information in the scientific literature or the media. Attendance regulation: Attendance to the frontal lectures is not obligatory. Teaching arrangement and method of instruction: Instruction in the course is based on frontal lectures.
+
+	:תקציר לועזי
+
+רשימת קריאה: קריאת חובה: הרצאות, חומר עזר ומאמרים יועלו על אתר הקורס. קריאת רשות: Bear, Connors, Paradiso / Neuroscience: Exploring the Brain, 3rd edition (relevant chapters). http://www.ncbi.nlm.nih.gov/books/NBK10799/?term=neuroscience *כל חומרי ועזרי הלמידה יהיו זמינים לסטודנטים באתר הקורס/ בספריה/ במחלקה/ במאגרי מידע אלקטרונים הזמינים לסטודנטים באב"ג
+
+	:ביבליוגרפיה

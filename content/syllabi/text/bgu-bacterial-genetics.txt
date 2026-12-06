@@ -1,0 +1,56 @@
+===== Ben-Gurion annual course catalog · 205.1.1621 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.1621
+	:מספר קורס
+גנטיקה של חיידקים
+	:שם קורס
+Bacterial Genetics
+	:שם לועזי
+ 
+	:סטטוס
+5.00
+	:שעות שבועיות
+4.00
+	:נקודות זכות
+2021
+	:עדכון אחרון בשנת
+שעור  -    3.00 שעות, 3.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.1611   יסודות הגנטיקה   קורס קדם
+205.1.1071   מיקרוביולוגיה   קורס קדם
+205.1.9051   ביוכימיה ב 2   קורס קדם
+205.1.9171   ביוכימיה א   קורס קדם
+205.1.9181   ביוכימיה ב   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+אנזימים במטבוליזם תאי. הגן כמצפין אינפורמציה לחלבון. התפתחות המושג "גן". מוטציות בקטריאליות: להתססת סוכרים, לאוקסוטרופיה, לעמידות לתרופות, לעמידות לבקטריופאג'ים, מוטציות פליאומורפיות, מוטציות סופרסוריות, מוטציות ליתאליות-מותנות. מבחן הפלוקטואציות (קיום פריאדפטיבי של מוטציות באוכלוסיה). מוטציה ורברסיה. אנליסה של מסלולים מטבוליים. טרנספורמציה. קוניוגציה. ליזוגניות וטרנסדוקציה. מיפוי גנטי בחיידקים. רקומבינציה בבקטריופאג'ים. המבנה העדין של הגן. פלסמידים בקטריאליים. וויסות פעולת הגן. מוטגנזה על-ידי גורמים כימיים ופיסיקאליים. אופרון הלקטוז ב- .Escherichia coli מערכות בקרה חיוביות ושליליות Attenuation .באופרון הטריפטופאן. "דיפרנציאציה" בבקטריופאג' יסודות ההנדסה הגנטית. .Host-Controlled Restriction and Modification
+
+	:תקציר
+
+
+Enzymes in Cell Metabolism. Refinements of the Concept "Gene". Bacterial Mutations: Sugar Fermentation; Auxotrophy; Resistance to Drugs and Bacteriophages; Pleiotropic; Suppressors; Conditional-Lethal. Pre-Adaptive Nature of Mutants. Reversion. Analysis of Metabolic Pathways. Phage Biology: Virulence and Lysogeny (Temperate Phage). Bacterial Plasmids. Recombination in Prokaryotes: Transformation; Conjugation; Transduction. Genetic Mapping. The Fine Structure of the Gene. Mutagenesis by Chemical and Physical Agents. Regulation of Gene Activity: the Lactose Operon; Catabolic Repression; Positive and Negative-Repression and Induction; the Tryptophane Operon; Attenuation; "Differentiation" in Temperate Bacteriophages (Lambda as a Model System). Genetics of Host-Controlled Restriction-Modification; Fundamentals of Genetic Engineering
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Stent, G.S. (and Calender, R.): Molecular Genetics. 1st (2nd) edition W.H. Freeman, 1971 (1978). 2. Maloy, S.R., Cronan, J.E. Jr., and Freifelder, D. : Microbiol Genetics. 2nd edition. Jones and Bartlett Publishers, Inc., 1994. 3. Strickberger, M.W.: Genetics. 3rd edition. Macmillan Publishing Com., 1985. 4. Lewin , B.: Genes V. Oxford University Press., 1994. ספרות נוספת תינתן במהלך הקורס.
+
+	:ביבליוגרפיה

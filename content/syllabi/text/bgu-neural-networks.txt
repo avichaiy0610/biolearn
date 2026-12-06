@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 205.1.7924 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.7924
+	:מספר קורס
+מבוא לרשתות נוירונים
+	:שם קורס
+Introduction to Neural Networks
+	:שם לועזי
+ 
+	:סטטוס
+2.50
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2022
+	:עדכון אחרון בשנת
+שעור  -    1.50 שעות, 1.50 נק"ז
+תרגיל  -    1.00 שעות, 0.50 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+קורס זה ממוקד בבסיס של חישוביות עצבית ולמידה. הקורס יכלול את מודל הופפילד כמודל לזיכרון אסוציאטיבי, רשתות מרובות שכבות, backpropagation, תיאוריות דינמיות של חישוביות עצבית וקידוד עצבי. קביעת ציון: במהלך הקורס יש 4 תרגילים עם 100% הגשה של פיהם ניתן הציון יחד עם מבחן סופי. המשקל של המבחן הסופי יהיה 50%.
+
+	:תקציר
+
+
+Course title: Computational models of neural networks This course is focused on the basis of neural computation and learning. This includes the Hopfield model as a model for associative memory, layered networks, backpropagation, dynamical theories of neural computation and neural coding
+
+	:תקציר לועזי
+
+Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems
+
+	:ביבליוגרפיה

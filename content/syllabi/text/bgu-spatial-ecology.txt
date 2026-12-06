@@ -1,0 +1,49 @@
+===== Ben-Gurion annual course catalog · 205.2.8031 · year 2026 =====
+2026 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.2.8031
+	:מספר קורס
+אקולוגיה מרחבית
+	:שם קורס
+Spatial Ecology
+	:שם לועזי
+ 
+	:סטטוס
+3.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2024
+	:עדכון אחרון בשנת
+שעור  -    3.00 שעות, 3.00 נק"ז
+
+	:אופני הוראה
+65
+	:ציון מעבר
+
+
+	:מטלות בקורס
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ו       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מטרת הקורס: אקולוגיה מרחבית בוחנת היבטים שונים של האופן שבו ההטרוגניות משפיעה על אוכלוסיות ומינים על פני קשקשים מרחביים וזמניים רחבים. אנו דנים בנושאי קנה מידה ביחס לתופעות אקולוגיות, תוך התמקדות במגוון בתי גידול והשפעות מבוססות אזור, כגון ביוגיאוגרפיה של איים ודינמיקה מטה-קהילתית. הקורס בוחן את ההשפעות של טלאים ובידוד על הישרדות הפרט והתמדה באוכלוסיה, הן באמצעות תהליכים בלתי תלויים בצפיפות ותלויים, כולל דינמיקה של מטה-אוכלוסיה ותפוסת טלאים. נושאים עיקריים: 1. ביוגיאוגרפיה של האי ושינויים אחרונים 2. דינמיקה של מטה-אוכלוסיה: הנחות ותנאים, מודל מינימלי, מודל לוינס, מודל התפשטות-גשם, מודל ליבה-לווין, מודל תפוסה 3. אוכלוסיות חלקיות ומבנה דמוגרפי: יבשת-אי, מקור-שקע 4. מטה-קהילות: פשרות מבוססות תחרות, פשרות בין טורף-טרף, מודל שונות-שיתופיות 5. מנגנוני הכחדה: מנגנונים דטרמיניסטים, מנגנונים סטוכסטיים, הכחדה הקשורה לשטח וגודל אוכלוסייה 6. אקולוגיה של נוף: עקרונות יסוד, קנה מידה, הטרוגניות, היררכיה 7. תהליכי נוף: גיאומטריה פרקטלית, תורת החלחול 8. מבוא למקרואקולוגיה
+
+	:תקציר
+
+
+Course Description: Spatial Ecology examines various aspects of how heterogeneity influences populations and species across broad spatial and temporal scales. We discuss scaling issues in relation to ecological phenomena, focusing on habitat diversity and area-based effects, such as island biogeography and metacommunity dynamics. The course explores the effects of patchiness and isolation on individual survival and population persistence, through both density-independent and -dependent processes, including metapopulation dynamics and patch occupancy. We analyze the mechanisms behind both deterministic and stochastic extinctions and the process of dispersal in natural systems. Using principles of landscape ecology, we investigate how interactions between local and landscape-scale processes impact species diversity and community structure. Finally, we examine random and neutral models to describe population and community patterns with large-scale null models. Main Topics: 1. Island Biogeography and Recent Modifications 2. Metapopulation Dynamics: Assumptions and Conditions, Minimal Model, Levins? Model, Propagule-Rain Model, Core-Satellite Model, Occupancy Model 3. Patchy Populations and Demographic Structure: Mainland-Island, Source-Sink 4. Metacommunities: Competition-Based Trade-offs, Predator-Prey Trade-offs, Variance-Covariance Model 5. Extinction Mechanisms: Deterministic Mechanisms, Stochastic Mechanisms, Area and Population Size-Related Extinction 6. Landscape Ecology: Basic Principles, Scaling, Heterogeneity, Hierarchy 7. Landscape Processes: Fractal Geometry, Percolation Theory 8. Introduction to Macroecology
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

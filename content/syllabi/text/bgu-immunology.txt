@@ -1,0 +1,52 @@
+===== Ben-Gurion annual course catalog · 205.1.2151 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.2151
+	:מספר קורס
+אימונולוגיה
+	:שם קורס
+Basic Immonology
+	:שם לועזי
+ 
+	:סטטוס
+3.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2005
+	:עדכון אחרון בשנת
+שעור ותרגיל  -    3.00 שעות, 3.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.9811   התא   קורס קדם
+205.1.9011   התא   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מבוא - מהי האימונולוגיה; אנטיגנים, ריאקציית אנטיגן נוגדן; נוגדנים מבנה. תיאוריית יצירת נוגדנים ברמת הגנים וברמת התא; המשלים; הבסיס התאי לתגובה החיסונית; חיסון טבעי וחיסון נרכש, תגובות חיסון תאיות, הצגת אנטיגן, תפקיד המערכה החיסונית בהדברת מחלות מדבקות; סבילות חיסונית; השתלה - אנטיגנים של השתלה, דחיית רקמות.
+
+	:תקציר
+
+
+Structure of the course: o Humoral Immunity o Cellular Immunity o Integrative overview o Clinical Exercises Humoral Immunology: o History o Antigens o Antibodies: structure and function o Generation of diversity (Ab and TCR) o Measurements of Ag and Ab o Complement Cellular Immunology: o Lymphatic organs o Major histocompatibility Complex o Differentiation of the T and B lineages o Ag presentation and Ag recognition by lymphocytes o T-B interaction o Tolerance o Allergy and hypersensitivity Integrative overview o Host defense against infection o The cytokine network in inflammatory responses o Transplantation
+
+	:תקציר לועזי
+
+ספרות מומלצת: 1. Abbas & Lichtman: Cellular and Molecular Immunology. 5th edition, 2003; Saunders. 2. Roith I.M. Essential Immunology 10th edition 2001. Blackwell Scientific Publications. 3. Janway etal. Immuno Biology 2003. 5th edition Graland Publishing. Bibliography: Immunobiology, Janeway et al 6th edition 2005, Garland Science Publishing. Cellular and Molecular Immunology Abbas and Lichtman 5th edition 2003 W.B. Saunders Company.
+
+	:ביבליוגרפיה

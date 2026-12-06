@@ -1,0 +1,54 @@
+===== Ben-Gurion annual course catalog · 205.1.2381 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.2381
+	:מספר קורס
+חלבונים ואנזימים: מבנה ותפקוד
+	:שם קורס
+Proteins and Enzymes:Structure and Function
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2013
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.1.9171   ביוכימיה א   קורס קדם
+205.1.9051   ביוכימיה ב 2   קורס קדם
+205.1.9181   ביוכימיה ב   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+קורס זה מרחיב את הלימוד על המבנה והתפקוד של חלבונים ועל התנהגות, קינטיקה, מעבר לנלמד בקורס ראשוני קצר בביוכימיה. הנושאים הכלולים בקורס יהיו: מבנה שלישוני ושניוני; השוואת "קיפולים" שונים, ניבוי המבנה השנייוני והשלישוני של חלבון, נסיונות להבין את תהליך הקיפול של חלבון למבנה הנטיבי. מבנה רבעוני של חלבונים; קינטיקה של המצב העמיד וקינטיקה של קדם-המצב-העמיד. הקורס כולל שעה שבועית של תרגיל המוקדש להסתכלות על מבנה חלבונים וחישובים קינטים בעזרת מחשב. הודעה חשובה: התרגילים והבחינה יינתנו באנגלית
+
+	:תקציר
+
+
+Prerequisites: 205-1-9181, Biochemistry A; 205-1-9171, Biochemistry B This course is intended to broaden the study of the structure and function of proteins and their behavior and kinetics, beyond the first required short course in biochemistry. The subjects discussed will include: Secondary and tertiary structures, comparison of different protein folds, structure prediction, quaternary structures of proteins and attempts to to understand how proteins fold to create the native structures. Steady-state and presteady-state kinetics will also be covered. The course includes two hours a week of exercises in the department computer lab, devoted to examining 3-dimensional structures of proteins, as well as kinetic calculations, with the help of a computer. Important note: The exercises and exam will be in English
+
+	:תקציר לועזי
+
+ספרות: 1. Voet & Voet; Biochemistry. 2. Branden & Tooze: Introduction to Protein Structure. חומר עזר נוסף יחולק לתלמידים
+
+	:ביבליוגרפיה

@@ -1,0 +1,53 @@
+===== Ben-Gurion annual course catalog · 205.1.9012 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.1.9012
+	:מספר קורס
+התא - ב
+	:שם קורס
+The cell - Advanced
+	:שם לועזי
+ 
+	:סטטוס
+2.00
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2018
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+
+	:אופני הוראה
+
+	:ציון מעבר
+
+הציון הסופי יורכב מ: 100% בחינה
+
+	:מטלות בקורס
+205.1.9191   הנדסה גנטית   קורס קדם
+205.1.9011   התא   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+הקורס יקנה לסטודנטים מושגים בסיסיים בביולוגיה של התא אם דגש על האדם. בשיעורים יוצגו נושאיים כגון מנגנוני תיקון DNA והזדקנות, מתאבוליזם וסרטן ובקרה על מחזור התא.
+
+	:תקציר
+
+
+The course will cover the multi-dimensional molecular processes which occur in cancer cells and the interactions between the different processes. During the course we will discuss the hallmarks of cancer such as: genomic instability, inhibition of apoptosis, immune evasion and metabolic changes
+
+	:תקציר לועזי
+
+Hallmarks of Cancer: The Next Generation Douglas Hanahan, Robert A. Weinberg Cell Volume 144, Issue 5, Pages 646-674 (March 2011) DOI: 10.1016/j.cell.2011.02.013
+
+	:ביבליוגרפיה

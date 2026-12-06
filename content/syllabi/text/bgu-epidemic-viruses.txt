@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 470.2.5056 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי הרפואה
+	:מחלקת אם
+470.2.5056
+	:מספר קורס
+עולם קטן מגיפות גדולות - נגיפים מחוללי מגיפות בזמן המודרני
+	:שם קורס
+Small world Great Pandemics - Pandemic Causing Viruses in Modern times
+	:שם לועזי
+ 
+	:סטטוס
+2.00
+	:שעות שבועיות
+2.00
+	:נקודות זכות
+2022
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+
+	:אופני הוראה
+65
+	:ציון מעבר
+
+Presentation 50% 2. Home exam on all papers that were presented in class 30% 3. Participation in discussion 20%
+
+	:מטלות בקורס
+470.2.2212   מבוא לוירולוגיה של האדם   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+This course will focus on the burning questions of HIV gene expression, focusing on the main obstacle towards complete therapy - viral persistence and latency. The molecular mechanisms that drive latency will be discussed and the suggested therapies will be introduced. Strategies for the development of novel tools towards eliminating HIV infection will be presented.
+
+	:תקציר
+
+
+This course will focus on the burning questions of HIV gene expression, focusing on the main obstacle towards complete therapy - viral persistence and latency. The molecular mechanisms that drive latency will be discussed and the suggested therapies will be introduced. Strategies for the development of novel tools towards eliminating HIV infection will be presented.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה

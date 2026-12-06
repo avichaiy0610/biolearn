@@ -1,0 +1,51 @@
+===== Ben-Gurion annual course catalog · 205.2.2124 · year 2027 =====
+2027 פרטי קורס בשנה"ל
+
+
+מדעי החיים
+	:מחלקת אם
+205.2.2124
+	:מספר קורס
+אקולוגיה מיקרוביאלית חישובית -מהכוח אל הפועל
+	:שם קורס
+Bioinformatic methods for microbial ecosystems analysis
+	:שם לועזי
+ 
+	:סטטוס
+4.00
+	:שעות שבועיות
+3.00
+	:נקודות זכות
+2025
+	:עדכון אחרון בשנת
+שעור  -    2.00 שעות, 2.00 נק"ז
+תרגיל  -    2.00 שעות, 1.00 נק"ז
+
+	:אופני הוראה
+65
+	:ציון מעבר
+
+
+	:מטלות בקורס
+205.2.2123   אקולוגיה מיקרוביאלית - תיאוריה ושאלות עדכניות   קורס קדם
+
+	:קורסים קשורים
+אוניברסיטת בן-גוריון בנגב
+
+	:מוסדות לימוד
+  אביב תשפ"ז       באוניברסיטת בן-גוריון בנגב
+
+	פרטי הקורס בסמסטר
+(שעות, בחינות, סילבוס ועוד)
+
+מטרת הקורס: הכרת שיטות ביואינפורמטיות לצורך ניתוח של מערכות אקולוגיות מיקרוביאליות באמצעות כלים חישוביים, תוך הבנת הרכב האוכלוסייה, תפקידיה האקולוגיים והאינטראקציות בין חבריה. נושאי הקורס: הקורס יחל בהיכרות עם לינוקס, מערכת הפעלה חיונית בביואינפורמטיקה. לאחר מכן, הסטודנטים יתעמקו ב- QIIME כלי מרכזי בניתוח של קהילות מיקרוביאליות. בשלב הבא נלמד על NeatSeq-Flow - ו iTOL. אשר נועדו להפעלת מספר כלים ביואינפורמטים במקביל והצגת עצים פילוגנטי ם. בהמשך נערוך השוואה בין גנומים ונתעמק באנוטציה פונקציונלית של גנומים שונים. בנוסף, נלמד כלים המאפשרים לנו "להרכיב" גנומים חיידקיים מנתוני ריצוף גולמיים. נלמד על ניתוח שונות בתוך ובין דוגמאות סביבתיות תוך שימוש בכלים המפחיתים את ממדי המידע Dimensionality reduction)) ואשר מסייעים בהבנת מבנה האוכלוסייה המיקרוביאלית ונשלב בהם כלים להבנת הפונקציות בקהילה זו (PICRUSt). נלמד כיצד ניתן ליצור רשתות אינטראקציה מיקרוביאליות וננסה להבין האם מבנה האוכלוסייה החיידקית מובל על ידי שינויים סטוכטיים תוך שימוש בכלים ביואינפורמטיים כגון .NST במהלך הקורס ננתח גם מאמרים מדעיים . כאשר בגמר הקורס יוגש פרוייקט גמר על ידי כל משתתף אשר יישם את הנלמד בקורס.
+
+	:תקציר
+
+
+Course aim: Bioinformatic methods analyze microbial ecosystems using computational tools, exploring community diversity, structure, and functionality to understand their ecological roles and interactions. Course content: The course initiates with a foundational understanding of ?Introduction to Linux,? essential for navigating the operating system prevalent in bioinformatics. Subsequently, students delve into ?Introduction to QIIME,? a pivotal tool for analyzing microbial communities from sequencing data. Following this, the students will be introduced to visualization techniques and sequencing analysis pipelines. ?Comparative Genome Analysis? explores evolutionary relationships and functional annotations, setting the stage for practical application. ?Genome Assembly? equips participants with skills to reconstruct genomes from sequencing data. Concepts of ?Alpha and Beta Diversity? and ?Dimensionality Reduction? aid in assessing microbial diversity and structure. ?Scientific Paper Presentation? fosters critical analysis and communication. ?Community Functionality,? will enable the student to elucidate microbial community functions. We will study ?Bacterial Interaction Networks? and ?Similarity Networks? to explore microbial relationships. ?Microbial Succession? analyzes patterns of change and stochasticity, leading into the final project, applying knowledge to real-world scenarios. Through this comprehensive approach, students gain expertise in microbial community analysis for scientific inquiry and practical applications.
+
+	:תקציר לועזי
+
+
+	:ביבליוגרפיה
