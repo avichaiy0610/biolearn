@@ -20,7 +20,7 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["huji-evolution-intro", "72368"], ["huji-cell-adv", "72373"], ["huji-developmental", "72320"],
     ["huji-biochem-adv", "72339"], ["huji-micro-adv", "72342"], ["huji-neuro-phys", "72343"],
     ["huji-genetics-adv", "72345"], ["huji-plant-adv", "72346"], ["huji-neuro", "72369"],
-    ["huji-ecology-adv", "72604"], ["huji-immunology", "72665"], ["huji-bioinformatics", "94510"],
+    ["huji-ecology-adv", "72604"], ["huji-immunology", "72665"], ["huji-bioinformatics", "94510"], ["huji-statistics", "72301"],
   ]),
   // Technion — 6-digit portal codes (catalog 2025/26 uses 8 digits: 01340020 → 134020)
   ...t("technion", [
@@ -52,6 +52,7 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["bgu-molecular", "205.1.3491"], ["bgu-biochem-a", "205.1.9171"], ["bgu-plant-physiology", "205.1.1121"],
     ["bgu-animal-physiology", "205.1.9161"], ["bgu-biochem-b", "205.1.9181"], ["bgu-genetic-engineering", "205.1.9191"],
     ["bgu-evolution", "205.1.3171"], ["bgu-bioinformatics", "205.1.9531"],
+    ["bgu-probability", "205.1.1131"], ["bgu-statistics", "205.1.4971"],
   ]),
   // Haifa — course name as linked on the department's course list
   ...t("haifa", [
@@ -62,7 +63,7 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     ["haifa-cell-a", "ביולוגיה של התא א"], ["haifa-human-physiology", "מבוא לפיזיולוגיה ומבנה גוף האדם"], ["haifa-bioinformatics", "מבוא לביואינפורמטיקה"],
     ["haifa-ecology", "אקולוגיה"], ["haifa-immunology", "אימונולוגיה"], ["haifa-plant-sciences", "מבוא למדעי הצמח"],
     ["haifa-systems-physiology", "פיזיולוגיה של מערכות א"], ["haifa-embryology", "התפתחות עוברית"], ["haifa-genetic-engineering", "הנדסה גנטית"],
-    ["haifa-molecular-b", "ביולוגיה מולקולרית ב"],
+    ["haifa-molecular-b", "ביולוגיה מולקולרית ב"], ["haifa-statistics", "סטטיסטיקה"],
   ]),
   // TAU — 8-digit codes (yedion); the IMS syllabus page takes code + group "01"
   ...t("tau", [
@@ -72,5 +73,6 @@ export const SYLLABUS_TARGETS: SyllabusTarget[] = [
     // year 2 mandatory (yedion 2020/21 structure page; added 2026-12-06)
     ["tau-biochemistry", "04552548"], ["tau-zoology", "04551569"], ["tau-physiology", "04552552"],
     ["tau-cell", "04551510"], ["tau-molecular-biotech", "04552549"], ["tau-plant-molecular", "04551521"],
+    ["tau-statistics", "04551806"],
   ]),
 ];

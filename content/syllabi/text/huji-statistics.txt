@@ -1,0 +1,145 @@
+===== HUJI syllabus API · course 72301 · year 2027 =====
+{
+ "courseCode": "72301",
+ "year": 2027,
+ "courseName": {
+  "he": "מבוא להסתברות וסטטיסטיקה",
+  "en": "Introduction to probability and statistics"
+ },
+ "periodName": {
+  "he": "סמסטר ב",
+  "en": "Semester B"
+ },
+ "ectsCredits": null,
+ "degreeLevel": null,
+ "creditPoints": "4",
+ "academicYear": null,
+ "semester": "2",
+ "department": {
+  "he": "מדעי החיים",
+  "en": "Life Sciences"
+ },
+ "facultyCode": null,
+ "campusName": {
+  "he": "אדמונד י' ספרא",
+  "en": "Edmond J. Safra"
+ },
+ "building": null,
+ "room": null,
+ "courseCoordinator": {
+  "he": "פרופסור לירן כרמל",
+  "en": "פרופסור Liran Carmel"
+ },
+ "coordinatorEmail": "[email]",
+ "teachers": {
+  "he": "פרופ לירן כרמל\nד\"ר גיל-יהודה גרינבאום\nגב עדן מישנה\nמר צבי גולדברג",
+  "en": "Prof. Liran Carmel\nDr. Gili Greenbaum\nMs. Eden Mishne\nMr. Tzvi Goldberg"
+ },
+ "officeHours": {
+  "he": null,
+  "en": null
+ },
+ "contactHours": null,
+ "teachingLanguage": {
+  "he": "עברית",
+  "en": "Hebrew"
+ },
+ "courseDescription": {
+  "he": "הקורס הינו מבוא להסתברות והסטטיסטיקה במיוחד לתלמידי ביולוגיה.",
+  "en": "The course presents an introduction to probability and statistics, in particular for Life Sciences students."
+ },
+ "courseAims": {
+  "he": "לימוד הבסיס של אנאליזה סטטיסטית עבור חוקרים במדעי החיים",
+  "en": "Providing the basic statistical analysis tools for the life sciences researcher"
+ },
+ "learningOutcomes": {
+  "he": "בסיומו של קורס זה, סטודנטים יהיו מסוגלים: 1. לבצע ניתוח סטטיסטי בסיסי של מידע ביולוגי, 2. להבין ולהעריך ניתוחים סטטיסטיים שייתקלו בהם בספרות.",
+  "en": "On successful completion of this module, students should be able to: 1. perform simple statistical analyses of biological data, 2. understand and evaluate analyses reported in the scientific literature."
+ },
+ "courseContent": {
+  "he": "סטטיסטיקה תיאורית\r\nיסודות ההסתברות\r\nמשתנים מקריים\r\nהתפלגות בינומית\r\nהתפלגות גיאומטרית\r\nהתפלגות פואסונית\r\nהתפגות אחידה\r\nהתפלגות נורמלית\r\nמשפט הגבול המרכזי\r\nרווח סמך\r\nבדיקת השערות\r\nרגרסיה ליניארית\r\nרגרסיית לוג-לוג\r\nקורלציה",
+  "en": "Descriptive statistics\r\nFoundations of probability\r\nRandom variables\r\nBinomial distribution\r\nGeometric distribution\r\nPoison distribution\r\nUniform distribution\r\nNormak distribution\r\nThe central limit theorem\r\nConfidence interval\r\nHypothesis testing\r\nLinear regression\r\nlog-log regression\r\nCorrelation"
+ },
+ "attendanceRequirements": {
+  "he": "אין",
+  "en": "None"
+ },
+ "teachingMethod": {
+  "he": "",
+  "en": ""
+ },
+ "requiredReading": {
+  "he": "אין",
+  "en": "none"
+ },
+ "additionalReading": {
+  "he": "",
+  "en": ""
+ },
+ "evaluation": {
+  "he": null,
+  "en": null
+ },
+ "additionalInfo": {
+  "he": "על מנת לקבל ציון חובה להגיש לפחות 80% מהתרגילים.\r\nבמידה ולא ניתן יהיה לקיים מבחן מסכם במתכונת הרגילה, תשקלנה אפשרויות נוספות כדוגמת מבחן בית ו/או עבודה מסכמת.",
+  "en": "In order to get a grade, at least 80% of the exercises should be submitted.\r\nIn case it will not be possible to carry out the planned written examination, alternative grading will be considered such as home examination and/or final exercise."
+ },
+ "degreeName": {
+  "he": "תואר ראשון",
+  "en": "First degree"
+ },
+ "grade1Description": {
+  "he": null,
+  "en": null
+ },
+ "writtenExamPercentage": null,
+ "oralExamPercentage": null,
+ "presentationPercentage": null,
+ "activeParticipationPercentage": null,
+ "midtermExamsPercentage": null,
+ "assignmentPercentage": null,
+ "grade7Percentage": null,
+ "grade8Percentage": null,
+ "grade9Percentage": null,
+ "grade10Percentage": null,
+ "grade11Percentage": null,
+ "otherGradeDescription": null,
+ "grades": [
+  {
+   "code": "10",
+   "name": {
+    "he": "מבחן בכתב",
+    "en": "Written Exam"
+   },
+   "groupUniqueName": "final_exam",
+   "groupName": {
+    "he": "מבחן סופי",
+    "en": "Final exam"
+   },
+   "weight": 80,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  },
+  {
+   "code": "50",
+   "name": {
+    "he": "תרגילים",
+    "en": "Exercises"
+   },
+   "groupUniqueName": "routine_assignments",
+   "groupName": {
+    "he": "מטלות שוטפות",
+    "en": "Routine Assignments"
+   },
+   "weight": 20,
+   "assWithFeedback": null,
+   "assWithoutFeedback": null
+  }
+ ],
+ "gradesOther": [],
+ "syllabusApiVersion": "v2",
+ "updatedBy": null,
+ "levelUpdated": null,
+ "timesUpdated": null,
+ "updateDate": "2026-10-22T16:05:46"
+}
