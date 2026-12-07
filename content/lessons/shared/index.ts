@@ -65,6 +65,10 @@ import { shMri } from "./sh-mri";
 import { shNeuralNetworks } from "./sh-neural-networks";
 import { shEstimation } from "./sh-estimation";
 import { shIron } from "./sh-iron";
+import { shHemeMalignancies } from "./sh-heme-malignancies";
+import { shNeuroprosthetics } from "./sh-neuroprosthetics";
+import { shYeastGenetics } from "./sh-yeast-genetics";
+import { shCannabis } from "./sh-cannabis";
 
 /* Units written for the other universities' tracks (phase 2, 2026-11-25): each fills a gap named by the official
    syllabi of several courses, so the course a unit "belongs" to is only the first one that needed it. */
@@ -87,4 +91,6 @@ export const SHARED_LESSONS: Lesson[] = [
   shPlantSignals, shNeuromodulators, shInteroception, shPsychiatric, shStatsMore,
   // phase B (2026-12-06): gaps of the HUJI/BGU/TAU electives (Codex drafts, reviewed by Claude + Codex)
   shNavigationMigration, shAnimalClocks, shMicroscopy, shNeuroethology, shMri, shNeuralNetworks, shEstimation, shIron,
+  // phase B (2026-12-07): BIU elective gaps (Codex drafts, Codex review)
+  shHemeMalignancies, shNeuroprosthetics, shYeastGenetics, shCannabis,
 ];

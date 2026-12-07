@@ -291,10 +291,10 @@ export const biuReproductionPlan = plan("biu-reproduction", [
 ], named(" שחזורים מ-2021 עד תשפ\"ו."));
 
 export const biuHematologicMalignanciesPlan = plan("biu-hematologic-malignancies", [
-  { titleHe: "המטופואזה", items: [L("ph-blood")()] },
-  { titleHe: "טרנסלוקציות בלוקמיות: BCR-ABL ו-PML-RARA", items: [L("ca-oncogenes")(), L("dg-gleevec")()] },
-  { titleHe: "לימפומות: תאי B, מרכז הנבט ו-somatic hypermutation", items: [L("im-b-cells")(), L("im-ig-genetics")()] },
-  { titleHe: "מיאלומה נפוצה ונוגדנים לטיפול", items: [L("dg-targeted-antibodies")()] },
+  { titleHe: "המטופואזה וסיווג הממאירויות", items: [L("ph-blood")(), L("sh-heme-malignancies")("classification")] },
+  { titleHe: "טרנסלוקציות בלוקמיות: BCR-ABL ו-PML-RARA", items: [L("sh-heme-malignancies")("cml"), L("sh-heme-malignancies")("apl-all"), L("ca-oncogenes")(), L("dg-gleevec")()] },
+  { titleHe: "לימפומות: תאי B, מרכז הנבט ו-somatic hypermutation", items: [L("sh-heme-malignancies")("germinal-center"), L("sh-heme-malignancies")("lymphomas"), L("sh-heme-malignancies")("cll"), L("im-b-cells")(), L("im-ig-genetics")()] },
+  { titleHe: "מיאלומה נפוצה ונוגדנים לטיפול", items: [L("sh-heme-malignancies")("myeloma"), L("dg-targeted-antibodies")()] },
   { titleHe: "אבחון ותסמונות נטייה: Fanconi", items: [L("hg-diagnosis")(), L("ub-genome")(), L("mol-repair")()] },
 ], named(" שחזורים מ-2012 עד 2022."));
 
@@ -308,10 +308,10 @@ export const biuIonChannelsPlan = plan("biu-ion-channels", [
 
 export const biuHumanMachinePlan = plan("biu-human-machine", [
   { titleHe: "מערכת העצבים: מבנה, קורטקס, קרומי המוח ונוזל השדרה", items: [L("nb-anatomy-senses")(), L("ph-membrane-potential")()] },
-  { titleHe: "גירוי נוירונים באלקטרודה: זרם קיבולי ופאראדי", items: [L("ph-action-potential")(), L("nb-methods")()] },
-  { titleHe: "ראייה ביונית: שתלי רשתית וקורטקס", items: [L("sh-special-senses")()] },
-  { titleHe: "ממשקי מוח-מחשב לתנועה", items: [L("sh-motor-control")(), L("sh-neural-networks")()] },
-  { titleHe: "גירוי מוחי עמוק בפרקינסון", items: [L("nb-neurodegeneration")()] },
+  { titleHe: "גירוי נוירונים באלקטרודה: זרם קיבולי ופאראדי", items: [L("sh-neuroprosthetics")("neuron-basics"), L("sh-neuroprosthetics")("electrode-interface"), L("sh-neuroprosthetics")("arrays"), L("ph-action-potential")(), L("nb-methods")()] },
+  { titleHe: "ראייה ביונית ושתל השבלול", items: [L("sh-neuroprosthetics")("vision"), L("sh-neuroprosthetics")("hearing"), L("sh-special-senses")()] },
+  { titleHe: "ממשקי מוח-מחשב לתנועה", items: [L("sh-neuroprosthetics")("bci"), L("sh-motor-control")(), L("sh-neural-networks")()] },
+  { titleHe: "גירוי מוחי עמוק בפרקינסון", items: [L("sh-neuroprosthetics")("dbs"), L("nb-neurodegeneration")()] },
 ], named(" שחזור 2022."));
 
 export const biuBiospherePlan = plan("biu-biosphere", [
@@ -324,10 +324,11 @@ export const biuBiospherePlan = plan("biu-biosphere", [
 ], named(" שחזור 2022: 25 שאלות, מחשבון."));
 
 export const biuMedicalCannabisPlan = plan("biu-medical-cannabis", [
-  { titleHe: "צמח הקנאביס: מקור, מבנה, פריחה וגידול", items: [L("sh-plant-anatomy-metabolites")(), L("pp-flowering")()] },
-  { titleHe: "טריכומות וסינתזת הקנבינואידים", items: [L("sh-plant-anatomy-metabolites")()] },
-  { titleHe: "מחלות: קימחון", items: [L("sh-fungi")()] },
-  { titleHe: "המערכת האנדוקנבינואידית וקולטני CB", items: [L("sh-neuromodulators")()] },
+  { titleHe: "צמח הקנאביס: מקור, מבנה, פריחה וגידול", items: [L("sh-cannabis")("plant"), L("sh-cannabis")("cultivation"), L("pp-flowering")()] },
+  { titleHe: "טריכומות וסינתזת הקנבינואידים", items: [L("sh-cannabis")("trichomes"), L("sh-cannabis")("biosynthesis"), L("sh-plant-anatomy-metabolites")()] },
+  { titleHe: "מחלות: קימחון", items: [L("sh-cannabis")("diseases"), L("sh-fungi")()] },
+  { titleHe: "אנליזה של קנבינואידים", items: [L("sh-cannabis")("analysis")] },
+  { titleHe: "המערכת האנדוקנבינואידית וקולטני CB", items: [L("sh-cannabis")("pharmacology"), L("sh-neuromodulators")()] },
 ], named(" שחזור תשפ\"ב."));
 
 export const biuWholeOrganismPlan = plan("biu-whole-organism", [
@@ -341,7 +342,9 @@ export const biuWholeOrganismPlan = plan("biu-whole-organism", [
 ], named(" שחזורים 2013 ו-2023."));
 
 export const biuAdvancedGeneticsPlan = plan("biu-advanced-genetics", [
-  { titleHe: "סריקות גנטיות, קומפלמנטציה וקטלניות סינתטית", items: [L("dv-genes")(), L("nature-of-gene")(), L("mol-repair")()] },
+  { titleHe: "שמרים כמודל: הזדווגות, טטרדות וסמנים", items: [L("sh-yeast-genetics")("yeast-model"), L("sh-yeast-genetics")("mating-tetrads"), L("sh-yeast-genetics")("markers")] },
+  { titleHe: "סריקות גנטיות, קומפלמנטציה וקטלניות סינתטית", items: [L("sh-yeast-genetics")("cloning-by-complementation"), L("sh-yeast-genetics")("genetic-interactions"), L("sh-yeast-genetics")("sga"), L("dv-genes")(), L("nature-of-gene")(), L("mol-repair")()] },
+  { titleHe: "אינטראקציות חלבון-חלבון: two-hybrid", items: [L("sh-yeast-genetics")("protein-interactions")] },
   { titleHe: "CRISPR ככלי", items: [L("gx-crispr-tools")()] },
   { titleHe: "טיפול ברמת DNA וברמת RNA", items: [L("sh-gene-therapy")(), L("gx-ncrna")()] },
   { titleHe: "גנומיקה של תאים בודדים", items: [L("bi-singlecell")()] },
