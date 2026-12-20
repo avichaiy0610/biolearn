@@ -30,7 +30,7 @@ function TumorTypes(){return <Fig h={575} label="סיווג גידולים לפ�
  <Panel y={442} h={119} title="מוצא נוירו־אקטודרמלי" color={BLUE}><path d="M73 61 L61 48 M72 77 L43 90 M88 73 L121 58 M91 86 L115 100" stroke={BLUE} strokeWidth={3}/><Cell x={79} y={78} r={17}/><He x={302} y={72} size={16}>גליומה · נוירובלסטומה</He><He x={302} y={99} size={16}>רטינובלסטומה · מלנומה</He></Panel>
  </Fig>;}
 function Monoclonality(){const cols=[{x:92,name:"תקינה",bands:[0,1]},{x:240,name:"מיומה 1",bands:[0]},{x:388,name:"מיומה 2",bands:[1]}];return <Fig h={490} label="פסיפס G6PD ברקמה תקינה לעומת גידולים עם איזופורם יחיד; מסילות ג׳ל סכמטיות">
- <Note y={25}>אישה הטרוזיגוטית ל־G6PD: השבתת X תורשתית בתא</Note>
+ <Note y={25}>אישה הטרוזיגוטית ל־G6PD: האינאקטיבציה של X עוברת לתאי הבת</Note>
  {cols.map((c,j)=><g key={c.x}><He x={c.x} y={65} bold size={17}>{c.name}</He>{Array.from({length:12},(_,i)=><Cell key={i} x={c.x-29+(i%3)*29} y={105+Math.floor(i/3)*27} r={13} color={j===0?(i%3===0||i>7?BLUE:ORANGE):j===1?BLUE:ORANGE}/>)}<Arrow x1={c.x} y1={212} x2={c.x} y2={248}/><rect x={c.x-31} y={272} width={62} height={126} rx={4} fill="#e2e8f0"/>{c.bands.map(b=><rect key={b} x={c.x-24} y={300+b*58} width={48} height={8} fill={b?ORANGE:BLUE}/>)}<La x={c.x} y={427} size={16}>{j===0?"A + B":j===1?"A":"B"}</La></g>)}
  <La x={32} y={307} size={15} color={BLUE}>A</La><La x={32} y={365} size={15} color={ORANGE}>B</La><Note y={463}>כל גידול: איזופורם אחד; אין בכך הוכחה למוטציה יחידה</Note>
  </Fig>;}

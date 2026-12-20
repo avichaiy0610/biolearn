@@ -502,12 +502,12 @@ function DosageCompensation() {
     return <rect x={x - 8} y={y} width={16} height={h} rx={8} fill={fill} stroke={c} strokeWidth={1.5} />;
   };
   const cols: [number, string, string, string, string][] = [
-    [400, "יונקים", "X אחד מושבת בנקבה", "Xist", "XX / XY"],
+    [400, "יונקים", "אינאקטיבציה של X אחד", "Xist", "XX / XY"],
     [240, "זבוב", "X של הזכר ×2", "MSL + roX · H4K16ac", "XX / XY"],
     [80, "C. elegans", "שני ה-X × ½", "קומפלקס דמוי-קונדנסין", "XX / XO"],
   ];
   return (
-    <Svg h={250} label="שלושה פתרונות לפיצוי מינון של X: ביונקים X אחד מושבת בנקבה; בזבוב ה-X היחיד של הזכר משועתק פי 2 בעזרת קומפלקס MSL; ב-C. elegans שני ה-X של ההרמפרודיט מוחלשים בחצי">
+    <Svg h={250} label="שלושה פתרונות לפיצוי מינון של X: ביונקים X אחד עובר אינאקטיבציה בנקבה; בזבוב ה-X היחיד של הזכר משועתק פי 2 בעזרת קומפלקס MSL; ב-C. elegans שני ה-X של ההרמפרודיט מוחלשים בחצי">
       {cols.map(([x, a, b, c, d], i) => (
         <g key={a}>
           <He x={x} y={22} size={12.5} bold>{a}</He>
@@ -522,7 +522,7 @@ function DosageCompensation() {
           <He x={x} y={192} size={10.5} color={MUTED}>{c}</He>
         </g>
       ))}
-      <He x={240} y={232} size={11} color={MUTED}>אפור — מושבת · ירוק — מוגבר · כתום — מוחלש · התוצאה: אותה רמת ביטוי מ-X בשני המינים</He>
+      <He x={240} y={232} size={11} color={MUTED}>אפור — לא פעיל · ירוק — מוגבר · כתום — מוחלש · התוצאה: אותה רמת ביטוי מ-X בשני המינים</He>
     </Svg>
   );
 }
@@ -607,7 +607,7 @@ export const GENE_EXPRESSION_FIGURES: Record<string, { el: () => React.ReactElem
   "histone-marks": { el: HistoneMarks, captionHe: "סימנים עיקריים על זנב ההיסטון H3. אצטילציה (כחול) ו-H3K4me3, H3K36me3 (ירוק) קשורים לגנים פעילים; H3K9me3 ו-H3K27me3 (אדום) — להשתקה. המשמעות של מתילציה תלויה במיקום, והיא פועלת דרך חלבונים שקוראים אותה. סכמטי." },
   "dna-methylation-maintenance": { el: DnaMethylationMaintenance, captionHe: "מתילציית שימור. אחרי שכפול, כל אתר CpG המי-ממותל: הגדיל הישן ממותל והחדש (כתום) לא. DNMT1, בעזרת UHRF1, מזהה אתרים המי-ממותלים וממתל את הגדיל החדש — כך הדפוס עובר בחלוקה. סכמטי." },
   "heterochromatin-spreading": { el: HeterochromatinSpreading, captionHe: "התפשטות הטרוכרומטין. מאתר הנבטה, אנזים שממתל H3K9 ו-HP1 שקורא את הסימן מעבירים את המצב מנוקלאוזום לנוקלאוזום. גבול עוצר את ההתפשטות; בלעדיו — גן שכן מושתק (כמו white באפקט המיקום המגוון). סכמטי." },
-  "x-inactivation-steps": { el: XInactivationSteps, captionHe: "השבתת X בתא של נקבת יונק: ספירה ובחירה, ציפוי ה-X הנבחר ב-RNA של Xist, השתקה דרך PRC2 ו-H3K27me3, ושימור יציב בגופיף בר עם מתילציה של DNA. סכמטי." },
+  "x-inactivation-steps": { el: XInactivationSteps, captionHe: "אינאקטיבציה של X בתא של נקבת יונק: ספירה ובחירה, ציפוי ה-X הנבחר ב-RNA של Xist, השתקה דרך PRC2 ו-H3K27me3, ושימור יציב בגופיף בר עם מתילציה של DNA. סכמטי." },
   "alt-splicing-types": { el: AltSplicingTypes, captionHe: "סוגי השחבור החלופי. מלבנים — אקסונים; קווים — אינטרונים; הקשתות הירוקות והאדומות — שתי דרכים לשחבר את אותו pre-mRNA. סכמטי." },
   "sex-determination-splicing": { el: SexDeterminationSplicing, captionHe: "קביעת המין בזבוב — מפל של אירועי שחבור. בנקבה: Sxl חוסם אתר 3′ ב-tra, נוצר Tra, ו-Tra עם Tra2 מפעילים את האקסון הנקבי ב-dsx (Dsx-F). בזכר: אין Sxl ואין Tra, והאקסון הנקבי ב-dsx מושמט (Dsx-M). סכמטי." },
   "iron-regulation": { el: IronRegulation, captionHe: "בקרת הברזל דרך IRE ו-IRP. במחסור בברזל IRP נקשר: בפריטין (IRE בקצה ה-5′) הוא חוסם תרגום; בקולטן הטרנספרין (IREs בקצה ה-3′) הוא מגן על ה-mRNA. בעודף ברזל — ההפך. סכמטי." },

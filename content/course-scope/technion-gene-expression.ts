@@ -110,7 +110,7 @@ export const technionGeneExpressionScope: CourseScope = {
       "heterochromatin": named(CHR, "הטרוכרומטין"),
       "polycomb": named(CHR, "השתקה דרך H3K27me3"),
       "inheritance": heading(CHR, "העברת מצבי כרומטין בשכפול"),
-      "x-inactivation": heading(GW, "השבתת X"),
+      "x-inactivation": heading(GW, "אינאקטיבציה של X"),
       "imprinting": heading(GW, "החתמה גנומית"),
     },
     "gx-alternative-splicing": {

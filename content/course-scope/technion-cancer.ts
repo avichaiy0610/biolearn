@@ -202,7 +202,7 @@ export const technionCancerScope: CourseScope = {
       heterochromatin: outside("הטרוכרומטין"),
       polycomb: refresher(EPI, "Polycomb"),
       inheritance: outside("העברה בשכפול"),
-      "x-inactivation": outside("השבתת X"),
+      "x-inactivation": outside("אינאקטיבציה של X"),
       imprinting: outside("החתמה"),
     },
   },

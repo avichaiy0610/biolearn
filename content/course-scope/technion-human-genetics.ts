@@ -50,7 +50,7 @@ export const technionHumanGeneticsScope: CourseScope = {
       mosaicism: heading(MOLECULAR, "מוזאיקה"),
     },
     "hg-x-linked": {
-      refresh: named(X, "רענון: תאחיזה והשבתת X"),
+      refresh: named(X, "רענון: תאחיזה ואינאקטיבציה של X"),
       "dmd-gene": named(X, "דושן ובקר"),
       "reading-frame": named(X, "כלל מסגרת הקריאה"),
       hemophilia: named(X, "המופיליה A"),
@@ -143,7 +143,7 @@ export const technionHumanGeneticsScope: CourseScope = {
       systems: refresher(SEX, "מערכות קביעת מין"),
       "human-vs-fly": refresher(SEX, "קביעת מין באדם"),
       "sex-linkage": refresher(X, "תאחיזה למין"),
-      dosage: refresher(X, "פיצוי מינון והשבתת X"),
+      dosage: refresher(X, "פיצוי מינון ואינאקטיבציה של X"),
     },
     "non-mendelian": {
       overview: outside("זיהוי תורשה לא-מנדלית"),
@@ -156,7 +156,7 @@ export const technionHumanGeneticsScope: CourseScope = {
       heterochromatin: outside("הטרוכרומטין"),
       polycomb: outside("Polycomb ו-Trithorax"),
       inheritance: outside("העברת מצב בשכפול"),
-      "x-inactivation": outside("השבתת X"),
+      "x-inactivation": outside("אינאקטיבציה של X"),
       imprinting: refresher(IMPRINTING, "החתמה ברמה המולקולרית"),
     },
     "chromosome-number": {
