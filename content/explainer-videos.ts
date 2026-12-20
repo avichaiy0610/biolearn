@@ -38,6 +38,17 @@ export const EXPLAINER_VIDEOS: Record<string, ExplainerVideo> = {
     lesson: "b1-cell-division",
     voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
   },
+  translation: {
+    slug: "translation",
+    src: "/videos/explainers/translation-he.mp4",
+    poster: "/videos/explainers/translation-he.jpg",
+    seconds: 184,
+    titleHe: "תרגום: איך הריבוזום בונה חלבון לפי ה-mRNA",
+    summaryHe: "tRNA טעון מתאים בין קודון לחומצת אמינו. הריבוזום מתחיל ב-AUG, עובר מחזור של כניסה לאתר A, קשר פפטידי וטרנסלוקציה — עד שקודון סיום מביא release factor שמשחרר את השרשרת.",
+    topic: "molecular-biology",
+    lesson: "b1-gene-expression",
+    voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
+  },
 };
 
 export const videoPageHref = (lang: string, slug: string) => `/${lang}/videos/${slug}`;
