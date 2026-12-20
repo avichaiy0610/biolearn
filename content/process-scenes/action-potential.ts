@@ -76,7 +76,7 @@ const s4: El[] = [
   ...ions("na", [[112, 76], [150, 62], [128, 118], [110, 132], [140, 140], [100, 146], [160, 128], [124, 150]], NA),
   ...ions("k", [[40, 142], [80, 150], [236, 110], [240, 84], [248, 60], [270, 150], [350, 162]], K),
   ...graph([204, V(-45)]),
-  label("l_inact", 14, 30, "Na⁺ channels inactivate", "תעלות Na⁺ מושבתות", [120, MY + 20], { anchor: "start", shortHe: "Na⁺ מושבתות", short: "Na⁺ inactivated" }),
+  label("l_inact", 14, 30, "Na⁺ channels inactivate", "תעלות Na⁺ באינאקטיבציה", [120, MY + 20], { anchor: "start", shortHe: "Na⁺ באינאקטיבציה", short: "Na⁺ inactivated" }),
   label("l_kout", 270, 30, "K⁺ flows out", "K⁺ יוצא", [248, 60], { anchor: "start" }),
 ];
 const s5: El[] = [
@@ -124,13 +124,13 @@ export const actionPotential: ProcessScene = {
     },
     {
       titleHe: "רה-פולריזציה", titleEn: "Repolarisation",
-      descHe: "שערי ההשבתה (h) סוגרים את תעלות ה-Na⁺, וכניסת ה-Na⁺ נעצרת. במקביל נפתחות, באיחור, תעלות K⁺ תלויות מתח, ו-K⁺ יוצא מהתא — הפוטנציאל חוזר לערכים שליליים.",
+      descHe: "שערי האינאקטיבציה (h) סוגרים את תעלות ה-Na⁺, וכניסת ה-Na⁺ נעצרת. במקביל נפתחות, באיחור, תעלות K⁺ תלויות מתח, ו-K⁺ יוצא מהתא — הפוטנציאל חוזר לערכים שליליים.",
       descEn: "Inactivation gates (h) close the Na⁺ channels and Na⁺ entry stops. Meanwhile voltage-gated K⁺ channels, which open with a delay, let K⁺ out — the potential returns to negative values.",
       elements: s4,
     },
     {
       titleHe: "היפרפולריזציה ותקופה רפרקטורית", titleEn: "Hyperpolarisation and Refractory Period",
-      descHe: "תעלות ה-K⁺ נסגרות לאט, ולכן הפוטנציאל יורד לרגע מתחת ל-−70 mV. בזמן שתעלות ה-Na⁺ מושבתות אי אפשר לעורר פוטנציאל פעולה חדש (תקופה רפרקטורית מוחלטת), ולכן הדחף מתקדם באקסון בכיוון אחד בלבד. משאבת Na⁺/K⁺ שומרת לאורך זמן על המפלים.",
+      descHe: "תעלות ה-K⁺ נסגרות לאט, ולכן הפוטנציאל יורד לרגע מתחת ל-−70 mV. בזמן שתעלות ה-Na⁺ באינאקטיבציה אי אפשר לעורר פוטנציאל פעולה חדש (תקופה רפרקטורית מוחלטת), ולכן הדחף מתקדם באקסון בכיוון אחד בלבד. משאבת Na⁺/K⁺ שומרת לאורך זמן על המפלים.",
       descEn: "K⁺ channels close slowly, so the potential briefly dips below −70 mV. While Na⁺ channels are inactivated no new action potential can fire (absolute refractory period), so the impulse travels along the axon in one direction only. The Na⁺/K⁺ pump maintains the gradients over time.",
       elements: s5,
     },

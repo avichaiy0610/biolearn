@@ -89,6 +89,7 @@ const m5: El[] = [
 
 export const mendelian: ProcessScene = {
   slug: "mendelian-genetics-animation-1780786392025",
+  meta: { topic: "genetics", nameHe: "גנטיקה מנדלית", nameEn: "Mendelian Genetics", descHe: "אנימציה: גנטיקה מנדלית", descEn: "Animation: Mendelian Genetics", source: "Campbell 12e ch. 14" },
   source: "Campbell 12e ch. 14",
   legend: [
     { color: C.maternal, he: "כרומוזום מהאם", en: "Maternal chromosome", swatch: "line" },
