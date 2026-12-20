@@ -117,7 +117,7 @@ export const mendelian: ProcessScene = {
     },
     {
       titleHe: "יחס 3:1", titleEn: "The 3:1 Ratio",
-      descHe: "בהכלאת שני הטרוזיגוטים (Aa × Aa) כל הורה תורם A או a בהסתברות ½. ריבוע פאנט מראה את 4 הצירופים השווים: יחס גנוטיפים 1 AA : 2 Aa : 1 aa, ויחס פנוטיפים 3 סגול : 1 לבן — היחס שמנדל מצא בדור F2.",
+      descHe: "בהכלאת שני הטרוזיגוטים (Aa × Aa) כל הורה תורם A או a בהסתברות ½. ריבוע פאנט מראה את 4 הצירופים השווים: יחס גנוטיפים 1 AA : 2 Aa : 1 aa, ויחס פנוטיפים 3 סגול : 1 לבן — היחס שהתקבל אצל מנדל בדור F2.",
       descEn: "Crossing two heterozygotes (Aa × Aa), each parent gives A or a with probability ½. The Punnett square shows 4 equally likely combinations: genotypes 1 AA : 2 Aa : 1 aa, and phenotypes 3 purple : 1 white — the ratio Mendel found in the F2.",
       elements: m4,
     },

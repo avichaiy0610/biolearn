@@ -21,6 +21,7 @@ Rules:
 | קו-מדכא | קו-רפרסור | 12 vs 0 |
 | שלילית-דומיננטית | דומיננטית-שלילית | — |
 | תאוחזת X | (תורשה) בתאחיזה ל-X | 180 vs 0 |
+| גנים תאוחזים / לא תאוחזים | גנים בתאחיזה / לא בתאחיזה (or linked) | בתאחיזה 1065, linked 2389; תאוחזים 0 |
 | מתזווגים | מזדווגים | 16 vs 0 |
 | תיקוף / תיקוף צולב | ולידציה / cross-validation | 52 vs 0 |
 | פיתול-על | supercoiling | 404 vs 0 |
@@ -42,6 +43,7 @@ Correct Hebrew that looks similar — keep it:
 - **סליל-על** of nucleosomal DNA (superhelix) — not a coiled coil.
 - **דלוק / כבוי** for operons and genes (colloquial, used in class).
 - **פעימה** of the heart, pulsatile hormone release; **מושהית** (delayed hypersensitivity).
+- **יורה / ירי / קצב ירי** of a neuron (action potentials) — students write it (יורה 16, ירי 18 in the Drive). Rule 3 below is about replication-origin firing, not neurons.
 
 Decided by Avichai (2026-12-02): **רצפטור / קולטן** — either is fine, no change; **nondisjunction** replaces אי-היפרדות.
 
@@ -66,5 +68,8 @@ A sentence can read as translated even when every word is right. Pilot: 21 sente
 7. **Headings say the content**, not a slogan: "לשמור כל דבר במקומו" → "החזרה ל-ER".
 8. **Spoken course Hebrew is the target, not formal Hebrew.** "שכפול לוקח 40 דקות" is natural ("לוקח" 927× in the
    course material); "אפשר", "כדי" are fine — don't "upgrade" them to "ניתן", "על מנת".
-9. **Named real scientists: no gendered verbs.** "בלקבורן ידעה", "מקארתור צפה" → "המחקר של בלקבורן הראה…",
+9. **Named real scientists: no gendered verbs.** (Site-wide pass 2026-12-20: ~260 sentences in ~85 units rewritten —
+   "X הראה" → "הניסויים של X הראו", "X קיבל פרס נובל" → "הוענק ל-X", "X קרא לו" → "קיבל את השם", story headings
+   "מה עשה / מה מצא" → "מה נעשה / מה נמצא". Narrative sentences that continue with an implied subject and no name
+   on the line can still hide one — the sentence-level read catches those.) "בלקבורן ידעה", "מקארתור צפה" → "המחקר של בלקבורן הראה…",
    "במעבדה של שקמן חיפשו…", "תצפיות (מקארתור) גילו…".
