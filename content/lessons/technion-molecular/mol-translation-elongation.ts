@@ -47,6 +47,8 @@ export const molTranslationElongation: Lesson = {
 
 [[animation:translation]]
 
+[[video:translation]]
+
 ## דיוק: איך הריבוזום בוחר tRNA {#accuracy}
 
 לאתר A מגיעים ללא הרף **tRNA לא מתאימים** — יש עשרות סוגים, ורק אחד או מעטים מתאימים לקודון. שני מנגנונים מאפשרים לבחור:
