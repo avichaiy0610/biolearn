@@ -27,6 +27,17 @@ export const EXPLAINER_VIDEOS: Record<string, ExplainerVideo> = {
     lesson: "mol-replication-fork",
     voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
   },
+  meiosis: {
+    slug: "meiosis",
+    src: "/videos/explainers/meiosis-he.mp4",
+    poster: "/videos/explainers/meiosis-he.jpg",
+    seconds: 161,
+    titleHe: "מיוזה: איך תא מין מקבל עותק אחד מכל זוג",
+    summaryHe: "מיוזה I מפרידה הומולוגים ומיוזה II מפרידה כרומטידות אחיות. בדרך: ביוולנט, שחלוף וכיאזמה, סידור עצמאי במטאפאזה I — ומה קורה כשיש nondisjunction.",
+    topic: "genetics",
+    lesson: "b1-cell-division",
+    voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
+  },
 };
 
 export const videoPageHref = (lang: string, slug: string) => `/${lang}/videos/${slug}`;
