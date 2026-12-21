@@ -129,7 +129,7 @@ export const LOTTIE_SCENES: Record<string, LottieScene> = {
       // 4 · lagging strand (fork at 640)
       [
         { he: "מקטעי אוקזאקי", en: "Okazaki fragments", x: 470, y: 430, to: [420, 332] },
-        { he: "גדיל מפגר: במקטעים", heShort: "גדיל מפגר", en: "Lagging strand: in pieces", enShort: "Lagging strand", x: 170, y: 430, to: [262, 332] },
+        { he: "גדיל מאחר: במקטעים", heShort: "גדיל מאחר", en: "Lagging strand: in pieces", enShort: "Lagging strand", x: 170, y: 430, to: [262, 332] },
         { he: "המזלג מתקדם", en: "Fork moves on", x: 700, y: 150, to: [646, 236] },
         { he: P5, en: P5, x: 234, y: 173, tag: true },
         { he: P5, en: P5, x: 360, y: 311, tag: true },
