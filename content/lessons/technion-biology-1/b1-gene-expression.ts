@@ -58,6 +58,8 @@ export const b1GeneExpression: Lesson = {
 
 [[animation:transcription]]
 
+[[video:transcription]]
+
 ## עיבוד ה-RNA באאוקריוטים {#processing}
 
 [[figure:b1-mrna-processing]]

@@ -71,6 +71,17 @@ export const EXPLAINER_VIDEOS: Record<string, ExplainerVideo> = {
     lesson: "mol-replication-fork",
     voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
   },
+  "transcription": {
+    slug: "transcription",
+    src: "/videos/explainers/transcription-he.mp4",
+    poster: "/videos/explainers/transcription-he.jpg",
+    seconds: 194,
+    titleHe: "שעתוק: מ-DNA ל-mRNA בוגר",
+    summaryHe: "RNA פולימראז קורא את גדיל התבנית ובונה RNA בכיוון 5′→3′ בלי פריימר; פרומוטור, σ בחיידקים ופקטורי שעתוק ו-TATA box באאוקריוטים; הארכה וסיום — ואחר כך כובע, זנב poly-A ושחבור שהופכים pre-mRNA ל-mRNA בוגר שיוצא מהגרעין.",
+    topic: "molecular-biology",
+    lesson: "mol-transcription-euk",
+    voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
+  },
 };
 
 export const videoPageHref = (lang: string, slug: string) => `/${lang}/videos/${slug}`;

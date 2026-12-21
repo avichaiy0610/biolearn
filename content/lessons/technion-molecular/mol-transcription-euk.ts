@@ -63,6 +63,8 @@ export const molTranscriptionEuk: Lesson = {
 
 [[figure:pic-assembly]]
 
+[[video:transcription]]
+
 ## ה-CTD: מתג בין שלבים {#ctd}
 
 - **בהתחלה**, ה-CTD **לא מזורחן** — וכך הפולימראז נכנס ל-PIC (המדיאטור נקשר ל-CTD לא מזורחן).
