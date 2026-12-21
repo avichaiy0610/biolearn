@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Noto_Sans_Hebrew } from "next/font/google";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import "../globals.css";
 import { hasLocale, getDictionary, type Locale } from "@/lib/dictionaries";
 import { notFound } from "next/navigation";
@@ -86,6 +87,7 @@ export default async function LangLayout({
             </span>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
