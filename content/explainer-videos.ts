@@ -49,6 +49,17 @@ export const EXPLAINER_VIDEOS: Record<string, ExplainerVideo> = {
     lesson: "b1-gene-expression",
     voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
   },
+  "action-potential": {
+    slug: "action-potential",
+    src: "/videos/explainers/action-potential-he.mp4",
+    poster: "/videos/explainers/action-potential-he.jpg",
+    seconds: 191,
+    titleHe: "פוטנציאל פעולה: איך נוירון שולח אות חשמלי",
+    summaryHe: "פוטנציאל מנוחה, סף ומשוב חיובי של תעלות הנתרן, אינאקטיבציה ויציאת אשלגן, היפרפולריזציה והתקופה הרפרקטורית — ואיך האות מתקדם לאורך האקסון, ומהר יותר במיאלין.",
+    topic: "physiology",
+    lesson: "ph-action-potential",
+    voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
+  },
 };
 
 export const videoPageHref = (lang: string, slug: string) => `/${lang}/videos/${slug}`;

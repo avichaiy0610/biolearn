@@ -41,6 +41,8 @@ export const phActionPotential: Lesson = {
 
 [[animation:action-potential]]
 
+[[video:action-potential]]
+
 ## התעלות והשערים {#channels}
 
 **תעלת Na⁺ תלוית-מתח** — שני שערים:
