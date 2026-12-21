@@ -227,7 +227,7 @@ export const mdAutophagy: Lesson = {
     },
     {
       id: "ag-5", difficulty: "medium",
-      question: "איזה גורם שעתוק מגביר גם גני אטרוגנים של הפרוטאזום וגם גני אוטופגיה בשריר?",
+      question: "איזה פקטור שעתוק מגביר גם גני אטרוגנים של הפרוטאזום וגם גני אוטופגיה בשריר?",
       options: [
         { text: "FoxO3", why: "נכון." },
         { text: "MyoD", why: "לא." },

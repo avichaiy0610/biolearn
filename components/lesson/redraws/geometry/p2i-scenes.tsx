@@ -108,7 +108,7 @@ export function EnhancerLoopScene(id:string){return <><SurfaceDefs id={id}/>
  <Protein x={468} y={299} rx={74} ry={40} id={id} bio="polii" t="Pol II"/>
  <Protein x={350} y={310} rx={40} ry={23} c="green" id={id} bio="gtf"/>
  <Box x={319} y={337} w={74} t="TATA" c="gold" id={id} bio="tata"/>
- <He x={470} y={414} size={25}>גורמי שעתוק כלליים</He>
+ <He x={470} y={414} size={25}>פקטורי שעתוק כלליים</He>
  <He x={320} y={463} size={25}>המגביר עשוי להיות רחוק עשרות אלפי ז״ב</He>
  <He x={320} y={501} size={25}>גיוס מכונת השעתוק וגם שינויי כרומטין</He>
  <Callout n={1} x={77} y={70} tx={131.001} ty={90.618} target="enhancer"/>

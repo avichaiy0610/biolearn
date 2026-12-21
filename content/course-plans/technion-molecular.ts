@@ -47,7 +47,7 @@ const LECTURES: { titleHe: string; items: PlanItem[]; practice: PlanItem[] }[] =
   { titleHe: "תיקון DNA", items: [...sec(molRepair), proc("dna-mismatch-repair")], practice: probs(molRepair) },
   { titleHe: "רקומבינציה הומולוגית וספציפית לאתר", items: sec(molRecombination), practice: probs(molRecombination) },
   { titleHe: "שעתוק בחיידקים: RNA פולימראז, פרומוטור וסיום", items: [...sec(molTranscriptionProk), proc("transcription")], practice: probs(molTranscriptionProk) },
-  { titleHe: "שעתוק באאוקריוטים: פרומוטור, גורמי שעתוק ומגבירים", items: sec(molTranscriptionEuk), practice: probs(molTranscriptionEuk) },
+  { titleHe: "שעתוק באאוקריוטים: פרומוטור, פקטורי שעתוק ומגבירים", items: sec(molTranscriptionEuk), practice: probs(molTranscriptionEuk) },
   { titleHe: "שיטות לחקר שעתוק: Northern, EMSA, גנים מדווחים, ChIP ופינצטה אופטית", items: sec(molTranscriptionMethods), practice: probs(molTranscriptionMethods) },
   { titleHe: "עיבוד ושחבור RNA", items: sec(molRnaProcessing), practice: probs(molRnaProcessing) },
   { titleHe: "הקוד הגנטי ו-tRNA", items: sec(molGeneticCode), practice: probs(molGeneticCode) },

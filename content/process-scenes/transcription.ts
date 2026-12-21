@@ -58,7 +58,7 @@ const step1: El[] = [
   label("l_tata", 8, 248, "Promoter: TATA box", "פרומוטור: תיבת TATA", [84, Y + 10], { anchor: "start", shortHe: "תיבת TATA", short: "TATA box" }),
   label("l_tfiid", 8, 110, "TFIID (TBP)", "TFIID (TBP)", [84, Y - 30], { anchor: "start", ltr: true }),
   label("l_pol", 230, 70, "RNA polymerase II", "RNA פולימראז II", [184, Y - 34], { anchor: "start" }),
-  label("l_gtf", 150, 290, "General transcription factors", "גורמי שעתוק כלליים", [122, Y + 30], { anchor: "start", shortHe: "גורמי שעתוק", short: "GTFs" }),
+  label("l_gtf", 150, 290, "General transcription factors", "פקטורי שעתוק כלליים", [122, Y + 30], { anchor: "start", shortHe: "פקטורי שעתוק", short: "GTFs" }),
   text("l_dir", 210, Y + 66, "direction", "כיוון השעתוק", { anchor: "start", textColor: C.muted }),
 ];
 
@@ -158,25 +158,26 @@ const step5: El[] = [
 
 export const transcription: ProcessScene = {
   slug: "transcription",
+  meta: { topic: "molecular-biology", nameHe: "שעתוק", nameEn: "Transcription", descHe: "העתקת מידע גנטי מ-DNA ל-mRNA ועיבוד ה-pre-mRNA", descEn: "Copying genetic information from DNA to mRNA and processing pre-mRNA", source: "Campbell 12e ch. 17; Alberts 7e ch. 6" },
   source: "Campbell 12e ch. 17; Alberts 7e ch. 6",
   legend: [
-    { color: C.dnaB, he: "גדיל מקודד (5'→3')", en: "Coding strand (5'→3')", swatch: "line" },
+    { color: C.dnaB, he: "coding strand (5'→3')", en: "Coding strand (5'→3')", swatch: "line" },
     { color: C.dnaA, he: "גדיל תבנית (3'→5')", en: "Template strand (3'→5')", swatch: "line" },
     { color: C.rna, he: "RNA", en: "RNA", swatch: "line" },
     { color: "#1d4ed8", he: "RNA פולימראז II", en: "RNA polymerase II", swatch: "ring" },
-    { color: "#6d28d9", he: "גורמי שעתוק / נקבובית", en: "Transcription factors / pore", swatch: "dot" },
+    { color: "#6d28d9", he: "פקטורי שעתוק / נקבובית", en: "Transcription factors / pore", swatch: "dot" },
   ],
   steps: [
     {
       titleHe: "התחלה — הרכבה על הפרומוטור", titleEn: "Initiation — Assembly at the Promoter",
-      descHe: "בגרעין: TFIID (דרך תת-היחידה TBP) מזהה את תיבת ה-TATA בפרומוטור, כ-25–30 נוקלאוטידים לפני אתר תחילת השעתוק (+1). גורמי שעתוק כלליים נוספים מגייסים את RNA פולימראז II ויוצרים את קומפלקס טרום-ההתחלה. הדנ\"א נפתח סביב +1 ונוצרת בועת שעתוק — אין צורך בפריימר ולא בהליקאז נפרד.",
+      descHe: "בגרעין: TFIID (דרך תת-היחידה TBP) מזהה את תיבת ה-TATA בפרומוטור, כ-25–30 נוקלאוטידים לפני אתר תחילת השעתוק (+1). פקטורי שעתוק כלליים נוספים מגייסים את RNA פולימראז II ויוצרים את קומפלקס טרום-ההתחלה. הדנ\"א נפתח סביב +1 ונוצרת בועת שעתוק — אין צורך בפריימר ולא בהליקאז נפרד.",
       descEn: "In the nucleus, TFIID (via its TBP subunit) recognises the TATA box in the promoter, about 25–30 nucleotides upstream of the start site (+1). Other general transcription factors recruit RNA polymerase II to form the pre-initiation complex. The DNA opens around +1 into a transcription bubble — no primer and no separate helicase are needed.",
       elements: step1,
       highlight: ["tata", "tfiid", "gtf", "pol", "d_top", "d_bot"],
     },
     {
       titleHe: "הארכה — סינתזת RNA בכיוון 5'→3'", titleEn: "Elongation — RNA Made 5'→3'",
-      descHe: "RNA פולימראז II מתקדם לאורך הגן, קורא את גדיל התבנית בכיוון 3'→5' ומוסיף ריבונוקלאוטידים משלימים לקצה ה-3' של ה-RNA (U מול A). מאחוריו הגדילים נסגרים מחדש. כבר בתחילת ההארכה מתווסף ל-5' כובע של 7-מתיל-גואנוזין. רצף ה-RNA זהה לגדיל המקודד (עם U במקום T).",
+      descHe: "RNA פולימראז II מתקדם לאורך הגן, קורא את גדיל התבנית בכיוון 3'→5' ומוסיף ריבונוקלאוטידים משלימים לקצה ה-3' של ה-RNA (U מול A). מאחוריו הגדילים נסגרים מחדש. כבר בתחילת ההארכה מתווסף ל-5' כובע של 7-מתיל-גואנוזין. רצף ה-RNA זהה ל-coding strand (עם U במקום T).",
       descEn: "RNA polymerase II moves along the gene, reading the template strand 3'→5' and adding complementary ribonucleotides to the RNA's 3' end (U opposite A). The DNA rewinds behind it. Early in elongation a 7-methylguanosine cap is added to the 5' end. The RNA matches the coding strand (U instead of T).",
       elements: step2,
       highlight: ["pol", "rna", "cap", "d_bot"],

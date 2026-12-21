@@ -236,7 +236,7 @@ function RasMapk() {
   const my = 30, mh = 22, x = 330;
   const kin: [number, string, string][] = [[122, "Raf", "MAPKKK"], [180, "Mek", "MAPKK"], [238, "Erk", "MAPK"]];
   return (
-    <Svg h={340} label="מסלול Ras–MAPK: קולטן מזורחן מגייס את Grb2, שמביא את Sos; Sos מחליף GDP ב-GTP על Ras; Ras-GTP מפעיל את Raf, Raf מזרחן את Mek, Mek מזרחן את Erk, ו-Erk נכנס לגרעין ומזרחן גורמי שעתוק שמפעילים גנים של חלוקה">
+    <Svg h={340} label="מסלול Ras–MAPK: קולטן מזורחן מגייס את Grb2, שמביא את Sos; Sos מחליף GDP ב-GTP על Ras; Ras-GTP מפעיל את Raf, Raf מזרחן את Mek, Mek מזרחן את Erk, ו-Erk נכנס לגרעין ומזרחן פקטורי שעתוק שמפעילים גנים של חלוקה">
       <Membrane y={my} h={mh} />
       <rect x={52} y={my + mh} width={22} height={52} rx={6} fill={FILL.green} stroke={GREEN} strokeWidth={1.4} />
       <Line x1={63} y1={my - 18} x2={63} y2={my + mh} c={PURPLE} w={3} />
@@ -258,7 +258,7 @@ function RasMapk() {
       ))}
       <Arrow x1={x} y1={268} x2={x} y2={292} color={BLUE} width={2.4} />
       <rect x={200} y={294} width={260} height={38} rx={19} fill={FILL.yellow} stroke={ORANGE} strokeWidth={1.4} />
-      <He x={x} y={318} size={12} bold>גרעין: גורמי שעתוק → גנים של חלוקה</He>
+      <He x={x} y={318} size={12} bold>גרעין: פקטורי שעתוק → גנים של חלוקה</He>
       <He x={120} y={190} size={11.5} color={MUTED}>מפל של שלושה קינאזות:</He>
       <He x={120} y={208} size={11.5} color={MUTED}>הגברה ונקודות ויסות</He>
     </Svg>
@@ -328,6 +328,6 @@ export const CELL_FIGURES: Record<string, { el: () => React.ReactElement; captio
   "molecular-switches": { el: MolecularSwitches, captionHe: "שני סוגי המתגים המולקולריים באיתות. משמאל: זרחון — קינאז מדליק (או מכבה) חלבון בהוספת פוספט, ופוספטאזה מחזירה. מימין: חלבון קושר GTP — GEF מדליק אותו (מחליף GDP ב-GTP), ו-GAP מכבה (מאיץ את פירוק ה-GTP). סכמטי." },
   "plc-pathway": { el: PlcPathway, captionHe: "מסלול Gq–PLC. פוספוליפאזה C-β חותכת את PIP₂ לשני שליחים: DAG, שנשאר בממברנה, ו-IP₃, שמתפזר ופותח תעלות Ca²⁺ ב-ER. Ca²⁺ ו-DAG מפעילים יחד את PKC; Ca²⁺ פועל גם דרך קלמודולין. סכמטי." },
   "rtk-activation": { el: RtkActivation, captionHe: "הפעלה של קולטן טירוזין-קינאז. בלי ליגנד הקולטנים נפרדים והקינאזות כמעט לא פעילות. הליגנד מקרב שני קולטנים; הקינאזות מזרחנות זו את זו (חצים), והטירוזינים המזורחנים בזנב משמשים אתרי עגינה לחלבונים עם אזור SH2. סכמטי." },
-  "ras-mapk": { el: RasMapk, captionHe: "מסלול Ras–MAPK. המתאם Grb2 נקשר (דרך SH2) לקולטן המזורחן ומביא את Sos, ה-GEF של Ras. Ras-GTP מפעיל את Raf, ומכאן מפל של שלוש קינאזות — Raf, Mek, Erk. Erk נכנס לגרעין ומזרחן גורמי שעתוק, שמפעילים גנים שמכינים את התא לחלוקה. סכמטי." },
+  "ras-mapk": { el: RasMapk, captionHe: "מסלול Ras–MAPK. המתאם Grb2 נקשר (דרך SH2) לקולטן המזורחן ומביא את Sos, ה-GEF של Ras. Ras-GTP מפעיל את Raf, ומכאן מפל של שלוש קינאזות — Raf, Mek, Erk. Erk נכנס לגרעין ומזרחן פקטורי שעתוק, שמפעילים גנים שמכינים את התא לחלוקה. סכמטי." },
   "cell-cycle-control": { el: CellCycleControl, captionHe: "מחזור התא ומערכת הבקרה שלו. הקווים האדומים הם שלוש נקודות הביקורת: Start (נקודת ההגבלה) בסוף G1, המעבר G2/M, והמעבר מטאפאזה–אנאפאזה. לכל שלב קומפלקס ציקלין–Cdk משלו. SCF מפרקת מעכבי Cdk במעבר G1/S, ו-APC/C פעילה מאמצע M ועד סוף G1. אורך השלבים סכמטי." },
 };

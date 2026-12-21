@@ -165,7 +165,7 @@ export default function TranscriptionScene({
 
         {/* Legend (HTML — RTL-safe) */}
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 mt-3 text-xs font-medium text-zinc-600 dark:text-zinc-300">
-          <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full" style={{ background: "#f472b6" }} />{he ? "גדיל מקודד \u2066(5′→3′)\u2069" : "Coding strand (5′→3′)"}</span>
+          <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full" style={{ background: "#f472b6" }} />{he ? "coding strand \u2066(5′→3′)\u2069" : "Coding strand (5′→3′)"}</span>
           <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full" style={{ background: "#60a5fa" }} />{he ? "גדיל תבנית \u2066(3′→5′)\u2069" : "Template strand (3′→5′)"}</span>
           <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full" style={{ background: "#10b981" }} />{he ? "תעתיק RNA" : "RNA transcript"}</span>
         </div>

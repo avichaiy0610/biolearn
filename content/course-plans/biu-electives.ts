@@ -59,7 +59,7 @@ export const biuPlantStressPlan = plan("biu-plant-stress", [
   { titleHe: "מבוא: עקה, אילוצים סביבתיים וקטגוריות של תגובה", items: [L("pp-water-balance")(), L("pp-biotic-stress")()] },
   { titleHe: "עקה חמצונית ומולקולות חמצן פעיל באיתות", items: [L("sh-oxidative-folding")()] },
   { titleHe: "מליחות ואיבוד מים", items: [L("pp-water-balance")(), L("pp-water-cells")()] },
-  { titleHe: "ABA בתגובה לעקות: קינאזות, פוספטאזות וגורמי שעתוק", items: [L("pp-aba-ethylene")()] },
+  { titleHe: "ABA בתגובה לעקות: קינאזות, פוספטאזות ופקטורי שעתוק", items: [L("pp-aba-ethylene")()] },
   { titleHe: "חישת אור: פיטוכרום וקריפטוכרום", items: [L("pp-photoreceptors")()] },
   { titleHe: "הורמונים בהסתגלות לעקות: ג'סמונית, סליצילית, ציטוקינינים ואתילן", items: [L("pp-biotic-stress")(), L("pp-cytokinin-gibberellin")()] },
   { titleHe: "צמח-פתוגן: הכרה, הגנה ומוות תאי מתוכנת", items: [L("pp-biotic-stress")(), L("cell-death")()] },
@@ -83,7 +83,7 @@ export const biuDifferentiationEpigeneticsPlan = plan("biu-differentiation-epige
   { titleHe: "מתילציה של DNA בצמחים וביונקים, מבט גנומי ובקרה על ידי RNA", items: [L("gx-chromatin-modifications")(), L("gx-epigenetics")(), L("gx-ncrna")()] },
   { titleHe: "מתילציה בהתמיינות", items: [L("gx-epigenetics")()] },
   { titleHe: "שינויים בהיסטונים וצירופיהם לאורך הגנום", items: [L("gx-chromatin-modifications")()] },
-  { titleHe: "גורמי שעתוק והגדרת אתרי בקרה בגנום", items: [L("gx-transcription-factors")(), L("gx-genomic-tracks")()] },
+  { titleHe: "פקטורי שעתוק והגדרת אתרי בקרה בגנום", items: [L("gx-transcription-factors")(), L("gx-genomic-tracks")()] },
   { titleHe: "אפיגנטיקה בתאי גזע של צמחים ושל בעלי חיים", items: [L("pp-development")(), L("sc-embryonic")()] },
   { titleHe: "ארגון הגנום בתלת-ממד ובקרתו", items: [L("gx-genome-wide")()] },
 ], old(wb("8034101.docx"), "תשע\"ו", " במדור הגנטיקה של שנה ג."));
@@ -372,7 +372,7 @@ export const biuMarineBiologyPlan = plan("biu-marine-biology", [
 ], named(" שחזור תשפ\"א."));
 
 export const biuTranscriptionControlPlan = plan("biu-transcription-control", [
-  { titleHe: "RNA polymerase II וגורמי השעתוק הכלליים", items: [L("mol-transcription-euk")()] },
+  { titleHe: "RNA polymerase II ופקטורי השעתוק הכלליים", items: [L("mol-transcription-euk")()] },
   { titleHe: "הפרומוטור המרכזי: TATA, Inr, DPE ו-TCT", items: [L("gx-cis-elements")()] },
   { titleHe: "זרחון ה-CTD", items: [L("mol-transcription-euk")()] },
   { titleHe: "מוטיבים קושרי DNA", items: [L("gx-transcription-factors")()] },

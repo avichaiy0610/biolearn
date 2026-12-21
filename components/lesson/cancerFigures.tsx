@@ -111,7 +111,7 @@ function ApoptosisNecrosis(){return <Fig h={630} label="אפופטוזיס: הת
  </Fig>;}
 function P53Decisions(){return <Fig h={800} label="עקות מייצבות p53: עצירה, הזדקנות או אפופטוזיס; טטרמר שלילי־דומיננטי">
  <Panel y={8} h={190} title="מה מפעיל את p53?" color={BLUE}><Box x={29} y={62} w={200} text="ATM/ATR → Chk1/2" sub="נזק ל־DNA"/><Box x={251} y={62} w={200} text="ARF ⊣ MDM2" sub="אות אונקוגני" color={ORANGE}/><Note y={153}>עקות נוספות: היפוקסיה, ריבוזומים, טלומרים קצרים</Note><Note y={178}>MDM2 מסמן p53 לפירוק; עקה משחררת את הריסון</Note></Panel>
- <Arrow x1={140} y1={207} x2={209} y2={247}/><Arrow x1={340} y1={207} x2={271} y2={247}/><Box x={155} y={260} w={170} text="p53" sub="גורם שעתוק מיוצב" color={TEAL}/>
+ <Arrow x1={140} y1={207} x2={209} y2={247}/><Arrow x1={340} y1={207} x2={271} y2={247}/><Box x={155} y={260} w={170} text="p53" sub="פקטור שעתוק מיוצב" color={TEAL}/>
  {[90,240,390].map(x=><Arrow key={x} x1={240} y1={333} x2={x} y2={372}/>)}
  <Box x={24} y={385} w={132} text="p21" sub="עצירה זמנית" color={BLUE}/><Box x={174} y={385} w={132} text="p21 / p16–Rb" sub="הזדקנות" color={PURPLE}/><Box x={324} y={385} w={132} text="PUMA / NOXA" sub="אפופטוזיס" color={RED}/><La x={390} y={477} size={16} color={RED}>BAX</La><Note y={517}>הבחירה תלויה בתא, בעוצמת העקה ובמשכה</Note>
  <Panel y={546} h={237} title="טטרמר p53 — פגיעה שלילית־דומיננטית" color={PURPLE}>

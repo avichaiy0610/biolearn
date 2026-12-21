@@ -223,19 +223,19 @@ export const lncDevelopment: ProcessScene = {
   steps: [
     {
       titleHe: "יצירת דם: lncRNA מפעיל את SCL", titleEn: "Blood Formation: an lncRNA Activates SCL",
-      descHe: "SCL (TAL1) הוא גורם שעתוק המכוון תאי גזע של הדם להתמיין, בין היתר לתאי דם אדומים ולמגה-קריוציטים שמהם נוצרות טסיות. lncRNA הנמצא ליד גן SCL נדרש להפעלתו: השתקת ה-lncRNA מורידה את ביטוי SCL.",
+      descHe: "SCL (TAL1) הוא פקטור שעתוק המכוון תאי גזע של הדם להתמיין, בין היתר לתאי דם אדומים ולמגה-קריוציטים שמהם נוצרות טסיות. lncRNA הנמצא ליד גן SCL נדרש להפעלתו: השתקת ה-lncRNA מורידה את ביטוי SCL.",
       descEn: "SCL (TAL1) is a transcription factor that drives blood stem cells to differentiate, among others into red cells and the megakaryocytes that make platelets. An lncRNA next to the SCL gene is needed to activate it: silencing the lncRNA lowers SCL expression.",
       elements: d1,
     },
     {
       titleHe: "EMT: lncRNA מפעיל את Snai1", titleEn: "EMT: an lncRNA Activates Snai1",
-      descHe: "Snai1 מקודד את גורם השעתוק Snail, המדכא את E-cadherin — חלבון החיבורים בין תאי אפיתל. כשהוא מופעל התאים מאבדים את החיבורים ואת הקוטביות והופכים לתאים מזנכימליים נודדים (EMT) — תהליך חיוני בהתפתחות העובר. lncRNA הסמוך ל-Snai1 מגביר את ביטויו.",
+      descHe: "Snai1 מקודד את פקטור השעתוק Snail, המדכא את E-cadherin — חלבון החיבורים בין תאי אפיתל. כשהוא מופעל התאים מאבדים את החיבורים ואת הקוטביות והופכים לתאים מזנכימליים נודדים (EMT) — תהליך חיוני בהתפתחות העובר. lncRNA הסמוך ל-Snai1 מגביר את ביטויו.",
       descEn: "Snai1 encodes the transcription factor Snail, which represses E-cadherin — the junction protein between epithelial cells. When it is switched on, cells lose junctions and polarity and become migratory mesenchymal cells (EMT) — essential in embryonic development. An lncRNA next to Snai1 boosts its expression.",
       elements: d2,
     },
     {
       titleHe: "המנגנון: כרומטין פתוח", titleEn: "Mechanism: Permissive Chromatin",
-      descHe: "ה-lncRNA מגייס שותפים חלבוניים — כמו Mediator ומשני כרומטין — לאתר הגן השכן. ההיסטונים עוברים אצטילציה, הנוקלאוזומים מתרווחים והכרומטין נפתח, כך ש-RNA פולימראז II וגורמי שעתוק יכולים להיקשר לפרומוטור.",
+      descHe: "ה-lncRNA מגייס שותפים חלבוניים — כמו Mediator ומשני כרומטין — לאתר הגן השכן. ההיסטונים עוברים אצטילציה, הנוקלאוזומים מתרווחים והכרומטין נפתח, כך ש-RNA פולימראז II ופקטורי שעתוק יכולים להיקשר לפרומוטור.",
       descEn: "The lncRNA recruits protein partners — such as Mediator and chromatin modifiers — to the neighbouring gene. Histones become acetylated, nucleosomes spread apart and the chromatin opens, so RNA polymerase II and transcription factors can bind the promoter.",
       elements: d3,
     },

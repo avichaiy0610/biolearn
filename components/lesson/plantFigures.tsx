@@ -239,10 +239,10 @@ function AuxinSignaling() {
     </g>
   );
   return (
-    <Svg h={300} label="מסלול האיתות של אוקסין בגרעין. בלי אוקסין: Aux/IAA קשור לגורם השעתוק ARF שעל רצף AuxRE, ומגייס את הקו-רפרסור TPL — הגן כבוי. עם אוקסין: האוקסין מחבר את הקולטן TIR1 (חלק מאנזים SCF) ל-Aux/IAA כמו דבק, Aux/IAA מסומן ביוביקוויטין ומפורק בפרוטאזום, ו-ARF מפעיל את הגנים">
+    <Svg h={300} label="מסלול האיתות של אוקסין בגרעין. בלי אוקסין: Aux/IAA קשור לפקטור השעתוק ARF שעל רצף AuxRE, ומגייס את הקו-רפרסור TPL — הגן כבוי. עם אוקסין: האוקסין מחבר את הקולטן TIR1 (חלק מאנזים SCF) ל-Aux/IAA כמו דבק, Aux/IAA מסומן ביוביקוויטין ומפורק בפרוטאזום, ו-ARF מפעיל את הגנים">
       <Panel x0={245} on={false} />
       <Panel x0={10} on={true} />
-      <He x={240} y={294} size={10} color={MUTED}>החלבונים המשתנים: מדכא (אדום) · קולטן (כחול) · גורם שעתוק (ירוק)</He>
+      <He x={240} y={294} size={10} color={MUTED}>החלבונים המשתנים: מדכא (אדום) · קולטן (כחול) · פקטור שעתוק (ירוק)</He>
     </Svg>
   );
 }
@@ -250,7 +250,7 @@ function AuxinSignaling() {
 // ── pp-cytokinin-gibberellin: cytokinin phosphorelay ────────────────────────
 function CytokininRelay() {
   return (
-    <Svg h={320} label="מסלול הממסר הזרחני של ציטוקינין: ציטוקינין נקשר לקולטן AHK בממברנת ה-ER; הקולטן מזרחן את עצמו על היסטידין ואחר כך על אספרטט; הזרחן עובר לחלבון AHP שנכנס לגרעין ומעביר אותו ל-ARR מסוג B — גורם שעתוק שמפעיל את הגנים, ובהם הגנים של ARR מסוג A, שמדכאים את המסלול">
+    <Svg h={320} label="מסלול הממסר הזרחני של ציטוקינין: ציטוקינין נקשר לקולטן AHK בממברנת ה-ER; הקולטן מזרחן את עצמו על היסטידין ואחר כך על אספרטט; הזרחן עובר לחלבון AHP שנכנס לגרעין ומעביר אותו ל-ARR מסוג B — פקטור שעתוק שמפעיל את הגנים, ובהם הגנים של ARR מסוג A, שמדכאים את המסלול">
       <rect x={20} y={20} width={440} height={60} fill={FILL.sky} opacity={0.6} />
       <He x={450} y={40} size={10} color={MUTED} anchor="end">לומן ה-ER</He>
       <Membrane x1={20} x2={460} y={86} />
@@ -316,7 +316,7 @@ function GaDella() {
     </g>
   );
   return (
-    <Svg h={300} label="מסלול הגיברלין: בלי GA, חלבוני DELLA נקשרים לגורמי שעתוק כמו PIF ומדכאים גדילה. עם GA: GA נקשר לקולטן GID1, הקומפלקס נקשר ל-DELLA, חלבון ה-F-box ‏SLY1 (באנזים SCF) מסמן את DELLA ביוביקוויטין, DELLA מפורק בפרוטאזום, ו-PIF מפעיל את גני הגדילה">
+    <Svg h={300} label="מסלול הגיברלין: בלי GA, חלבוני DELLA נקשרים לפקטורי שעתוק כמו PIF ומדכאים גדילה. עם GA: GA נקשר לקולטן GID1, הקומפלקס נקשר ל-DELLA, חלבון ה-F-box ‏SLY1 (באנזים SCF) מסמן את DELLA ביוביקוויטין, DELLA מפורק בפרוטאזום, ו-PIF מפעיל את גני הגדילה">
       <Panel x0={245} on={false} />
       <Panel x0={10} on={true} />
       <He x={240} y={294} size={10} color={MUTED}>שחרור מדיכוי — כמו באוקסין, אבל הקולטן (GID1) נפרד מה-F-box (SLY1)</He>
@@ -327,7 +327,7 @@ function GaDella() {
 // ── pp-aba-ethylene: ABA core pathway ───────────────────────────────────────
 function AbaCore() {
   return (
-    <Svg h={320} label="מסלול ABA: בלי ABA, הפוספטאזה PP2C קשורה לקינאזה SnRK2 ומסירה ממנה זרחן — אין תגובה. עם ABA: ABA נקשר לקולטן PYL, הקולטן נקשר ל-PP2C וחוסם אותה, SnRK2 מזרחנת את עצמה ונעשית פעילה, ומזרחנת את תעלת האניונים SLAC1 בממברנה (סגירת פיוניות) ואת גורמי השעתוק ABF בגרעין">
+    <Svg h={320} label="מסלול ABA: בלי ABA, הפוספטאזה PP2C קשורה לקינאזה SnRK2 ומסירה ממנה זרחן — אין תגובה. עם ABA: ABA נקשר לקולטן PYL, הקולטן נקשר ל-PP2C וחוסם אותה, SnRK2 מזרחנת את עצמה ונעשית פעילה, ומזרחנת את תעלת האניונים SLAC1 בממברנה (סגירת פיוניות) ואת פקטורי השעתוק ABF בגרעין">
       <PanelTitle x={360} y={22} t="אין ABA" c={RED} />
       <rect x={250} y={32} width={220} height={130} rx={12} fill={FILL.cyto} stroke={LINE_GRAY} />
       <Prot x={320} y={80} w={56} label="PP2C" c={RED} fill={FILL.red} />
@@ -515,7 +515,7 @@ function C4Pathway() {
 // ── pp-photoreceptors: phytochrome signaling ────────────────────────────────
 function PhytochromeSignaling() {
   return (
-    <Svg h={350} label="איתות הפיטוכרום: בציטופלזמה, Pr הופך ל-Pfr באור אדום וחוזר באור אדום רחוק. Pfr נכנס לגרעין, ושם מסמן את גורמי השעתוק PIF לפירוק — והגנים של גדילה בחושך נכבים. בחושך, COP1 עם SPA בגרעין מסמן את HY5 לפירוק; באור COP1 מעוכב ויוצא מהגרעין, HY5 מצטבר ומפעיל את גני הפוטומורפוגנזה">
+    <Svg h={350} label="איתות הפיטוכרום: בציטופלזמה, Pr הופך ל-Pfr באור אדום וחוזר באור אדום רחוק. Pfr נכנס לגרעין, ושם מסמן את פקטורי השעתוק PIF לפירוק — והגנים של גדילה בחושך נכבים. בחושך, COP1 עם SPA בגרעין מסמן את HY5 לפירוק; באור COP1 מעוכב ויוצא מהגרעין, HY5 מצטבר ומפעיל את גני הפוטומורפוגנזה">
       <rect x={10} y={10} width={460} height={310} rx={16} fill={FILL.cyto} stroke={LINE_GRAY} />
       <He x={460} y={30} size={10.5} color={MUTED} anchor="end">ציטופלזמה</He>
       <Prot x={90} y={56} w={50} label="Pr" c={RED} fill={FILL.red} />
@@ -661,7 +661,7 @@ export const PLANT_FIGURES: Record<string, { el: () => React.ReactElement; capti
   "auxin-signaling": { el: AuxinSignaling, captionHe: "מסלול האיתות של אוקסין בגרעין: אוקסין מחבר את TIR1 ל-Aux/IAA, המדכא מפורק, ו-ARF מפעיל את הגנים. סכמטי." },
   "cytokinin-relay": { el: CytokininRelay, captionHe: "הממסר הזרחני של ציטוקינין: AHK בממברנת ה-ER ← AHP ← ARR מסוג B בגרעין; ARR מסוג A — משוב שלילי. סכמטי." },
   "ga-della": { el: GaDella, captionHe: "מסלול הגיברלין: GA–GID1 נקשר ל-DELLA, SCF^SLY1 מסמן אותו לפירוק, וגורמי הגדילה משתחררים. סכמטי." },
-  "aba-core": { el: AbaCore, captionHe: "מסלול הליבה של ABA: ‏ABA ⊣ PP2C ⊣ SnRK2. ‏SnRK2 הפעילה פותחת את SLAC1 בתא השמירה ומפעילה גורמי שעתוק ABF. סכמטי." },
+  "aba-core": { el: AbaCore, captionHe: "מסלול הליבה של ABA: ‏ABA ⊣ PP2C ⊣ SnRK2. ‏SnRK2 הפעילה פותחת את SLAC1 בתא השמירה ומפעילה פקטורי שעתוק ABF. סכמטי." },
   "ethylene-pathway": { el: EthylenePathway, captionHe: "מסלול האתילן: בלי אתילן הקולטנים מפעילים את CTR1 שמשבית את EIN2; אתילן משבית את הקולטנים, הקצה של EIN2 עובר לגרעין ו-EIN3 מפעיל את הגנים. סכמטי." },
   "pp-z-scheme": { el: ZScheme, captionHe: "סכמת Z: רכיבי השרשרת לפי פוטנציאל החיזור (ערכים בקירוב). שני חיצי אור מעלים את האלקטרון ב-PSII וב-PSI; בין לבין הוא יורד ומשחרר אנרגיה. סכמטי." },
   "thylakoid-membrane": { el: ThylakoidMembrane, captionHe: "הקומפלקסים בממברנת התילקואיד, מסלול האלקטרון (שחור) והפרוטונים (אדום). ATP ו-NADPH משתחררים לסטרומה. סכמטי." },

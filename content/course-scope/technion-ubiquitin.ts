@@ -83,7 +83,7 @@ export const technionUbiquitinScope: CourseScope = {
       ordering: heading(CYCLE, "קביעת סדר הפירוק"),
     },
     "ub-transcription": {
-      why: named(TRANSCRIPTION, "למה גורמי שעתוק קצרי-חיים"),
+      why: named(TRANSCRIPTION, "למה פקטורי שעתוק קצרי-חיים"),
       wnt: heading(TRANSCRIPTION, "מסלול Wnt ו-β-קטנין"),
       activators: heading(TRANSCRIPTION, "פירוק Myc ופירוק תוך כדי פעולה"),
       histones: named(TRANSCRIPTION, "יוביקוויטינציה של היסטונים"),
