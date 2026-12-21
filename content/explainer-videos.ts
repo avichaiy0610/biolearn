@@ -60,6 +60,17 @@ export const EXPLAINER_VIDEOS: Record<string, ExplainerVideo> = {
     lesson: "ph-action-potential",
     voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
   },
+  "dna-replication": {
+    slug: "dna-replication",
+    src: "/videos/explainers/dna-replication-he.mp4",
+    poster: "/videos/explainers/dna-replication-he.jpg",
+    seconds: 206,
+    titleHe: "שכפול DNA: איך תא מעתיק את הגנום שלו",
+    summaryHe: "בועת השכפול והמזלג, הליקאז, SSB וטופואיזומראז, פריימר ו-DNA פולימראז III שבונה רק 5′→3′ — ולכן הגדיל המוביל נבנה ברצף והגדיל המאחר במקטעי אוקזאקי — ואיך פולימראז I, ליגאז וההגהה משלימים את העבודה.",
+    topic: "molecular-biology",
+    lesson: "mol-replication-fork",
+    voiceCreditHe: "הקריינות נוצרה ב-ElevenLabs",
+  },
 };
 
 export const videoPageHref = (lang: string, slug: string) => `/${lang}/videos/${slug}`;

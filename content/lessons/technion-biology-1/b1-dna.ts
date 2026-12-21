@@ -126,6 +126,8 @@ export const b1Dna: Lesson = {
 
 [[animation:dna-replication]]
 
+[[video:dna-replication]]
+
 ## דיוק, תיקון וקצוות {#fidelity}
 
 **דיוק.** DNA פולימראז טועה בערך פעם ב-10⁵ נוקלאוטידים — אבל רוב הטעויות מתוקנות:

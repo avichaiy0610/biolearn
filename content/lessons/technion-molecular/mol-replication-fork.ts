@@ -58,6 +58,8 @@ export const molReplicationFork: Lesson = {
 
 [[animation:dna-replication]]
 
+[[video:dna-replication]]
+
 ## הצוות במזלג — בחיידק E. coli {#enzymes}
 
 1. **הליקאז (DnaB)** — טבעת של שש יחידות שנעה על **תבנית הגדיל המאחר** בכיוון **5′→3′** ומפרידה בין הגדילים, בעזרת ATP.
